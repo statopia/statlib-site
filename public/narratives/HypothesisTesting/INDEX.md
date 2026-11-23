@@ -1,15 +1,30 @@
 # HypothesisTesting — proof narratives
 
-52 headline result(s).
+79 headline result(s).
 
+- [anova_between_mean_indep_within_deviation](anova_between_mean_indep_within_deviation.md) — theorem, 3 decl(s) · `Statlib/HypothesisTesting/NormalTheory/ANOVA.lean:288`
+- [anova_F_test_level](anova_F_test_level.md) — theorem, 14 decl(s) · `Statlib/HypothesisTesting/NormalTheory/ANOVA.lean:886`
+- [anova_total_ss_decomposition](anova_total_ss_decomposition.md) — theorem, 7 decl(s) · `Statlib/HypothesisTesting/NormalTheory/ANOVA.lean:38`
 - [benjamini_hochberg_fdr](benjamini_hochberg_fdr.md) — theorem, 5 decl(s) · `Statlib/HypothesisTesting/MultipleTesting/BenjaminiHochberg.lean:38`
-- [betweenSS](betweenSS.md) — def, 4 decl(s) · `Statlib/HypothesisTesting/NormalTheory/ANOVA.lean:18`
+- [blockPerm_fiber](blockPerm_fiber.md) — theorem, 2 decl(s) · `Statlib/HypothesisTesting/Randomization/OrbitCounting.lean:175`
+- [exact_student_t_distribution_ols_contrast](exact_student_t_distribution_ols_contrast.md) — theorem, 18 decl(s) · `Statlib/HypothesisTesting/NormalTheory/LinearRegression.lean:2926`
 - [gaussianMLE](gaussianMLE.md) — noncomputable abbrev, 2 decl(s) · `Statlib/HypothesisTesting/Asymptotic/Vocabulary.lean:46`
+- [hotelling_t2_asymptotic_chisq_d](hotelling_t2_asymptotic_chisq_d.md) — theorem, 96 decl(s) · `Statlib/HypothesisTesting/Asymptotic/MultivariateChiSquareAsymptotics.lean:1915`
+- [indep_cdf_projection_second_moment_eq](indep_cdf_projection_second_moment_eq.md) — lemma, 6 decl(s) · `Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:776`
 - [integrable_test_density](integrable_test_density.md) — lemma, 2 decl(s) · `Statlib/HypothesisTesting/Bridge.lean:37`
 - [IsNonRandomized](IsNonRandomized.md) — def, 2 decl(s) · `Statlib/HypothesisTesting/Vocabulary.lean:48`
 - [karlin_rubin](karlin_rubin.md) — theorem, 10 decl(s) · `Statlib/HypothesisTesting/MLR/KarlinRubin.lean:75`
 - [karlin_rubin_power_monotone](karlin_rubin_power_monotone.md) — theorem, 7 decl(s) · `Statlib/HypothesisTesting/MLR/KarlinRubin.lean:1096`
+- [lrt_sample_mean_asymptotic_chisq_d](lrt_sample_mean_asymptotic_chisq_d.md) — theorem, 71 decl(s) · `Statlib/HypothesisTesting/Asymptotic/MultivariateChiSquareAsymptotics.lean:686`
 - [lrt_statistic_asymptotic_chisq1](lrt_statistic_asymptotic_chisq1.md) — theorem, 38 decl(s) · `Statlib/HypothesisTesting/Asymptotic/ChiSquareAsymptotics.lean:1052`
+- [mann_whitney_permutation_null](mann_whitney_permutation_null.md) — theorem, 7 decl(s) · `Statlib/HypothesisTesting/Randomization/PermutationMW.lean:59`
+- [mann_whitney_u_asymptotic_normal](mann_whitney_u_asymptotic_normal.md) — theorem, 46 decl(s) · `Statlib/HypothesisTesting/Nonparametric/MannWhitneyCLT.lean:105`
+- [mann_whitney_u_asymptotic_normal_general](mann_whitney_u_asymptotic_normal_general.md) — theorem, 41 decl(s) · `Statlib/HypothesisTesting/Nonparametric/MannWhitneyCLT.lean:3018`
+- [mann_whitney_u_consistent](mann_whitney_u_consistent.md) — theorem, 3 decl(s) · `Statlib/HypothesisTesting/Nonparametric/MannWhitneyCLT.lean:6365`
+- [mann_whitney_u_expectation_iid](mann_whitney_u_expectation_iid.md) — theorem, 3 decl(s) · `Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:267`
+- [mann_whitney_u_fluctuation_clt_local](mann_whitney_u_fluctuation_clt_local.md) — theorem, 40 decl(s) · `Statlib/HypothesisTesting/Nonparametric/MannWhitneyCLT.lean:7373`
+- [mann_whitney_u_level](mann_whitney_u_level.md) — theorem, 12 decl(s) · `Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:2295`
+- [mann_whitney_u_pitman_power](mann_whitney_u_pitman_power.md) — theorem, 12 decl(s) · `Statlib/HypothesisTesting/Nonparametric/MannWhitneyCLT.lean:10020`
 - [mle_asymptotic_normal](mle_asymptotic_normal.md) — theorem, 28 decl(s) · `Statlib/HypothesisTesting/Asymptotic/ChiSquareAsymptotics.lean:392`
 - [mlr_anchor_nonstrict](mlr_anchor_nonstrict.md) — lemma, 2 decl(s) · `Statlib/HypothesisTesting/MLR/NPConditions.lean:34`
 - [mlr_stochastic_order](mlr_stochastic_order.md) — theorem, 3 decl(s) · `Statlib/HypothesisTesting/MLR/KarlinRubin.lean:961`
@@ -18,8 +33,12 @@
 - [np_](np___L41.md) — lemma, 3 decl(s) · `Statlib/HypothesisTesting/NeymanPearson/ToTestFunction.lean:41`
 - [np_](np___L52.md) — lemma, 3 decl(s) · `Statlib/HypothesisTesting/NeymanPearson/ToTestFunction.lean:52`
 - [np_toTestFunction](np_toTestFunction.md) — noncomputable def, 4 decl(s) · `Statlib/HypothesisTesting/NeymanPearson/ToTestFunction.lean:64`
+- [ols_estimator_independent_of_residual_variance](ols_estimator_independent_of_residual_variance.md) — theorem, 4 decl(s) · `Statlib/HypothesisTesting/NormalTheory/LinearRegression.lean:368`
 - [one_sample_t_confidence_interval](one_sample_t_confidence_interval.md) — theorem, 16 decl(s) · `Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean:121`
 - [paired_t_test](paired_t_test.md) — theorem, 14 decl(s) · `Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean:440`
+- [permPValue_mem_Icc](permPValue_mem_Icc.md) — theorem, 3 decl(s) · `Statlib/HypothesisTesting/Randomization/OrbitCounting.lean:36`
+- [permPValue_orbit_rank](permPValue_orbit_rank.md) — theorem, 4 decl(s) · `Statlib/HypothesisTesting/Randomization/OrbitCounting.lean:56`
+- [permute_injective](permute_injective.md) — theorem, 2 decl(s) · `Statlib/HypothesisTesting/Randomization/Vocabulary.lean:86`
 - [power_add_typeII_eq_one](power_add_typeII_eq_one.md) — lemma, 5 decl(s) · `Statlib/HypothesisTesting/Bridge.lean:29`
 - [pvalue_antitone](pvalue_antitone.md) — lemma, 3 decl(s) · `Statlib/HypothesisTesting/PValue/DecisionRule.lean:133`
 - [pvalue_bonferroni_fwer](pvalue_bonferroni_fwer.md) — theorem, 5 decl(s) · `Statlib/HypothesisTesting/MultipleTesting/Bonferroni.lean:67`
@@ -30,15 +49,20 @@
 - [pvalue_stochastically_geq_uniform](pvalue_stochastically_geq_uniform.md) — lemma, 3 decl(s) · `Statlib/HypothesisTesting/PValue/Validity.lean:336`
 - [pvalue_threshold_power](pvalue_threshold_power.md) — theorem, 5 decl(s) · `Statlib/HypothesisTesting/PValue/DecisionRule.lean:84`
 - [pvalue_threshold_test_has_level](pvalue_threshold_test_has_level.md) — theorem, 8 decl(s) · `Statlib/HypothesisTesting/PValue/DecisionRule.lean:39`
+- [randomization_test_exact](randomization_test_exact.md) — theorem, 8 decl(s) · `Statlib/HypothesisTesting/Randomization/Validity.lean:134`
+- [randomization_test_valid](randomization_test_valid.md) — theorem, 6 decl(s) · `Statlib/HypothesisTesting/Randomization/Validity.lean:29`
 - [rejectionRegion](rejectionRegion.md) — def, 2 decl(s) · `Statlib/HypothesisTesting/Vocabulary.lean:53`
-- [sign_test_statistic_hoeffding](sign_test_statistic_hoeffding.md) — theorem, 2 decl(s) · `Statlib/HypothesisTesting/Nonparametric/SignTest.lean:16`
-- [signedRankStatistic](signedRankStatistic.md) — def, 2 decl(s) · `Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:17`
+- [score_sample_mean_asymptotic_chisq_d](score_sample_mean_asymptotic_chisq_d.md) — theorem, 68 decl(s) · `Statlib/HypothesisTesting/Asymptotic/MultivariateChiSquareAsymptotics.lean:374`
+- [sign_test_asymptotic_normal](sign_test_asymptotic_normal.md) — theorem, 27 decl(s) · `Statlib/HypothesisTesting/Nonparametric/SignTest.lean:554`
+- [sign_test_level](sign_test_level.md) — theorem, 3 decl(s) · `Statlib/HypothesisTesting/Nonparametric/SignTest.lean:137`
+- [signed_rank_statistic_asymptotic_normal](signed_rank_statistic_asymptotic_normal.md) — theorem, 29 decl(s) · `Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1819`
+- [signed_rank_statistic_level](signed_rank_statistic_level.md) — theorem, 5 decl(s) · `Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1001`
 - [similar_has_level](similar_has_level.md) — lemma, 7 decl(s) · `Statlib/HypothesisTesting/UMPU/Basic.lean:93`
 - [size_singleton_eq_power](size_singleton_eq_power.md) — lemma, 5 decl(s) · `Statlib/HypothesisTesting/UMPU/Boundary.lean:84`
 - [t_statistic_asymptotic_normal](t_statistic_asymptotic_normal.md) — theorem, 36 decl(s) · `Statlib/HypothesisTesting/Asymptotic/TTestAsymptotic.lean:45`
 - [t_test_consistent](t_test_consistent.md) — theorem, 11 decl(s) · `Statlib/HypothesisTesting/Asymptotic/TTestAsymptotic.lean:542`
 - [threshold_test_power_mono](threshold_test_power_mono.md) — lemma, 5 decl(s) · `Statlib/HypothesisTesting/PValue/DecisionRule.lean:96`
-- [totalSS](totalSS.md) — def, 2 decl(s) · `Statlib/HypothesisTesting/NormalTheory/ANOVA.lean:26`
+- [two_sample_ks_distribution_freeness_of_strictMono_cdf](two_sample_ks_distribution_freeness_of_strictMono_cdf.md) — theorem, 8 decl(s) · `Statlib/HypothesisTesting/Nonparametric/KolmogorovSmirnov.lean:645`
 - [two_sample_mean_diff_normal](two_sample_mean_diff_normal.md) — theorem, 3 decl(s) · `Statlib/HypothesisTesting/NormalTheory/SampleMean.lean:109`
 - [two_sample_t_confidence_interval](two_sample_t_confidence_interval.md) — theorem, 17 decl(s) · `Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean:262`
 - [typeIError](typeIError.md) — noncomputable def, 4 decl(s) · `Statlib/HypothesisTesting/Vocabulary.lean:90`
@@ -50,7 +74,10 @@
 - [variance_ratio_confidence_interval](variance_ratio_confidence_interval.md) — theorem, 13 decl(s) · `Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:2617`
 - [variance_ratio_test_size](variance_ratio_test_size.md) — theorem, 12 decl(s) · `Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:2874`
 - [variance_test_size](variance_test_size.md) — theorem, 7 decl(s) · `Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:2826`
+- [wald_confidence_ellipsoid_of_critical_value](wald_confidence_ellipsoid_of_critical_value.md) — theorem, 64 decl(s) · `Statlib/HypothesisTesting/Asymptotic/MultivariateChiSquareAsymptotics.lean:748`
+- [wald_mle_asymptotic_chisq_d](wald_mle_asymptotic_chisq_d.md) — theorem, 54 decl(s) · `Statlib/HypothesisTesting/Asymptotic/MultivariateChiSquareAsymptotics.lean:1134`
 - [wald_statistic_asymptotic_chisq1](wald_statistic_asymptotic_chisq1.md) — theorem, 34 decl(s) · `Statlib/HypothesisTesting/Asymptotic/ChiSquareAsymptotics.lean:548`
-- [withinSS](withinSS.md) — def, 3 decl(s) · `Statlib/HypothesisTesting/NormalTheory/ANOVA.lean:22`
+- [wilcoxon_rank_sum_expectation](wilcoxon_rank_sum_expectation.md) — theorem, 6 decl(s) · `Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:1874`
+- [wilcoxon_rank_sum_variance](wilcoxon_rank_sum_variance.md) — theorem, 14 decl(s) · `Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:2058`
 - [z_confidence_interval](z_confidence_interval.md) — theorem, 6 decl(s) · `Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean:39`
 - [z_test_power](z_test_power.md) — theorem, 2 decl(s) · `Statlib/HypothesisTesting/NormalTheory/ZTest.lean:123`

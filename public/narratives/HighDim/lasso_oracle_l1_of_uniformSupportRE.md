@@ -6,10 +6,10 @@ Closure: 13 declarations across 4 files. Generated from `proof_graph.json` — n
 Reading order (foundations first, headline last):
 
     ◆ `IsInCone` — def · `Statlib/HighDim/Vocabulary/Sparse.lean:49`  _(also used by 9: rip_implies_uniformRE, lasso_oracle_prediction_of_supportRE, lasso_oracle_support_l2_of_supportRE, …)_
-    ◆ `l2NormSq` — noncomputable def · `Statlib/HighDim/Vocabulary/Norms.lean:13`  _(also used by 213: matrixRowVec_norm_sq, offDiagCoeffVec_norm_sq_le_frobenius, offDiagCoeffVec_norm_sq_integral_le_frobenius, …)_
+    ◆ `l2NormSq` — noncomputable def · `Statlib/HighDim/Vocabulary/Norms.lean:13`  _(also used by 231: matrixRowVec_norm_sq, offDiagCoeffVec_norm_sq_le_frobenius, offDiagCoeffVec_norm_sq_integral_le_frobenius, …)_
   ▣ `SatisfiesUniformSupportRE` — structure · `Statlib/HighDim/Vocabulary/DesignMatrix.lean:101`  _(also used by 5: lasso_oracle_prediction_of_uniformSupportRE, lasso_oracle_support_l2_of_uniformSupportRE, sampleSecondMoment_lower_to_SatisfiesUniformSupportRE, …)_
     ◆ `lassoObj` — noncomputable def · `Statlib/HighDim/Regression/LassoOracle.lean:48`
-  ◆ `IsLassoSolution` — def · `Statlib/HighDim/Regression/LassoOracle.lean:53`  _(also used by 13: lasso_oracle_prediction_of_supportRE, lasso_oracle_prediction_of_uniformSupportRE, lasso_oracle_prediction, …)_
+  ◆ `IsLassoSolution` — def · `Statlib/HighDim/Regression/LassoOracle.lean:53`  _(also used by 14: lasso_oracle_prediction_of_supportRE, lasso_oracle_prediction_of_uniformSupportRE, lasso_oracle_prediction, …)_
     ▣ `SatisfiesSupportRE` — structure · `Statlib/HighDim/Vocabulary/DesignMatrix.lean:69`  _(also used by 4: lasso_oracle_prediction_of_supportRE, lasso_oracle_support_l2_of_supportRE, sampleSecondMoment_cone_lower_to_SatisfiesSupportRE, …)_
     · `lasso_basic_inequality` — lemma · `Statlib/HighDim/Regression/LassoOracle.lean:65`  _(also used by 1: lasso_oracle_prediction_of_supportRE)_
     · `lasso_cone_condition` — lemma · `Statlib/HighDim/Regression/LassoOracle.lean:257`  _(also used by 3: lasso_oracle_prediction_of_supportRE, lasso_oracle_support_l2_of_supportRE, lasso_oracle_l2)_

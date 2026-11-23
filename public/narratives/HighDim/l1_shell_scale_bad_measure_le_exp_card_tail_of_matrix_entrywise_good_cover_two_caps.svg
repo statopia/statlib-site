@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/Vocabulary/Norms.lean:13" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:13" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L13" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:13" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M665.23,-196C665.23,-196 628.77,-196 628.77,-196 622.77,-196 616.77,-190 616.77,-184 616.77,-184 616.77,-172 616.77,-172 616.77,-166 622.77,-160 628.77,-160 628.77,-160 665.23,-160 665.23,-160 671.23,-160 677.23,-166 677.23,-172 677.23,-172 677.23,-184 677.23,-184 677.23,-190 671.23,-196 665.23,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="647" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">l2NormSq</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/Vocabulary/Norms.lean:17" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:17" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L17" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:17" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M408,-52C408,-52 378,-52 378,-52 372,-52 366,-46 366,-40 366,-40 366,-28 366,-28 366,-22 372,-16 378,-16 378,-16 408,-16 408,-16 414,-16 420,-22 420,-28 420,-28 420,-40 420,-40 420,-46 414,-52 408,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="393" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">l1Norm</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:690" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:690" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean#L693" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:693" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1085.66,-340C1085.66,-340 926.34,-340 926.34,-340 920.34,-340 914.34,-334 914.34,-328 914.34,-328 914.34,-316 914.34,-316 914.34,-310 920.34,-304 926.34,-304 926.34,-304 1085.66,-304 1085.66,-304 1091.66,-304 1097.66,-310 1097.66,-316 1097.66,-316 1097.66,-328 1097.66,-328 1097.66,-334 1091.66,-340 1085.66,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1006" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">positive_eps_from_half_slack_budget</text>
 </a>
@@ -45,7 +45,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:6215" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:6215" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L6215" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:6215" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M586.37,-268C586.37,-268 407.63,-268 407.63,-268 401.63,-268 395.63,-262 395.63,-256 395.63,-256 395.63,-244 395.63,-244 395.63,-238 401.63,-232 407.63,-232 407.63,-232 586.37,-232 586.37,-232 592.37,-232 598.37,-238 598.37,-244 598.37,-244 598.37,-256 598.37,-256 598.37,-262 592.37,-268 586.37,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="497" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">l1Norm_le_sqrt_card_mul_sqrt_l2NormSq</text>
 </a>
@@ -66,7 +66,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/Geometry/CoveringNumbers.lean:1315" xlink:title="lemma · Statlib/HighDim/Geometry/CoveringNumbers.lean:1315" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Geometry/CoveringNumbers.lean#L1321" xlink:title="lemma · Statlib/HighDim/Geometry/CoveringNumbers.lean:1321" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M472.14,-124C472.14,-124 387.86,-124 387.86,-124 381.86,-124 375.86,-118 375.86,-112 375.86,-112 375.86,-100 375.86,-100 375.86,-94 381.86,-88 387.86,-88 387.86,-88 472.14,-88 472.14,-88 478.14,-88 484.14,-94 484.14,-100 484.14,-100 484.14,-112 484.14,-112 484.14,-118 478.14,-124 472.14,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="430" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">l1Norm_sub_triangle</text>
 </a>
@@ -81,7 +81,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/Vocabulary/Norms.lean:38" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:38" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L38" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:38" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M325.5,-124C325.5,-124 134.5,-124 134.5,-124 128.5,-124 122.5,-118 122.5,-112 122.5,-112 122.5,-100 122.5,-100 122.5,-94 128.5,-88 134.5,-88 134.5,-88 325.5,-88 325.5,-88 331.5,-88 337.5,-94 337.5,-100 337.5,-100 337.5,-112 337.5,-112 337.5,-118 331.5,-124 325.5,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="230" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">abs_sum_mul_le_l1Norm_mul_coord_bound</text>
 </a>
@@ -96,7 +96,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:1117" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:1117" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L1117" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:1117" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M325.94,-196C325.94,-196 96.06,-196 96.06,-196 90.06,-196 84.06,-190 84.06,-184 84.06,-184 84.06,-172 84.06,-172 84.06,-166 90.06,-160 96.06,-160 96.06,-160 325.94,-160 325.94,-160 331.94,-160 337.94,-166 337.94,-172 337.94,-172 337.94,-184 337.94,-184 337.94,-190 331.94,-196 325.94,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="211" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">bilinear_form_entrywise_abs_le_l1Norm_mul_l1Norm</text>
 </a>
@@ -117,7 +117,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:873" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:873" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean#L876" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:876" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M325.87,-268C325.87,-268 48.13,-268 48.13,-268 42.13,-268 36.13,-262 36.13,-256 36.13,-256 36.13,-244 36.13,-244 36.13,-238 42.13,-232 48.13,-232 48.13,-232 325.87,-232 325.87,-232 331.87,-232 337.87,-238 337.87,-244 337.87,-244 337.87,-256 337.87,-256 337.87,-262 331.87,-268 325.87,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="187" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">quadratic_form_l1_lipschitz_of_entrywise_bound_two_caps_aux</text>
 </a>
@@ -138,7 +138,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:969" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:969" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean#L972" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:972" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M551.24,-340C551.24,-340 310.76,-340 310.76,-340 304.76,-340 298.76,-334 298.76,-328 298.76,-328 298.76,-316 298.76,-316 298.76,-310 304.76,-304 310.76,-304 310.76,-304 551.24,-304 551.24,-304 557.24,-304 563.24,-310 563.24,-316 563.24,-316 563.24,-328 563.24,-328 563.24,-334 557.24,-340 551.24,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="431" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">matrix_entrywise_good_to_radius_fluctuation_two_caps</text>
 </a>
@@ -177,7 +177,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:712" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:712" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean#L715" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:715" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M878.24,-268C878.24,-268 687.76,-268 687.76,-268 681.76,-268 675.76,-262 675.76,-256 675.76,-256 675.76,-244 675.76,-244 675.76,-238 681.76,-232 687.76,-232 687.76,-232 878.24,-232 878.24,-232 884.24,-232 890.24,-238 890.24,-244 890.24,-244 890.24,-256 890.24,-256 890.24,-262 884.24,-268 878.24,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="783" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">good_event_to_radius_fluctuation_certificate</text>
 </a>
@@ -198,7 +198,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:1064" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:1064" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean#L1067" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:1067" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M956.42,-412C956.42,-412 667.58,-412 667.58,-412 661.58,-412 655.58,-406 655.58,-400 655.58,-400 655.58,-388 655.58,-388 655.58,-382 661.58,-376 667.58,-376 667.58,-376 956.42,-376 956.42,-376 962.42,-376 968.42,-382 968.42,-388 968.42,-388 968.42,-400 968.42,-400 968.42,-406 962.42,-412 956.42,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="812" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">matrix_entrywise_good_to_radius_fluctuation_certificate_two_caps</text>
 </a>
@@ -237,7 +237,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:752" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:752" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L752" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:752" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1093.89,-196C1093.89,-196 940.11,-196 940.11,-196 934.11,-196 928.11,-190 928.11,-184 928.11,-184 928.11,-172 928.11,-172 928.11,-166 934.11,-160 940.11,-160 940.11,-160 1093.89,-160 1093.89,-160 1099.89,-160 1105.89,-166 1105.89,-172 1105.89,-172 1105.89,-184 1105.89,-184 1105.89,-190 1099.89,-196 1093.89,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1017" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">finite_const_ennreal_sum_ofReal_le</text>
 </a>
@@ -246,7 +246,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:311" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:311" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean#L314" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:314" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1267.89,-268C1267.89,-268 940.11,-268 940.11,-268 934.11,-268 928.11,-262 928.11,-256 928.11,-256 928.11,-244 928.11,-244 928.11,-238 934.11,-232 940.11,-232 940.11,-232 1267.89,-232 1267.89,-232 1273.89,-232 1279.89,-238 1279.89,-244 1279.89,-244 1279.89,-256 1279.89,-256 1279.89,-262 1273.89,-268 1267.89,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1104" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">l1_shell_scale_bad_measure_le_exp_card_tail_of_radius_fluctuation_cover</text>
 </a>
@@ -273,7 +273,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:1145" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:1145" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean#L1148" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:1148" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" stroke-width="3" d="M925.02,-484C925.02,-484 524.98,-484 524.98,-484 518.98,-484 512.98,-478 512.98,-472 512.98,-472 512.98,-460 512.98,-460 512.98,-454 518.98,-448 524.98,-448 524.98,-448 925.02,-448 925.02,-448 931.02,-448 937.02,-454 937.02,-460 937.02,-460 937.02,-472 937.02,-472 937.02,-478 931.02,-484 925.02,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="725" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">l1_shell_scale_bad_measure_le_exp_card_tail_of_matrix_entrywise_good_cover_two_caps</text>
 </a>

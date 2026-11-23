@@ -5,7 +5,7 @@ Closure: 2 declarations across 1 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  ★ `trace_square_commutator_inequality` — theorem · `Statlib/HighDim/MatrixAnalysis/LiebThirring.lean:49`
+  ★ `trace_square_commutator_inequality` — theorem · `Statlib/HighDim/MatrixAnalysis/LiebThirring.lean:50`
 ★ `integer_lieb_thirring_k2` — theorem · `Statlib/HighDim/MatrixAnalysis/LiebThirring.lean:138` **← headline**
 
 ## Dependency diagram

@@ -1,13 +1,13 @@
 # Proof narrative — coparents_moralized
 
-Root: **coparents_moralized** (theorem) `Statlib/Causal/SCM/Theorems.lean:1371` · topic `Causal`
+Root: **coparents_moralized** (theorem) `Statlib/Causal/SCM/Theorems.lean:1372` · topic `Causal`
 Closure: 3 declarations across 3 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 44: parentsIn, mem_parentsIn_iff, DependsOnlyOnParents, …)_
-  ◆ `moralize` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:60`  _(also used by 4: moralize_adj_iff, parent_edge_moralized, skeleton_edge_moralized, …)_
-★ `coparents_moralized` — theorem · `Statlib/Causal/SCM/Theorems.lean:1371` **← headline**
+  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 102: chainPA, gBarXZ, branchPA, …)_
+  ◆ `moralize` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:60`  _(also used by 7: ancestralDAGJoint_moralSeparated_fiber_mass, obsDAGJoint_globalMarkov, moralize_adj_iff, …)_
+★ `coparents_moralized` — theorem · `Statlib/Causal/SCM/Theorems.lean:1372` **← headline**
 
 ## Dependency diagram
 

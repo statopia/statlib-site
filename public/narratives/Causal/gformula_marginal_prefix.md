@@ -1,6 +1,6 @@
 # Proof narrative — gformula_marginal_prefix
 
-Root: **gformula_marginal_prefix** (theorem) `Statlib/Causal/SCM/Theorems.lean:530` · topic `Causal`
+Root: **gformula_marginal_prefix** (theorem) `Statlib/Causal/SCM/Theorems.lean:531` · topic `Causal`
 Closure: 5 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
@@ -9,7 +9,7 @@ Reading order (foundations first, headline last):
   ◆ `PrefixKernelFamily` — abbrev · `Statlib/Causal/SCM/GFormula.lean:50`  _(also used by 11: interveneFamily, DependsOnlyOnParents, InducedPrefixFamily, …)_
   ◆ `uniM` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:43`  _(also used by 4: gformula_pins_intervened, gformula_truncation, gformula_do_decomp, …)_
   ◆ `gformulaJoint` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:65`  _(also used by 6: gformula_joint_markov, gformula_pins_intervened, gformula_truncation, …)_
-★ `gformula_marginal_prefix` — theorem · `Statlib/Causal/SCM/Theorems.lean:530` **← headline**
+★ `gformula_marginal_prefix` — theorem · `Statlib/Causal/SCM/Theorems.lean:531` **← headline**
 
 ## Dependency diagram
 

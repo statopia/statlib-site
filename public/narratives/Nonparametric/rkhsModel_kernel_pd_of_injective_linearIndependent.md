@@ -5,7 +5,7 @@ Closure: 2 declarations across 1 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  ▣ `RKHSModel` — structure · `Statlib/Nonparametric/Vocabulary/RKHS.lean:16`  _(also used by 29: rkhs_eval_bound, rkhsBall_uniform_bound, rkhsBall_lipschitz, …)_
+  ▣ `RKHSModel` — structure · `Statlib/Nonparametric/Vocabulary/RKHS.lean:16`  _(also used by 114: rkhs_eval_bound, rkhsBall_uniform_bound, rkhsBall_lipschitz, …)_
 ★ `rkhsModel_kernel_pd_of_injective_linearIndependent` — theorem · `Statlib/Nonparametric/Vocabulary/RKHS.lean:81` **← headline**
 
 ## Dependency diagram

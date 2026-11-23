@@ -6,7 +6,7 @@ Closure: 3 declarations across 1 files. Generated from `proof_graph.json` — no
 Reading order (foundations first, headline last):
 
   ◆ `rightSingularVectors` — noncomputable def · `Statlib/HighDim/Vocabulary/SVD.lean:122`
-  ◆ `singularValues` — noncomputable def · `Statlib/HighDim/Vocabulary/SVD.lean:108`  _(also used by 2: svd_sorted_exists, nuclearNorm)_
+  ◆ `singularValues` — noncomputable def · `Statlib/HighDim/Vocabulary/SVD.lean:108`  _(also used by 3: fenchel_dual_nuclear_norm_prox, svd_sorted_exists, nuclearNorm)_
 ◆ `leftSingularVectors` — noncomputable def · `Statlib/HighDim/Vocabulary/SVD.lean:134` **← headline**
 
 ## Dependency diagram

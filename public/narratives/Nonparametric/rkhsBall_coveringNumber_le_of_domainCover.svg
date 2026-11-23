@@ -23,7 +23,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/RKHS.lean:16" xlink:title="structure · Statlib/Nonparametric/Vocabulary/RKHS.lean:16" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/RKHS.lean#L16" xlink:title="structure · Statlib/Nonparametric/Vocabulary/RKHS.lean:16" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M412.51,-52C412.51,-52 365.49,-52 365.49,-52 359.49,-52 353.49,-46 353.49,-40 353.49,-40 353.49,-28 353.49,-28 353.49,-22 359.49,-16 365.49,-16 365.49,-16 412.51,-16 412.51,-16 418.51,-16 424.51,-22 424.51,-28 424.51,-28 424.51,-40 424.51,-40 424.51,-46 418.51,-52 412.51,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="389" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">RKHSModel</text>
 </a>
@@ -32,7 +32,7 @@
 <!-- n2 -->
 <g id="node2" class="node">
 <title>n2</title>
-<g id="a_node2"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/KernelMethods.lean:58" xlink:title="def · Statlib/Nonparametric/Vocabulary/KernelMethods.lean:58" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/KernelMethods.lean#L58" xlink:title="def · Statlib/Nonparametric/Vocabulary/KernelMethods.lean:58" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M126.34,-52C126.34,-52 67.66,-52 67.66,-52 61.66,-52 55.66,-46 55.66,-40 55.66,-40 55.66,-28 55.66,-28 55.66,-22 61.66,-16 67.66,-16 67.66,-16 126.34,-16 126.34,-16 132.34,-16 138.34,-22 138.34,-28 138.34,-28 138.34,-40 138.34,-40 138.34,-46 132.34,-52 126.34,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="97" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">kernelMetricSq</text>
 </a>
@@ -41,7 +41,7 @@
 <!-- n3 -->
 <g id="node3" class="node">
 <title>n3</title>
-<g id="a_node3"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/KernelMethods.lean:67" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/KernelMethods.lean:67" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/KernelMethods.lean#L67" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/KernelMethods.lean:67" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M77.23,-124C77.23,-124 30.77,-124 30.77,-124 24.77,-124 18.77,-118 18.77,-112 18.77,-112 18.77,-100 18.77,-100 18.77,-94 24.77,-88 30.77,-88 30.77,-88 77.23,-88 77.23,-88 83.23,-88 89.23,-94 89.23,-100 89.23,-100 89.23,-112 89.23,-112 89.23,-118 83.23,-124 77.23,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="54" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">kernelMetric</text>
 </a>
@@ -56,7 +56,7 @@
 <!-- n5 -->
 <g id="node4" class="node">
 <title>n5</title>
-<g id="a_node4"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L16" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M241.68,-52C241.68,-52 186.32,-52 186.32,-52 180.32,-52 174.32,-46 174.32,-40 174.32,-40 174.32,-28 174.32,-28 174.32,-22 180.32,-16 186.32,-16 186.32,-16 241.68,-16 241.68,-16 247.68,-16 253.68,-22 253.68,-28 253.68,-28 253.68,-40 253.68,-40 253.68,-46 247.68,-52 241.68,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="214" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">FunctionClass</text>
 </a>
@@ -65,7 +65,7 @@
 <!-- n6 -->
 <g id="node5" class="node">
 <title>n6</title>
-<g id="a_node5"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/RKHS.lean:24" xlink:title="def · Statlib/Nonparametric/Vocabulary/RKHS.lean:24" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/RKHS.lean#L24" xlink:title="def · Statlib/Nonparametric/Vocabulary/RKHS.lean:24" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M208,-124C208,-124 178,-124 178,-124 172,-124 166,-118 166,-112 166,-112 166,-100 166,-100 166,-94 172,-88 178,-88 178,-88 208,-88 208,-88 214,-88 220,-94 220,-100 220,-100 220,-112 220,-112 220,-118 214,-124 208,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="193" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">rkhsBall</text>
 </a>
@@ -86,7 +86,7 @@
 <!-- n7 -->
 <g id="node6" class="node">
 <title>n7</title>
-<g id="a_node6"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:32" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:32" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L32" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:32" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M357.52,-124C357.52,-124 250.48,-124 250.48,-124 244.48,-124 238.48,-118 238.48,-112 238.48,-112 238.48,-100 238.48,-100 238.48,-94 244.48,-88 250.48,-88 250.48,-88 357.52,-88 357.52,-88 363.52,-88 369.52,-94 369.52,-100 369.52,-100 369.52,-112 369.52,-112 369.52,-118 363.52,-124 357.52,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="304" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">IsUniformlyBoundedClass</text>
 </a>
@@ -101,7 +101,7 @@
 <!-- n8 -->
 <g id="node7" class="node">
 <title>n8</title>
-<g id="a_node7"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/RKHS.lean:27" xlink:title="theorem · Statlib/Nonparametric/Approximation/RKHS.lean:27" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/RKHS.lean#L27" xlink:title="theorem · Statlib/Nonparametric/Approximation/RKHS.lean:27" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M377.92,-196C377.92,-196 278.08,-196 278.08,-196 272.08,-196 266.08,-190 266.08,-184 266.08,-184 266.08,-172 266.08,-172 266.08,-166 272.08,-160 278.08,-160 278.08,-160 377.92,-160 377.92,-160 383.92,-160 389.92,-166 389.92,-172 389.92,-172 389.92,-184 389.92,-184 389.92,-190 383.92,-196 377.92,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="328" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">rkhsBall_uniform_bound</text>
 </a>
@@ -128,7 +128,7 @@
 <!-- n9 -->
 <g id="node8" class="node">
 <title>n9</title>
-<g id="a_node8"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/RKHS.lean:92" xlink:title="theorem · Statlib/Nonparametric/Approximation/RKHS.lean:92" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/RKHS.lean#L92" xlink:title="theorem · Statlib/Nonparametric/Approximation/RKHS.lean:92" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M196.36,-196C196.36,-196 67.64,-196 67.64,-196 61.64,-196 55.64,-190 55.64,-184 55.64,-184 55.64,-172 55.64,-172 55.64,-166 61.64,-160 67.64,-160 67.64,-160 196.36,-160 196.36,-160 202.36,-160 208.36,-166 208.36,-172 208.36,-172 208.36,-184 208.36,-184 208.36,-190 202.36,-196 196.36,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="132" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">rkhsBall_kernelMetric_lipschitz</text>
 </a>
@@ -161,7 +161,7 @@
 <!-- n10 -->
 <g id="node9" class="node">
 <title>n10</title>
-<g id="a_node9"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/RKHS.lean:215" xlink:title="theorem · Statlib/Nonparametric/Approximation/RKHS.lean:215" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/RKHS.lean#L215" xlink:title="theorem · Statlib/Nonparametric/Approximation/RKHS.lean:215" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M398.33,-268C398.33,-268 195.67,-268 195.67,-268 189.67,-268 183.67,-262 183.67,-256 183.67,-256 183.67,-244 183.67,-244 183.67,-238 189.67,-232 195.67,-232 195.67,-232 398.33,-232 398.33,-232 404.33,-232 410.33,-238 410.33,-244 410.33,-244 410.33,-256 410.33,-256 410.33,-262 404.33,-268 398.33,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="297" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">rkhsBall_exists_sup_cover_le_of_domainCover</text>
 </a>
@@ -200,7 +200,7 @@
 <!-- n1 -->
 <g id="node11" class="node">
 <title>n1</title>
-<g id="a_node11"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:75" xlink:title="def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:75" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean#L75" xlink:title="def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:75" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M528,-196C528,-196 498,-196 498,-196 492,-196 486,-190 486,-184 486,-184 486,-172 486,-172 486,-166 492,-160 498,-160 498,-160 528,-160 528,-160 534,-160 540,-166 540,-172 540,-172 540,-184 540,-184 540,-190 534,-196 528,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="513" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">IsCover</text>
 </a>
@@ -215,7 +215,7 @@
 <!-- n11 -->
 <g id="node10" class="node">
 <title>n11</title>
-<g id="a_node10"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/RKHS.lean:419" xlink:title="theorem · Statlib/Nonparametric/Approximation/RKHS.lean:419" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/RKHS.lean#L419" xlink:title="theorem · Statlib/Nonparametric/Approximation/RKHS.lean:419" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M407.39,-341.2C407.39,-341.2 208.61,-341.2 208.61,-341.2 202.61,-341.2 196.61,-335.2 196.61,-329.2 196.61,-329.2 196.61,-317.2 196.61,-317.2 196.61,-311.2 202.61,-305.2 208.61,-305.2 208.61,-305.2 407.39,-305.2 407.39,-305.2 413.39,-305.2 419.39,-311.2 419.39,-317.2 419.39,-317.2 419.39,-329.2 419.39,-329.2 419.39,-335.2 413.39,-341.2 407.39,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="308" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">rkhsBall_coveringNumber_le_of_domainCover</text>
 </a>
@@ -254,7 +254,7 @@
 <!-- n4 -->
 <g id="node12" class="node">
 <title>n4</title>
-<g id="a_node12"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:81" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:81" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean#L81" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:81" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M563.68,-268C563.68,-268 498.32,-268 498.32,-268 492.32,-268 486.32,-262 486.32,-256 486.32,-256 486.32,-244 486.32,-244 486.32,-238 492.32,-232 498.32,-232 498.32,-232 563.68,-232 563.68,-232 569.68,-232 575.68,-238 575.68,-244 575.68,-244 575.68,-256 575.68,-256 575.68,-262 569.68,-268 563.68,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="531" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">coveringNumber</text>
 </a>

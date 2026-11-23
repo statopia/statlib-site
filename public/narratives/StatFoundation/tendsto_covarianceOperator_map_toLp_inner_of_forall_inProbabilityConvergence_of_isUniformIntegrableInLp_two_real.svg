@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Vocabulary/UniformIntegrability.lean:53" xlink:title="abbrev · Statlib/StatFoundation/Vocabulary/UniformIntegrability.lean:53" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/UniformIntegrability.lean#L53" xlink:title="abbrev · Statlib/StatFoundation/Vocabulary/UniformIntegrability.lean:53" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M275.36,-196C275.36,-196 176.64,-196 176.64,-196 170.64,-196 164.64,-190 164.64,-184 164.64,-184 164.64,-172 164.64,-172 164.64,-166 170.64,-160 176.64,-160 176.64,-160 275.36,-160 275.36,-160 281.36,-160 287.36,-166 287.36,-172 287.36,-172 287.36,-184 287.36,-184 287.36,-190 281.36,-196 275.36,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="226" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">IsUniformIntegrableInLp</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:46" xlink:title="def · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:46" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L46" xlink:title="def · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:46" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M125.36,-124C125.36,-124 36.64,-124 36.64,-124 30.64,-124 24.64,-118 24.64,-112 24.64,-112 24.64,-100 24.64,-100 24.64,-94 30.64,-88 36.64,-88 36.64,-88 125.36,-88 125.36,-88 131.36,-88 137.36,-94 137.36,-100 137.36,-100 137.36,-112 137.36,-112 137.36,-118 131.36,-124 125.36,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="81" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">InProbabilityTailEvent</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:61" xlink:title="def · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:61" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L61" xlink:title="def · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:61" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M134.26,-196C134.26,-196 27.74,-196 27.74,-196 21.74,-196 15.74,-190 15.74,-184 15.74,-184 15.74,-172 15.74,-172 15.74,-166 21.74,-160 27.74,-160 27.74,-160 134.26,-160 134.26,-160 140.26,-160 146.26,-166 146.26,-172 146.26,-172 146.26,-184 146.26,-184 146.26,-190 140.26,-196 134.26,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="81" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">InProbabilityConvergence</text>
 </a>
@@ -51,7 +51,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:214" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:214" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean#L214" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:214" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M378.24,-268C378.24,-268 127.76,-268 127.76,-268 121.76,-268 115.76,-262 115.76,-256 115.76,-256 115.76,-244 115.76,-244 115.76,-238 121.76,-232 127.76,-232 127.76,-232 378.24,-232 378.24,-232 384.24,-232 390.24,-238 390.24,-244 390.24,-244 390.24,-256 390.24,-256 390.24,-262 384.24,-268 378.24,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="253" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">memLp_of_tendstoInMeasure_of_isUniformIntegrableInLp</text>
 </a>
@@ -66,7 +66,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:574" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:574" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L574" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:574" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M424.26,-196C424.26,-196 317.74,-196 317.74,-196 311.74,-196 305.74,-190 305.74,-184 305.74,-184 305.74,-172 305.74,-172 305.74,-166 311.74,-160 317.74,-160 317.74,-160 424.26,-160 424.26,-160 430.26,-160 436.26,-166 436.26,-172 436.26,-172 436.26,-184 436.26,-184 436.26,-190 430.26,-196 424.26,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="371" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">tendstoInMeasure_iff_dist</text>
 </a>
@@ -75,7 +75,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:696" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:696" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L696" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:696" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M625.73,-268C625.73,-268 420.27,-268 420.27,-268 414.27,-268 408.27,-262 408.27,-256 408.27,-256 408.27,-244 408.27,-244 408.27,-238 414.27,-232 420.27,-232 420.27,-232 625.73,-232 625.73,-232 631.73,-232 637.73,-238 637.73,-244 637.73,-244 637.73,-256 637.73,-256 637.73,-262 631.73,-268 625.73,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="523" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">tendstoInMeasure_of_inProbabilityConvergence</text>
 </a>
@@ -96,7 +96,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2458" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2458" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean#L2458" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2458" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M448.32,-340C448.32,-340 121.68,-340 121.68,-340 115.68,-340 109.68,-334 109.68,-328 109.68,-328 109.68,-316 109.68,-316 109.68,-310 115.68,-304 121.68,-304 121.68,-304 448.32,-304 448.32,-304 454.32,-304 460.32,-310 460.32,-316 460.32,-316 460.32,-328 460.32,-328 460.32,-334 454.32,-340 448.32,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="285" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">memLp_two_of_inProbabilityConvergence_of_isUniformIntegrableInLp_two</text>
 </a>
@@ -129,7 +129,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:77" xlink:title="def · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:77" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L77" xlink:title="def · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:77" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M981.47,-52C981.47,-52 910.53,-52 910.53,-52 904.53,-52 898.53,-46 898.53,-40 898.53,-40 898.53,-28 898.53,-28 898.53,-22 904.53,-16 910.53,-16 910.53,-16 981.47,-16 981.47,-16 987.47,-16 993.47,-22 993.47,-28 993.47,-28 993.47,-40 993.47,-40 993.47,-46 987.47,-52 981.47,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="946" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">InLpConvergence</text>
 </a>
@@ -138,7 +138,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Vocabulary/UniformIntegrability.lean:25" xlink:title="abbrev · Statlib/StatFoundation/Vocabulary/UniformIntegrability.lean:25" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/UniformIntegrability.lean#L25" xlink:title="abbrev · Statlib/StatFoundation/Vocabulary/UniformIntegrability.lean:25" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M683.61,-52C683.61,-52 490.39,-52 490.39,-52 484.39,-52 478.39,-46 478.39,-40 478.39,-40 478.39,-28 478.39,-28 478.39,-22 484.39,-16 490.39,-16 490.39,-16 683.61,-16 683.61,-16 689.61,-16 695.61,-22 695.61,-28 695.61,-28 695.61,-40 695.61,-40 695.61,-46 689.61,-52 683.61,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="587" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">HasUniformlyAbsolutelyContinuousLpIntegral</text>
 </a>
@@ -147,7 +147,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:62" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:62" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean#L62" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:62" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M675.52,-124C675.52,-124 260.48,-124 260.48,-124 254.48,-124 248.48,-118 248.48,-112 248.48,-112 248.48,-100 248.48,-100 248.48,-94 254.48,-88 260.48,-88 260.48,-88 675.52,-88 675.52,-88 681.52,-88 687.52,-94 687.52,-100 687.52,-100 687.52,-112 687.52,-112 687.52,-118 681.52,-124 675.52,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="468" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">tendsto_eLpNorm_zero_of_tendstoInMeasure_of_hasUniformlyAbsolutelyContinuousLpIntegral</text>
 </a>
@@ -162,7 +162,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:76" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:76" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean#L76" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:76" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M855.46,-196C855.46,-196 466.54,-196 466.54,-196 460.54,-196 454.54,-190 454.54,-184 454.54,-184 454.54,-172 454.54,-172 454.54,-166 460.54,-160 466.54,-160 466.54,-160 855.46,-160 855.46,-160 861.46,-160 867.46,-166 867.46,-172 867.46,-172 867.46,-184 867.46,-184 867.46,-190 861.46,-196 855.46,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="661" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">inLpConvergence_of_tendstoInMeasure_of_hasUniformlyAbsolutelyContinuousLpIntegral</text>
 </a>
@@ -189,7 +189,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:90" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:90" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean#L90" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:90" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M983.77,-268C983.77,-268 688.23,-268 688.23,-268 682.23,-268 676.23,-262 676.23,-256 676.23,-256 676.23,-244 676.23,-244 676.23,-238 682.23,-232 688.23,-232 688.23,-232 983.77,-232 983.77,-232 989.77,-232 995.77,-238 995.77,-244 995.77,-244 995.77,-256 995.77,-256 995.77,-262 989.77,-268 983.77,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="836" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">inLpConvergence_of_tendstoInMeasure_of_isUniformIntegrableInLp</text>
 </a>
@@ -216,7 +216,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2469" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2469" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean#L2469" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2469" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M708.84,-412C708.84,-412 337.16,-412 337.16,-412 331.16,-412 325.16,-406 325.16,-400 325.16,-400 325.16,-388 325.16,-388 325.16,-382 331.16,-376 337.16,-376 337.16,-376 708.84,-376 708.84,-376 714.84,-376 720.84,-382 720.84,-388 720.84,-388 720.84,-400 720.84,-400 720.84,-406 714.84,-412 708.84,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="523" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">inLpConvergence_two_of_inProbabilityConvergence_of_isUniformIntegrableInLp_two</text>
 </a>
@@ -261,7 +261,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1686" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1686" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean#L1686" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1686" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1802.2,-196C1802.2,-196 1547.8,-196 1547.8,-196 1541.8,-196 1535.8,-190 1535.8,-184 1535.8,-184 1535.8,-172 1535.8,-172 1535.8,-166 1541.8,-160 1547.8,-160 1547.8,-160 1802.2,-160 1802.2,-160 1808.2,-160 1814.2,-166 1814.2,-172 1814.2,-172 1814.2,-184 1814.2,-184 1814.2,-190 1808.2,-196 1802.2,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1675" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">inner_continuousLinearMap_apply_eq_sum_basisFun_real</text>
 </a>
@@ -270,7 +270,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1700" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1700" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean#L1700" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1700" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1460.07,-124C1460.07,-124 1247.93,-124 1247.93,-124 1241.93,-124 1235.93,-118 1235.93,-112 1235.93,-112 1235.93,-100 1235.93,-100 1235.93,-94 1241.93,-88 1247.93,-88 1247.93,-88 1460.07,-88 1460.07,-88 1466.07,-88 1472.07,-94 1472.07,-100 1472.07,-100 1472.07,-112 1472.07,-112 1472.07,-118 1466.07,-124 1460.07,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1354" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">memLp_id_map_toLp_of_forall_memLp_two_real</text>
 </a>
@@ -279,7 +279,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1710" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1710" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean#L1710" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1710" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1505.38,-196C1505.38,-196 1202.62,-196 1202.62,-196 1196.62,-196 1190.62,-190 1190.62,-184 1190.62,-184 1190.62,-172 1190.62,-172 1190.62,-166 1196.62,-160 1202.62,-160 1202.62,-160 1505.38,-160 1505.38,-160 1511.38,-160 1517.38,-166 1517.38,-172 1517.38,-172 1517.38,-184 1517.38,-184 1517.38,-190 1511.38,-196 1505.38,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1354" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">covarianceOperator_map_toLp_basisFun_inner_eq_integral_mul_real</text>
 </a>
@@ -294,7 +294,7 @@
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<g id="a_node17"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1729" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1729" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean#L1729" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1729" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1711.53,-268C1711.53,-268 1430.47,-268 1430.47,-268 1424.47,-268 1418.47,-262 1418.47,-256 1418.47,-256 1418.47,-244 1418.47,-244 1418.47,-238 1424.47,-232 1430.47,-232 1430.47,-232 1711.53,-232 1711.53,-232 1717.53,-232 1723.53,-238 1723.53,-244 1723.53,-244 1723.53,-256 1723.53,-256 1723.53,-262 1717.53,-268 1711.53,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1571" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">covarianceOperator_map_toLp_inner_eq_sum_integral_mul_real</text>
 </a>
@@ -315,7 +315,7 @@
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<g id="a_node18"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1874" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1874" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean#L1874" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1874" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1738.22,-340C1738.22,-340 1403.78,-340 1403.78,-340 1397.78,-340 1391.78,-334 1391.78,-328 1391.78,-328 1391.78,-316 1391.78,-316 1391.78,-310 1397.78,-304 1403.78,-304 1403.78,-304 1738.22,-304 1738.22,-304 1744.22,-304 1750.22,-310 1750.22,-316 1750.22,-316 1750.22,-328 1750.22,-328 1750.22,-334 1744.22,-340 1738.22,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1571" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">tendsto_covarianceOperator_map_toLp_inner_of_pairwise_integral_mul_real</text>
 </a>
@@ -330,7 +330,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<g id="a_node19"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1046" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1046" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L1046" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1046" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1160.9,-124C1160.9,-124 997.1,-124 997.1,-124 991.1,-124 985.1,-118 985.1,-112 985.1,-112 985.1,-100 985.1,-100 985.1,-94 991.1,-88 997.1,-88 997.1,-88 1160.9,-88 1160.9,-88 1166.9,-88 1172.9,-94 1172.9,-100 1172.9,-100 1172.9,-112 1172.9,-112 1172.9,-118 1166.9,-124 1160.9,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1079" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">inLpConvergence_iff_tendsto_Lp_toLp</text>
 </a>
@@ -345,7 +345,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<g id="a_node20"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1059" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1059" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L1059" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1059" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1141.18,-196C1141.18,-196 976.82,-196 976.82,-196 970.82,-196 964.82,-190 964.82,-184 964.82,-184 964.82,-172 964.82,-172 964.82,-166 970.82,-160 976.82,-160 976.82,-160 1141.18,-160 1141.18,-160 1147.18,-160 1153.18,-166 1153.18,-172 1153.18,-172 1153.18,-184 1153.18,-184 1153.18,-190 1147.18,-196 1141.18,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1059" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">tendsto_Lp_toLp_of_inLpConvergence</text>
 </a>
@@ -366,7 +366,7 @@
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<g id="a_node21"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1941" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1941" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean#L1941" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1941" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1292.02,-268C1292.02,-268 1065.98,-268 1065.98,-268 1059.98,-268 1053.98,-262 1053.98,-256 1053.98,-256 1053.98,-244 1053.98,-244 1053.98,-238 1059.98,-232 1065.98,-232 1065.98,-232 1292.02,-232 1292.02,-232 1298.02,-232 1304.02,-238 1304.02,-244 1304.02,-244 1304.02,-256 1304.02,-256 1304.02,-262 1298.02,-268 1292.02,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1179" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">tendsto_integral_mul_of_inLpConvergence_two_real</text>
 </a>
@@ -387,7 +387,7 @@
 <!-- n21 -->
 <g id="node22" class="node">
 <title>n21</title>
-<g id="a_node22"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1997" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1997" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean#L1997" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:1997" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1361.76,-340C1361.76,-340 1066.24,-340 1066.24,-340 1060.24,-340 1054.24,-334 1054.24,-328 1054.24,-328 1054.24,-316 1054.24,-316 1054.24,-310 1060.24,-304 1066.24,-304 1066.24,-304 1361.76,-304 1361.76,-304 1367.76,-304 1373.76,-310 1373.76,-316 1373.76,-316 1373.76,-328 1373.76,-328 1373.76,-334 1367.76,-340 1361.76,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1214" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">tendsto_pairwise_integral_mul_of_forall_inLpConvergence_two_real</text>
 </a>
@@ -408,7 +408,7 @@
 <!-- n22 -->
 <g id="node23" class="node">
 <title>n22</title>
-<g id="a_node23"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2122" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2122" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean#L2122" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2122" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1306.24,-412C1306.24,-412 941.76,-412 941.76,-412 935.76,-412 929.76,-406 929.76,-400 929.76,-400 929.76,-388 929.76,-388 929.76,-382 935.76,-376 941.76,-376 941.76,-376 1306.24,-376 1306.24,-376 1312.24,-376 1318.24,-382 1318.24,-388 1318.24,-388 1318.24,-400 1318.24,-400 1318.24,-406 1312.24,-412 1306.24,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1124" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">tendsto_covarianceOperator_map_toLp_inner_of_forall_inLpConvergence_two_real</text>
 </a>
@@ -435,7 +435,7 @@
 <!-- n23 -->
 <g id="node24" class="node">
 <title>n23</title>
-<g id="a_node24"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2750" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2750" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean#L2750" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2750" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M673.83,-484C673.83,-484 148.17,-484 148.17,-484 142.17,-484 136.17,-478 136.17,-472 136.17,-472 136.17,-460 136.17,-460 136.17,-454 142.17,-448 148.17,-448 148.17,-448 673.83,-448 673.83,-448 679.83,-448 685.83,-454 685.83,-460 685.83,-460 685.83,-472 685.83,-472 685.83,-478 679.83,-484 673.83,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="411" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">tendsto_covarianceOperator_map_toLp_inner_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real</text>
 </a>

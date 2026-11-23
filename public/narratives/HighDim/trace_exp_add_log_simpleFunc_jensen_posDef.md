@@ -1,7 +1,7 @@
 # Proof narrative — trace_exp_add_log_simpleFunc_jensen_posDef
 
 Root: **trace_exp_add_log_simpleFunc_jensen_posDef** (theorem) `Statlib/HighDim/MatrixAnalysis/LiebTraceConcavity.lean:198` · topic `HighDim`
-Closure: 43 declarations across 11 files. Generated from `proof_graph.json` — no files were moved.
+Closure: 45 declarations across 12 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
@@ -18,6 +18,7 @@ Reading order (foundations first, headline last):
             ◆ `perspectiveInner` — noncomputable def · `Statlib/HighDim/MatrixAnalysis/RelativeEntropyJointConvex.lean:101`
             ◆ `leftMulKronecker` — def · `Statlib/HighDim/MatrixAnalysis/RelativeEntropyJointConvex.lean:16`
             ◆ `rightMulKronecker` — def · `Statlib/HighDim/MatrixAnalysis/RelativeEntropyJointConvex.lean:22`
+            ◆ `vec` — noncomputable def · `Statlib/HighDim/Vocabulary/MatrixCompletion.lean:171`  _(also used by 6: dual_certificate_criterion, tangent_projection_algebra, tangentVec, …)_
             ◆ `hilbertSchmidtVecOne` — def · `Statlib/HighDim/MatrixAnalysis/RelativeEntropyJointConvex.lean:27`
             · `leftMulKronecker_posDef` — lemma · `Statlib/HighDim/MatrixAnalysis/RelativeEntropyJointConvex.lean:66`
             · `rightMulKronecker_posDef` — lemma · `Statlib/HighDim/MatrixAnalysis/RelativeEntropyJointConvex.lean:70`
@@ -32,10 +33,11 @@ Reading order (foundations first, headline last):
             · `rightMulKronecker_add` — lemma · `Statlib/HighDim/MatrixAnalysis/RelativeEntropyJointConvex.lean:48`
             · `rightMulKronecker_smul` — lemma · `Statlib/HighDim/MatrixAnalysis/RelativeEntropyJointConvex.lean:52`
             · `rightMulKronecker_convex` — lemma · `Statlib/HighDim/MatrixAnalysis/RelativeEntropyJointConvex.lean:61`
+            ◆ `F` — def · `Statlib/HighDim/Vocabulary/MatrixCompletion.lean:59`  _(also used by 57: empiricalCovarianceGap_expectation_bounded, deterministic_l1_lipschitz_profile_rademacher_complexity_bound, deterministic_l1_square_residual_decomposition_sample_channel_bound, …)_
             ★ `matrix_integrable_of_entry_integrable` — theorem · `Statlib/HighDim/MatrixAnalysis/TraceExp.lean:298`  _(also used by 5: matrix_integral_eq_zero_of_hasZeroMean, matrix_lieb_one_step_trace, single_exp_integral_le_quadratic_matrix, …)_
             ★ `matrix_entry_abs_le_l2_opNorm_rect` — private theorem · `Statlib/HighDim/MatrixAnalysis/TraceExp.lean:256`
             ◆ `matrixEntryCLM` — private def · `Statlib/HighDim/MatrixAnalysis/TraceExp.lean:281`
-            ★ `matrix_integral_apply_of_integrable` — theorem · `Statlib/HighDim/MatrixAnalysis/TraceExp.lean:291`  _(also used by 7: matrix_integral_eq_zero_of_hasZeroMean, matrix_integral_posDef_of_ae, matrix_trace_integral_of_integrable, …)_
+            ★ `matrix_integral_apply_of_integrable` — theorem · `Statlib/HighDim/MatrixAnalysis/TraceExp.lean:291`  _(also used by 8: matrix_integral_eq_zero_of_hasZeroMean, matrix_integral_posDef_of_ae, matrix_trace_integral_of_integrable, …)_
             ★ `matrix_log_integral_rep` — theorem · `Statlib/HighDim/MatrixAnalysis/MatrixLogIntegralRep.lean:8`  _(also used by 1: golden_thompson)_
             ★ `lieb_ruskai_conj_inv_jointly_convex` — theorem · `Statlib/HighDim/MatrixAnalysis/LiebRuskaiConjInvJointlyConvex.lean:7`  _(also used by 2: resolvent_loewner_convex, resolvent_trace_convex)_
             ★ `matrix_integral_posSemidef_of_ae` — theorem · `Statlib/HighDim/MatrixAnalysis/TraceExp.lean:316`  _(also used by 4: matrix_integral_posDef_of_ae, matrix_integral_sub_posSemidef_of_ae, matrix_laplace_one_step_of_trace_exp_add_le, …)_
@@ -66,36 +68,38 @@ flowchart TD
   n10["◆ perspectiveInner"]
   n11["◆ leftMulKronecker"]
   n12["◆ rightMulKronecker"]
-  n13["◆ hilbertSchmidtVecOne"]
-  n14["· leftMulKronecker_posDef"]
-  n15["· rightMulKronecker_posDef"]
-  n16["· leftMulKronecker_comm_rightMulKronecker"]
-  n17["★ real_matrix_exp_log_of_posDef"]
-  n18["· leftMulKronecker_mulVec_vec"]
-  n19["· rightMulKronecker_mulVec_vec"]
-  n20["· quantumRelativeEntropy_eq_perspectiveInner"]
-  n21["· leftMulKronecker_add"]
-  n22["· leftMulKronecker_smul"]
-  n23["· leftMulKronecker_convex"]
-  n24["· rightMulKronecker_add"]
-  n25["· rightMulKronecker_smul"]
-  n26["· rightMulKronecker_convex"]
-  n27["★ matrix_integrable_of_entry_integrable"]
-  n28["★ matrix_entry_abs_le_l2_opNorm_rect"]
-  n29["◆ matrixEntryCLM"]
-  n30["★ matrix_integral_apply_of_integrable"]
-  n31["★ matrix_log_integral_rep"]
-  n32["★ lieb_ruskai_conj_inv_jointly_convex"]
-  n33["★ matrix_integral_posSemidef_of_ae"]
-  n34["★ op_convex_mul_log"]
-  n35["★ hansen_pedersen_jensen_mul_log"]
-  n36["· perspectiveInner_jointConvex"]
-  n37["★ quantumRelativeEntropy_jointConvex"]
-  n38["★ relative_entropy_joint_convex"]
-  n39["★ trace_exp_add_log_concave_two_point"]
-  n40["★ trace_exp_add_log_concave"]
-  n41["★ trace_exp_add_log_finset_jensen_posDef"]
-  n42["★ trace_exp_add_log_simpleFunc_jensen_posDef"]
+  n13["◆ vec"]
+  n14["◆ hilbertSchmidtVecOne"]
+  n15["· leftMulKronecker_posDef"]
+  n16["· rightMulKronecker_posDef"]
+  n17["· leftMulKronecker_comm_rightMulKronecker"]
+  n18["★ real_matrix_exp_log_of_posDef"]
+  n19["· leftMulKronecker_mulVec_vec"]
+  n20["· rightMulKronecker_mulVec_vec"]
+  n21["· quantumRelativeEntropy_eq_perspectiveInner"]
+  n22["· leftMulKronecker_add"]
+  n23["· leftMulKronecker_smul"]
+  n24["· leftMulKronecker_convex"]
+  n25["· rightMulKronecker_add"]
+  n26["· rightMulKronecker_smul"]
+  n27["· rightMulKronecker_convex"]
+  n28["◆ F"]
+  n29["★ matrix_integrable_of_entry_integrable"]
+  n30["★ matrix_entry_abs_le_l2_opNorm_rect"]
+  n31["◆ matrixEntryCLM"]
+  n32["★ matrix_integral_apply_of_integrable"]
+  n33["★ matrix_log_integral_rep"]
+  n34["★ lieb_ruskai_conj_inv_jointly_convex"]
+  n35["★ matrix_integral_posSemidef_of_ae"]
+  n36["★ op_convex_mul_log"]
+  n37["★ hansen_pedersen_jensen_mul_log"]
+  n38["· perspectiveInner_jointConvex"]
+  n39["★ quantumRelativeEntropy_jointConvex"]
+  n40["★ relative_entropy_joint_convex"]
+  n41["★ trace_exp_add_log_concave_two_point"]
+  n42["★ trace_exp_add_log_concave"]
+  n43["★ trace_exp_add_log_finset_jensen_posDef"]
+  n44["★ trace_exp_add_log_simpleFunc_jensen_posDef"]
   n1 --> n0
   n6 --> n5
   n8 --> n6
@@ -104,78 +108,84 @@ flowchart TD
   n9 --> n6
   n9 --> n7
   n9 --> n8
-  n14 --> n11
-  n15 --> n12
-  n16 --> n11
+  n14 --> n13
+  n15 --> n11
   n16 --> n12
-  n18 --> n11
-  n19 --> n12
-  n20 --> n3
-  n20 --> n10
-  n20 --> n11
+  n17 --> n11
+  n17 --> n12
+  n19 --> n11
+  n19 --> n13
   n20 --> n12
   n20 --> n13
-  n20 --> n14
-  n20 --> n15
-  n20 --> n16
-  n20 --> n4
-  n20 --> n17
-  n20 --> n18
-  n20 --> n19
+  n21 --> n3
+  n21 --> n10
   n21 --> n11
+  n21 --> n12
+  n21 --> n14
+  n21 --> n15
+  n21 --> n16
+  n21 --> n17
+  n21 --> n4
+  n21 --> n18
+  n21 --> n13
+  n21 --> n19
+  n21 --> n20
   n22 --> n11
   n23 --> n11
-  n23 --> n21
-  n23 --> n22
-  n24 --> n12
+  n24 --> n11
+  n24 --> n22
+  n24 --> n23
   n25 --> n12
   n26 --> n12
-  n26 --> n24
-  n26 --> n25
-  n29 --> n28
-  n30 --> n29
-  n31 --> n27
+  n27 --> n12
+  n27 --> n25
+  n27 --> n26
   n31 --> n30
-  n33 --> n30
+  n32 --> n31
+  n33 --> n28
   n33 --> n29
-  n34 --> n31
-  n34 --> n32
-  n34 --> n33
-  n35 --> n34
-  n35 --> n4
-  n35 --> n17
+  n33 --> n32
+  n35 --> n32
   n35 --> n31
-  n35 --> n30
-  n35 --> n33
-  n36 --> n10
-  n36 --> n11
-  n36 --> n12
-  n36 --> n13
-  n36 --> n14
-  n36 --> n15
-  n36 --> n23
-  n36 --> n26
-  n36 --> n16
-  n36 --> n4
+  n36 --> n33
+  n36 --> n34
   n36 --> n35
-  n37 --> n3
-  n37 --> n10
-  n37 --> n11
-  n37 --> n12
-  n37 --> n13
-  n37 --> n20
   n37 --> n36
-  n38 --> n3
+  n37 --> n4
+  n37 --> n18
+  n37 --> n33
+  n37 --> n28
+  n37 --> n32
+  n37 --> n35
+  n38 --> n10
+  n38 --> n11
+  n38 --> n12
+  n38 --> n14
+  n38 --> n15
+  n38 --> n16
+  n38 --> n24
+  n38 --> n27
+  n38 --> n17
+  n38 --> n4
   n38 --> n37
-  n39 --> n2
-  n39 --> n9
   n39 --> n3
+  n39 --> n10
+  n39 --> n11
+  n39 --> n12
+  n39 --> n14
+  n39 --> n21
   n39 --> n38
-  n40 --> n1
+  n40 --> n3
   n40 --> n39
+  n41 --> n2
+  n41 --> n9
+  n41 --> n3
   n41 --> n40
+  n42 --> n1
   n42 --> n41
-  class n42 headline;
+  n43 --> n42
+  n44 --> n43
+  class n44 headline;
   classDef headline fill:#ffe08a,stroke:#d4a017,stroke-width:2px;
   classDef axiomNode fill:#ffd0d0,stroke:#c0392b,stroke-dasharray:4 2;
 ```

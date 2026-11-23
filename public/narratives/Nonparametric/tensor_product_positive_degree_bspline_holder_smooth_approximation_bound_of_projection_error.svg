@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L16" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2280.68,-268C2280.68,-268 2225.32,-268 2225.32,-268 2219.32,-268 2213.32,-262 2213.32,-256 2213.32,-256 2213.32,-244 2213.32,-244 2213.32,-238 2219.32,-232 2225.32,-232 2225.32,-232 2280.68,-232 2280.68,-232 2286.68,-232 2292.68,-238 2292.68,-244 2292.68,-244 2292.68,-256 2292.68,-256 2292.68,-262 2286.68,-268 2280.68,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="2253" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">FunctionClass</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:44" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:44" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L44" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:44" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2183.8,-268C2183.8,-268 2116.2,-268 2116.2,-268 2110.2,-268 2104.2,-262 2104.2,-256 2104.2,-256 2104.2,-244 2104.2,-244 2104.2,-238 2110.2,-232 2116.2,-232 2116.2,-232 2183.8,-232 2183.8,-232 2189.8,-232 2195.8,-238 2195.8,-244 2195.8,-244 2195.8,-256 2195.8,-256 2195.8,-262 2189.8,-268 2183.8,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="2150" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">IsHolderFunction</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:73" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:73" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L77" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:77" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2120.03,-340C2120.03,-340 2017.97,-340 2017.97,-340 2011.97,-340 2005.97,-334 2005.97,-328 2005.97,-328 2005.97,-316 2005.97,-316 2005.97,-310 2011.97,-304 2017.97,-304 2017.97,-304 2120.03,-304 2120.03,-304 2126.03,-304 2132.03,-310 2132.03,-316 2132.03,-316 2132.03,-328 2132.03,-328 2132.03,-334 2126.03,-340 2120.03,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="2069" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">IsHolderSmoothFunction</text>
 </a>
@@ -51,7 +51,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:60" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:60" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L64" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:64" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2218.24,-340C2218.24,-340 2181.76,-340 2181.76,-340 2175.76,-340 2169.76,-334 2169.76,-328 2169.76,-328 2169.76,-316 2169.76,-316 2169.76,-310 2175.76,-304 2181.76,-304 2181.76,-304 2218.24,-304 2218.24,-304 2224.24,-304 2230.24,-310 2230.24,-316 2230.24,-316 2230.24,-328 2230.24,-328 2230.24,-334 2224.24,-340 2218.24,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="2200" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">holderBall</text>
 </a>
@@ -72,7 +72,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:86" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:86" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L90" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:90" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2186.47,-412C2186.47,-412 2115.53,-412 2115.53,-412 2109.53,-412 2103.53,-406 2103.53,-400 2103.53,-400 2103.53,-388 2103.53,-388 2103.53,-382 2109.53,-376 2115.53,-376 2115.53,-376 2186.47,-376 2186.47,-376 2192.47,-376 2198.47,-382 2198.47,-388 2198.47,-388 2198.47,-400 2198.47,-400 2198.47,-406 2192.47,-412 2186.47,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="2151" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">holderSmoothBall</text>
 </a>
@@ -105,7 +105,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Sieve.lean:27" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Sieve.lean:27" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Sieve.lean#L27" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Sieve.lean:27" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1362.51,-52C1362.51,-52 1305.49,-52 1305.49,-52 1299.49,-52 1293.49,-46 1293.49,-40 1293.49,-40 1293.49,-28 1293.49,-28 1293.49,-22 1299.49,-16 1305.49,-16 1305.49,-16 1362.51,-16 1362.51,-16 1368.51,-16 1374.51,-22 1374.51,-28 1374.51,-28 1374.51,-40 1374.51,-40 1374.51,-46 1368.51,-52 1362.51,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="1334" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">seriesFunction</text>
 </a>
@@ -114,7 +114,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:21" xlink:title="structure · Statlib/Nonparametric/Vocabulary/Spline.lean:21" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L21" xlink:title="structure · Statlib/Nonparametric/Vocabulary/Spline.lean:21" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M870.36,-196C870.36,-196 751.64,-196 751.64,-196 745.64,-196 739.64,-190 739.64,-184 739.64,-184 739.64,-172 739.64,-172 739.64,-166 745.64,-160 751.64,-160 751.64,-160 870.36,-160 870.36,-160 876.36,-160 882.36,-166 882.36,-172 882.36,-172 882.36,-184 882.36,-184 882.36,-190 876.36,-196 870.36,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="811" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">TensorProductSplineSystem</text>
 </a>
@@ -123,7 +123,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:158" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:158" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L158" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:158" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M804.53,-268C804.53,-268 697.47,-268 697.47,-268 691.47,-268 685.47,-262 685.47,-256 685.47,-256 685.47,-244 685.47,-244 685.47,-238 691.47,-232 697.47,-232 697.47,-232 804.53,-232 804.53,-232 810.53,-232 816.53,-238 816.53,-244 816.53,-244 816.53,-256 816.53,-256 816.53,-262 810.53,-268 804.53,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="751" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductSplineSieve</text>
 </a>
@@ -138,7 +138,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:31" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:31" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L31" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:31" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M590.2,-988C590.2,-988 439.8,-988 439.8,-988 433.8,-988 427.8,-982 427.8,-976 427.8,-976 427.8,-964 427.8,-964 427.8,-958 433.8,-952 439.8,-952 439.8,-952 590.2,-952 590.2,-952 596.2,-952 602.2,-958 602.2,-964 602.2,-964 602.2,-976 602.2,-976 602.2,-982 596.2,-988 590.2,-988"/>
 <text xml:space="preserve" text-anchor="middle" x="515" y="-967" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductSplineSystemOfBasis</text>
 </a>
@@ -153,7 +153,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:82" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:82" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L82" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:82" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M358.21,-988C358.21,-988 227.79,-988 227.79,-988 221.79,-988 215.79,-982 215.79,-976 215.79,-976 215.79,-964 215.79,-964 215.79,-958 221.79,-952 227.79,-952 227.79,-952 358.21,-952 358.21,-952 364.21,-952 370.21,-958 370.21,-964 370.21,-964 370.21,-976 370.21,-976 370.21,-982 364.21,-988 358.21,-988"/>
 <text xml:space="preserve" text-anchor="middle" x="293" y="-967" font-family="Helvetica,sans-Serif" font-size="10.00">positiveDegreeCardinalBSpline</text>
 </a>
@@ -162,7 +162,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:89" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:89" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L89" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:89" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M542.09,-1060C542.09,-1060 413.91,-1060 413.91,-1060 407.91,-1060 401.91,-1054 401.91,-1048 401.91,-1048 401.91,-1036 401.91,-1036 401.91,-1030 407.91,-1024 413.91,-1024 413.91,-1024 542.09,-1024 542.09,-1024 548.09,-1024 554.09,-1030 554.09,-1036 554.09,-1036 554.09,-1048 554.09,-1048 554.09,-1054 548.09,-1060 542.09,-1060"/>
 <text xml:space="preserve" text-anchor="middle" x="478" y="-1039" font-family="Helvetica,sans-Serif" font-size="10.00">positiveDegreeUniformBSpline</text>
 </a>
@@ -177,7 +177,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:46" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:46" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L46" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:46" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M146.08,-988C146.08,-988 47.92,-988 47.92,-988 41.92,-988 35.92,-982 35.92,-976 35.92,-976 35.92,-964 35.92,-964 35.92,-958 41.92,-952 47.92,-952 47.92,-952 146.08,-952 146.08,-952 152.08,-952 158.08,-958 158.08,-964 158.08,-964 158.08,-976 158.08,-976 158.08,-982 152.08,-988 146.08,-988"/>
 <text xml:space="preserve" text-anchor="middle" x="97" y="-967" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductGridEquiv</text>
 </a>
@@ -186,7 +186,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:52" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:52" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L52" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:52" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M145.81,-1060C145.81,-1060 48.19,-1060 48.19,-1060 42.19,-1060 36.19,-1054 36.19,-1048 36.19,-1048 36.19,-1036 36.19,-1036 36.19,-1030 42.19,-1024 48.19,-1024 48.19,-1024 145.81,-1024 145.81,-1024 151.81,-1024 157.81,-1030 157.81,-1036 157.81,-1036 157.81,-1048 157.81,-1048 157.81,-1054 151.81,-1060 145.81,-1060"/>
 <text xml:space="preserve" text-anchor="middle" x="97" y="-1039" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductGridIndex</text>
 </a>
@@ -201,7 +201,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:93" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:93" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L93" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:93" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M522.49,-1132C522.49,-1132 341.51,-1132 341.51,-1132 335.51,-1132 329.51,-1126 329.51,-1120 329.51,-1120 329.51,-1108 329.51,-1108 329.51,-1102 335.51,-1096 341.51,-1096 341.51,-1096 522.49,-1096 522.49,-1096 528.49,-1096 534.49,-1102 534.49,-1108 534.49,-1108 534.49,-1120 534.49,-1120 534.49,-1126 528.49,-1132 522.49,-1132"/>
 <text xml:space="preserve" text-anchor="middle" x="432" y="-1111" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductPositiveDegreeBSplineBasis</text>
 </a>
@@ -222,7 +222,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:101" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:101" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L101" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:101" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M647.94,-1204C647.94,-1204 458.06,-1204 458.06,-1204 452.06,-1204 446.06,-1198 446.06,-1192 446.06,-1192 446.06,-1180 446.06,-1180 446.06,-1174 452.06,-1168 458.06,-1168 458.06,-1168 647.94,-1168 647.94,-1168 653.94,-1168 659.94,-1174 659.94,-1180 659.94,-1180 659.94,-1192 659.94,-1192 659.94,-1198 653.94,-1204 647.94,-1204"/>
 <text xml:space="preserve" text-anchor="middle" x="553" y="-1183" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductPositiveDegreeBSplineSystem</text>
 </a>
@@ -261,7 +261,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Risk.lean:60" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Risk.lean:60" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Risk.lean#L60" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Risk.lean:60" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1809.25,-52C1809.25,-52 1712.75,-52 1712.75,-52 1706.75,-52 1700.75,-46 1700.75,-40 1700.75,-40 1700.75,-28 1700.75,-28 1700.75,-22 1706.75,-16 1712.75,-16 1712.75,-16 1809.25,-16 1809.25,-16 1815.25,-16 1821.25,-22 1821.25,-28 1821.25,-28 1821.25,-40 1821.25,-40 1821.25,-46 1815.25,-52 1809.25,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="1761" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">integratedSquaredError</text>
 </a>
@@ -270,7 +270,7 @@
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<g id="a_node17"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Sieve.lean:42" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Sieve.lean:42" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Sieve.lean#L42" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Sieve.lean:42" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1907.74,-124C1907.74,-124 1806.26,-124 1806.26,-124 1800.26,-124 1794.26,-118 1794.26,-112 1794.26,-112 1794.26,-100 1794.26,-100 1794.26,-94 1800.26,-88 1806.26,-88 1806.26,-88 1907.74,-88 1907.74,-88 1913.74,-88 1919.74,-94 1919.74,-100 1919.74,-100 1919.74,-112 1919.74,-112 1919.74,-118 1913.74,-124 1907.74,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1857" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">sieveApproximationError</text>
 </a>
@@ -291,7 +291,7 @@
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<g id="a_node18"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:306" xlink:title="structure · Statlib/Nonparametric/Vocabulary/Spline.lean:306" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L306" xlink:title="structure · Statlib/Nonparametric/Vocabulary/Spline.lean:306" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M262.43,-484C262.43,-484 87.57,-484 87.57,-484 81.57,-484 75.57,-478 75.57,-472 75.57,-472 75.57,-460 75.57,-460 75.57,-454 81.57,-448 87.57,-448 87.57,-448 262.43,-448 262.43,-448 268.43,-448 274.43,-454 274.43,-460 274.43,-460 274.43,-472 274.43,-472 274.43,-478 268.43,-484 262.43,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="175" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">TensorProductSplineProjectionCertificate</text>
 </a>
@@ -324,7 +324,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<g id="a_node19"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:250" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:250" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L250" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:250" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M576.34,-484C576.34,-484 343.66,-484 343.66,-484 337.66,-484 331.66,-478 331.66,-472 331.66,-472 331.66,-460 331.66,-460 331.66,-454 337.66,-448 343.66,-448 343.66,-448 576.34,-448 576.34,-448 582.34,-448 588.34,-454 588.34,-460 588.34,-460 588.34,-472 588.34,-472 588.34,-478 582.34,-484 576.34,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="460" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">HasTensorProductSplineHolderSmoothProjectionRate</text>
 </a>
@@ -357,7 +357,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<g id="a_node20"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:319" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:319" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L319" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:319" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M650.01,-916C650.01,-916 403.99,-916 403.99,-916 397.99,-916 391.99,-910 391.99,-904 391.99,-904 391.99,-892 391.99,-892 391.99,-886 397.99,-880 403.99,-880 403.99,-880 650.01,-880 650.01,-880 656.01,-880 662.01,-886 662.01,-892 662.01,-892 662.01,-904 662.01,-904 662.01,-910 656.01,-916 650.01,-916"/>
 <text xml:space="preserve" text-anchor="middle" x="527" y="-895" font-family="Helvetica,sans-Serif" font-size="10.00">IsTensorProductSplineHolderSmoothApproximationSieve</text>
 </a>
@@ -372,13 +372,13 @@
 <!-- n19&#45;&gt;n18 -->
 <g id="edge30" class="edge">
 <title>n19&#45;&gt;n18</title>
-<path fill="none" stroke="#64748b" d="M513.43,-879.76C494.64,-854.1 463,-803.67 463,-755 463,-755 463,-755 463,-609 463,-568.33 461.75,-521.12 460.87,-492.68"/>
-<polygon fill="#64748b" stroke="#64748b" points="463.33,-492.92 460.66,-486 458.43,-493.07 463.33,-492.92"/>
+<path fill="none" stroke="#64748b" d="M515.4,-879.93C498.99,-854.09 471,-802.97 471,-755 471,-755 471,-755 471,-609 471,-568.22 466.43,-521.04 463.19,-492.64"/>
+<polygon fill="#64748b" stroke="#64748b" points="465.65,-492.63 462.4,-485.96 460.78,-493.2 465.65,-492.63"/>
 </g>
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<g id="a_node21"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Estimator.lean:28" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Estimator.lean:28" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Estimator.lean#L28" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Estimator.lean:28" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2426,-52C2426,-52 2396,-52 2396,-52 2390,-52 2384,-46 2384,-40 2384,-40 2384,-28 2384,-28 2384,-22 2390,-16 2396,-16 2396,-16 2426,-16 2426,-16 2432,-16 2438,-22 2438,-28 2438,-28 2438,-40 2438,-40 2438,-46 2432,-52 2426,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="2411" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">bias</text>
 </a>
@@ -387,7 +387,7 @@
 <!-- n21 -->
 <g id="node22" class="node">
 <title>n21</title>
-<g id="a_node22"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L23" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M2460.96,-124C2460.96,-124 2415.04,-124 2415.04,-124 2409.04,-124 2403.04,-118 2403.04,-112 2403.04,-112 2403.04,-100 2403.04,-100 2403.04,-94 2409.04,-88 2415.04,-88 2415.04,-88 2460.96,-88 2460.96,-88 2466.96,-88 2472.96,-94 2472.96,-100 2472.96,-100 2472.96,-112 2472.96,-112 2472.96,-118 2466.96,-124 2460.96,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="2438" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">DenseLayer</text>
 </a>
@@ -402,7 +402,7 @@
 <!-- n22 -->
 <g id="node23" class="node">
 <title>n22</title>
-<g id="a_node23"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L30" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2461,-196C2461,-196 2431,-196 2431,-196 2425,-196 2419,-190 2419,-184 2419,-184 2419,-172 2419,-172 2419,-166 2425,-160 2431,-160 2431,-160 2461,-160 2461,-160 2467,-160 2473,-166 2473,-172 2473,-172 2473,-184 2473,-184 2473,-190 2467,-196 2461,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="2446" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">apply</text>
 </a>
@@ -423,7 +423,7 @@
 <!-- n23 -->
 <g id="node24" class="node">
 <title>n23</title>
-<g id="a_node24"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Vocabulary/Spline.lean:236" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:236" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L236" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:236" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1480.5,-484C1480.5,-484 1249.5,-484 1249.5,-484 1243.5,-484 1237.5,-478 1237.5,-472 1237.5,-472 1237.5,-460 1237.5,-460 1237.5,-454 1243.5,-448 1249.5,-448 1249.5,-448 1480.5,-448 1480.5,-448 1486.5,-448 1492.5,-454 1492.5,-460 1492.5,-460 1492.5,-472 1492.5,-472 1492.5,-478 1486.5,-484 1480.5,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1365" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">HasTensorProductSplineHolderSmoothPointwiseRate</text>
 </a>
@@ -456,7 +456,7 @@
 <!-- n24 -->
 <g id="node25" class="node">
 <title>n24</title>
-<g id="a_node25"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Sieve.lean:156" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:156" target="_blank">
+<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L156" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:156" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1232.85,-124C1232.85,-124 1015.15,-124 1015.15,-124 1009.15,-124 1003.15,-118 1003.15,-112 1003.15,-112 1003.15,-100 1003.15,-100 1003.15,-94 1009.15,-88 1015.15,-88 1015.15,-88 1232.85,-88 1232.85,-88 1238.85,-88 1244.85,-94 1244.85,-100 1244.85,-100 1244.85,-112 1244.85,-112 1244.85,-118 1238.85,-124 1232.85,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1124" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">series_function_measurable_of_basis_measurable</text>
 </a>
@@ -471,7 +471,7 @@
 <!-- n25 -->
 <g id="node26" class="node">
 <title>n25</title>
-<g id="a_node26"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/SplineFacts.lean:1216" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:1216" target="_blank">
+<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/SplineFacts.lean#L1216" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:1216" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1142.5,-340C1142.5,-340 981.5,-340 981.5,-340 975.5,-340 969.5,-334 969.5,-328 969.5,-328 969.5,-316 969.5,-316 969.5,-310 975.5,-304 981.5,-304 981.5,-304 1142.5,-304 1142.5,-304 1148.5,-304 1154.5,-310 1154.5,-316 1154.5,-316 1154.5,-328 1154.5,-328 1154.5,-334 1148.5,-340 1142.5,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1062" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductSplineSieve_continuous</text>
 </a>
@@ -492,7 +492,7 @@
 <!-- n26 -->
 <g id="node27" class="node">
 <title>n26</title>
-<g id="a_node27"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/SplineFacts.lean:1221" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:1221" target="_blank">
+<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/SplineFacts.lean#L1221" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:1221" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1162.44,-412C1162.44,-412 997.56,-412 997.56,-412 991.56,-412 985.56,-406 985.56,-400 985.56,-400 985.56,-388 985.56,-388 985.56,-382 991.56,-376 997.56,-376 997.56,-376 1162.44,-376 1162.44,-376 1168.44,-376 1174.44,-382 1174.44,-388 1174.44,-388 1174.44,-400 1174.44,-400 1174.44,-406 1168.44,-412 1162.44,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1080" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductSplineSieve_measurable</text>
 </a>
@@ -519,7 +519,7 @@
 <!-- n27 -->
 <g id="node28" class="node">
 <title>n27</title>
-<g id="a_node28"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:14" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:14" target="_blank">
+<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L14" xlink:title="private theorem · Statlib/Nonparametric/Approximation/Spline.lean:14" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1207.97,-484C1207.97,-484 958.03,-484 958.03,-484 952.03,-484 946.03,-478 946.03,-472 946.03,-472 946.03,-460 946.03,-460 946.03,-454 952.03,-448 958.03,-448 958.03,-448 1207.97,-448 1207.97,-448 1213.97,-448 1219.97,-454 1219.97,-460 1219.97,-460 1219.97,-472 1219.97,-472 1219.97,-478 1213.97,-484 1207.97,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1083" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_sieve_series_function_measurable</text>
 </a>
@@ -558,7 +558,7 @@
 <!-- n28 -->
 <g id="node29" class="node">
 <title>n28</title>
-<g id="a_node29"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Metric.lean:10" xlink:title="theorem · Statlib/Nonparametric/Approximation/Metric.lean:10" target="_blank">
+<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Metric.lean#L10" xlink:title="theorem · Statlib/Nonparametric/Approximation/Metric.lean:10" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1730.19,-124C1730.19,-124 1525.81,-124 1525.81,-124 1519.81,-124 1513.81,-118 1513.81,-112 1513.81,-112 1513.81,-100 1513.81,-100 1513.81,-94 1519.81,-88 1525.81,-88 1525.81,-88 1730.19,-88 1730.19,-88 1736.19,-88 1742.19,-94 1742.19,-100 1742.19,-100 1742.19,-112 1742.19,-112 1742.19,-118 1736.19,-124 1730.19,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1628" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">integratedSquaredError_le_of_pointwise_bound</text>
 </a>
@@ -573,7 +573,7 @@
 <!-- n29 -->
 <g id="node30" class="node">
 <title>n29</title>
-<g id="a_node30"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Sieve.lean:165" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:165" target="_blank">
+<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L165" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:165" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1668.61,-196C1668.61,-196 1475.39,-196 1475.39,-196 1469.39,-196 1463.39,-190 1463.39,-184 1463.39,-184 1463.39,-172 1463.39,-172 1463.39,-166 1469.39,-160 1475.39,-160 1475.39,-160 1668.61,-160 1668.61,-160 1674.61,-160 1680.61,-166 1680.61,-172 1680.61,-172 1680.61,-184 1680.61,-184 1680.61,-190 1674.61,-196 1668.61,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1572" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">sieve_approximation_error_le_of_coefficients</text>
 </a>
@@ -600,7 +600,7 @@
 <!-- n30 -->
 <g id="node31" class="node">
 <title>n30</title>
-<g id="a_node31"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Sieve.lean:306" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:306" target="_blank">
+<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L306" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:306" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1720.75,-268C1720.75,-268 1435.25,-268 1435.25,-268 1429.25,-268 1423.25,-262 1423.25,-256 1423.25,-256 1423.25,-244 1423.25,-244 1423.25,-238 1429.25,-232 1435.25,-232 1435.25,-232 1720.75,-232 1720.75,-232 1726.75,-232 1732.75,-238 1732.75,-244 1732.75,-244 1732.75,-256 1732.75,-256 1732.75,-262 1726.75,-268 1720.75,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1578" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">sieve_approximation_error_le_of_pointwise_series_approximation</text>
 </a>
@@ -639,7 +639,7 @@
 <!-- n31 -->
 <g id="node32" class="node">
 <title>n31</title>
-<g id="a_node32"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Sieve.lean:179" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:179" target="_blank">
+<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L179" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:179" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M2074.51,-268C2074.51,-268 1883.49,-268 1883.49,-268 1877.49,-268 1871.49,-262 1871.49,-256 1871.49,-256 1871.49,-244 1871.49,-244 1871.49,-238 1877.49,-232 1883.49,-232 1883.49,-232 2074.51,-232 2074.51,-232 2080.51,-232 2086.51,-238 2086.51,-244 2086.51,-244 2086.51,-256 2086.51,-256 2086.51,-262 2080.51,-268 2074.51,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1979" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">sieve_approximation_error_range_bddBelow</text>
 </a>
@@ -666,7 +666,7 @@
 <!-- n32 -->
 <g id="node33" class="node">
 <title>n32</title>
-<g id="a_node33"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Sieve.lean:327" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:327" target="_blank">
+<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L327" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:327" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1760.31,-340C1760.31,-340 1443.69,-340 1443.69,-340 1437.69,-340 1431.69,-334 1431.69,-328 1431.69,-328 1431.69,-316 1431.69,-316 1431.69,-310 1437.69,-304 1443.69,-304 1443.69,-304 1760.31,-304 1760.31,-304 1766.31,-304 1772.31,-310 1772.31,-316 1772.31,-316 1772.31,-328 1772.31,-328 1772.31,-334 1766.31,-340 1760.31,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1602" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">sieve_approximation_error_le_of_exists_pointwise_series_approximation</text>
 </a>
@@ -699,7 +699,7 @@
 <!-- n33 -->
 <g id="node34" class="node">
 <title>n33</title>
-<g id="a_node34"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Sieve.lean:343" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:343" target="_blank">
+<g id="a_node34"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L343" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:343" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1777.22,-412C1777.22,-412 1432.78,-412 1432.78,-412 1426.78,-412 1420.78,-406 1420.78,-400 1420.78,-400 1420.78,-388 1420.78,-388 1420.78,-382 1426.78,-376 1432.78,-376 1432.78,-376 1777.22,-376 1777.22,-376 1783.22,-376 1789.22,-382 1789.22,-388 1789.22,-388 1789.22,-400 1789.22,-400 1789.22,-406 1783.22,-412 1777.22,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1605" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">uniform_sieve_approximation_error_bound_of_pointwise_series_approximation</text>
 </a>
@@ -726,7 +726,7 @@
 <!-- n34 -->
 <g id="node35" class="node">
 <title>n34</title>
-<g id="a_node35"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:918" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:918" target="_blank">
+<g id="a_node35"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L918" xlink:title="private theorem · Statlib/Nonparametric/Approximation/Spline.lean:918" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1960.64,-484C1960.64,-484 1543.36,-484 1543.36,-484 1537.36,-484 1531.36,-478 1531.36,-472 1531.36,-472 1531.36,-460 1531.36,-460 1531.36,-454 1537.36,-448 1543.36,-448 1543.36,-448 1960.64,-448 1960.64,-448 1966.64,-448 1972.64,-454 1972.64,-460 1972.64,-460 1972.64,-472 1972.64,-472 1972.64,-478 1966.64,-484 1960.64,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1752" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_sieve_holder_smooth_approximation_bound_of_exists_pointwise_series</text>
 </a>
@@ -741,8 +741,8 @@
 <!-- n34&#45;&gt;n5 -->
 <g id="edge70" class="edge">
 <title>n34&#45;&gt;n5</title>
-<path fill="none" stroke="#64748b" d="M1579.23,-447.53C1494.55,-437.53 1407.42,-424.52 1392,-412 1339.06,-369 1351.68,-335.01 1339,-268 1324.96,-193.8 1328.73,-103.95 1331.81,-60.7"/>
-<polygon fill="#64748b" stroke="#64748b" points="1334.23,-61.12 1332.32,-53.96 1329.35,-60.75 1334.23,-61.12"/>
+<path fill="none" stroke="#64748b" d="M1580.24,-447.52C1495.65,-437.5 1408.44,-424.47 1393,-412 1339.82,-369.06 1351.92,-335.12 1339,-268 1324.73,-193.84 1328.61,-103.97 1331.76,-60.71"/>
+<polygon fill="#64748b" stroke="#64748b" points="1334.18,-61.13 1332.28,-53.96 1329.3,-60.76 1334.18,-61.13"/>
 </g>
 <!-- n34&#45;&gt;n6 -->
 <g id="edge68" class="edge">
@@ -771,7 +771,7 @@
 <!-- n35 -->
 <g id="node36" class="node">
 <title>n35</title>
-<g id="a_node36"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:937" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:937" target="_blank">
+<g id="a_node36"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L937" xlink:title="private theorem · Statlib/Nonparametric/Approximation/Spline.lean:937" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1723.14,-556C1723.14,-556 1300.86,-556 1300.86,-556 1294.86,-556 1288.86,-550 1288.86,-544 1288.86,-544 1288.86,-532 1288.86,-532 1288.86,-526 1294.86,-520 1300.86,-520 1300.86,-520 1723.14,-520 1723.14,-520 1729.14,-520 1735.14,-526 1735.14,-532 1735.14,-532 1735.14,-544 1735.14,-544 1735.14,-550 1729.14,-556 1723.14,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="1512" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_sieve_holder_smooth_approximation_bound_of_pointwise_approximation</text>
 </a>
@@ -804,8 +804,8 @@
 <!-- n35&#45;&gt;n16 -->
 <g id="edge78" class="edge">
 <title>n35&#45;&gt;n16</title>
-<path fill="none" stroke="#64748b" d="M1735.53,-525.07C1848.14,-516.71 1964.58,-503.5 1982,-484 1992.66,-472.07 1987.57,-463 1982,-448 1945.26,-349.03 1863.74,-366.97 1827,-268 1809.85,-221.8 1829.67,-164.37 1844.26,-132.08"/>
-<polygon fill="#64748b" stroke="#64748b" points="1846.45,-133.19 1847.2,-125.81 1842.01,-131.11 1846.45,-133.19"/>
+<path fill="none" stroke="#64748b" d="M1735.53,-525.07C1848.14,-516.71 1964.58,-503.5 1982,-484 1992.66,-472.07 1989.67,-462.04 1982,-448 1967.82,-422.03 1947.24,-432.6 1926,-412 1870.24,-357.94 1850.04,-342.17 1827,-268 1812.38,-220.94 1831.31,-163.81 1845.06,-131.81"/>
+<polygon fill="#64748b" stroke="#64748b" points="1847.2,-133.01 1847.8,-125.62 1842.73,-131.03 1847.2,-133.01"/>
 </g>
 <!-- n35&#45;&gt;n27 -->
 <g id="edge79" class="edge">
@@ -822,7 +822,7 @@
 <!-- n36 -->
 <g id="node37" class="node">
 <title>n36</title>
-<g id="a_node37"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:967" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:967" target="_blank">
+<g id="a_node37"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L967" xlink:title="private theorem · Statlib/Nonparametric/Approximation/Spline.lean:967" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1701.19,-628C1701.19,-628 1322.81,-628 1322.81,-628 1316.81,-628 1310.81,-622 1310.81,-616 1310.81,-616 1310.81,-604 1310.81,-604 1310.81,-598 1316.81,-592 1322.81,-592 1322.81,-592 1701.19,-592 1701.19,-592 1707.19,-592 1713.19,-598 1713.19,-604 1713.19,-604 1713.19,-616 1713.19,-616 1713.19,-622 1707.19,-628 1701.19,-628"/>
 <text xml:space="preserve" text-anchor="middle" x="1512" y="-607" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_sieve_holder_smooth_approximation_bound_of_resolution_rate</text>
 </a>
@@ -855,8 +855,8 @@
 <!-- n36&#45;&gt;n16 -->
 <g id="edge85" class="edge">
 <title>n36&#45;&gt;n16</title>
-<path fill="none" stroke="#64748b" d="M1713.58,-600.5C1845.12,-592.82 1996.21,-579.09 2017,-556 2049.12,-520.33 2034.23,-492.8 2017,-448 1997.25,-396.65 1867.7,-318.98 1847,-268 1828.72,-222.98 1839.81,-165.03 1848.86,-132.36"/>
-<polygon fill="#64748b" stroke="#64748b" points="1851.2,-133.09 1850.79,-125.69 1846.49,-131.73 1851.2,-133.09"/>
+<path fill="none" stroke="#64748b" d="M1713.58,-600.5C1845.12,-592.82 1996.21,-579.09 2017,-556 2049.12,-520.33 2034.73,-492.6 2017,-448 1976.35,-345.75 1887.65,-370.25 1847,-268 1829.05,-222.85 1840.02,-164.95 1848.96,-132.32"/>
+<polygon fill="#64748b" stroke="#64748b" points="1851.3,-133.06 1850.87,-125.66 1846.59,-131.71 1851.3,-133.06"/>
 </g>
 <!-- n36&#45;&gt;n35 -->
 <g id="edge86" class="edge">
@@ -867,7 +867,7 @@
 <!-- n37 -->
 <g id="node38" class="node">
 <title>n37</title>
-<g id="a_node38"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:991" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:991" target="_blank">
+<g id="a_node38"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L991" xlink:title="private theorem · Statlib/Nonparametric/Approximation/Spline.lean:991" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1314.35,-700C1314.35,-700 937.65,-700 937.65,-700 931.65,-700 925.65,-694 925.65,-688 925.65,-688 925.65,-676 925.65,-676 925.65,-670 931.65,-664 937.65,-664 937.65,-664 1314.35,-664 1314.35,-664 1320.35,-664 1326.35,-670 1326.35,-676 1326.35,-676 1326.35,-688 1326.35,-688 1326.35,-694 1320.35,-700 1314.35,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="1126" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_sieve_holder_smooth_approximation_bound_of_pointwise_rate</text>
 </a>
@@ -888,14 +888,14 @@
 <!-- n37&#45;&gt;n7 -->
 <g id="edge91" class="edge">
 <title>n37&#45;&gt;n7</title>
-<path fill="none" stroke="#64748b" d="M992.03,-663.51C944.99,-654.98 899.5,-643.22 882,-628 869.14,-616.81 781.25,-356.22 776,-340 769.11,-318.74 762.32,-294.29 757.56,-276.39"/>
+<path fill="none" stroke="#64748b" d="M992.03,-663.51C944.99,-654.98 899.5,-643.22 882,-628 880.39,-626.6 776.66,-342.03 776,-340 769.11,-318.74 762.32,-294.29 757.56,-276.39"/>
 <polygon fill="#64748b" stroke="#64748b" points="759.94,-275.79 755.78,-269.65 755.2,-277.04 759.94,-275.79"/>
 </g>
 <!-- n37&#45;&gt;n16 -->
 <g id="edge90" class="edge">
 <title>n37&#45;&gt;n16</title>
-<path fill="none" stroke="#64748b" d="M1326.7,-667.76C1579.92,-648.89 1987.81,-610.41 2031,-556 2037.8,-547.44 2039.49,-478.96 2029,-448 2016.34,-410.61 2003.06,-405.65 1977,-376 1971.21,-369.42 1865.61,-275.99 1862,-268 1842.04,-223.78 1846.84,-165.55 1852,-132.61"/>
-<polygon fill="#64748b" stroke="#64748b" points="1854.39,-133.21 1853.13,-125.9 1849.56,-132.4 1854.39,-133.21"/>
+<path fill="none" stroke="#64748b" d="M1326.7,-667.76C1579.92,-648.89 1987.81,-610.41 2031,-556 2037.38,-547.96 2038.66,-480 2029,-448 2018.09,-411.87 2008.38,-404.8 1984,-376 1960.61,-348.36 1877.38,-300.78 1862,-268 1841.39,-224.07 1846.42,-165.74 1851.8,-132.7"/>
+<polygon fill="#64748b" stroke="#64748b" points="1854.19,-133.29 1852.98,-125.97 1849.36,-132.45 1854.19,-133.29"/>
 </g>
 <!-- n37&#45;&gt;n23 -->
 <g id="edge89" class="edge">
@@ -912,7 +912,7 @@
 <!-- n38 -->
 <g id="node39" class="node">
 <title>n38</title>
-<g id="a_node39"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:1008" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:1008" target="_blank">
+<g id="a_node39"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L1008" xlink:title="private theorem · Statlib/Nonparametric/Approximation/Spline.lean:1008" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1179.56,-772C1179.56,-772 838.44,-772 838.44,-772 832.44,-772 826.44,-766 826.44,-760 826.44,-760 826.44,-748 826.44,-748 826.44,-742 832.44,-736 838.44,-736 838.44,-736 1179.56,-736 1179.56,-736 1185.56,-736 1191.56,-742 1191.56,-748 1191.56,-748 1191.56,-760 1191.56,-760 1191.56,-766 1185.56,-772 1179.56,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="1009" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_sieve_holder_smooth_approximation_basis_count_rate</text>
 </a>
@@ -933,8 +933,8 @@
 <!-- n38&#45;&gt;n7 -->
 <g id="edge97" class="edge">
 <title>n38&#45;&gt;n7</title>
-<path fill="none" stroke="#64748b" d="M885.96,-735.5C862.67,-727.64 840,-716.31 822,-700 790.5,-671.46 787,-653.5 787,-611 787,-611 787,-611 787,-537 787,-464.95 779.11,-447.19 768,-376 765.49,-359.9 763.47,-356.11 761,-340 757.74,-318.73 755.09,-294.46 753.33,-276.64"/>
-<polygon fill="#64748b" stroke="#64748b" points="755.8,-276.69 752.69,-269.96 750.92,-277.16 755.8,-276.69"/>
+<path fill="none" stroke="#64748b" d="M885.96,-735.5C862.67,-727.64 840,-716.31 822,-700 790.5,-671.46 787,-653.5 787,-611 787,-611 787,-611 787,-537 787,-465 780.83,-447.02 769,-376 766.31,-359.83 763.7,-356.17 761,-340 757.46,-318.78 754.83,-294.5 753.15,-276.67"/>
+<polygon fill="#64748b" stroke="#64748b" points="755.62,-276.73 752.54,-269.98 750.74,-277.17 755.62,-276.73"/>
 </g>
 <!-- n38&#45;&gt;n16 -->
 <g id="edge96" class="edge">
@@ -957,289 +957,289 @@
 <!-- n39 -->
 <g id="node40" class="node">
 <title>n39</title>
-<g id="a_node40"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:1033" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:1033" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M1162.89,-844C1162.89,-844 815.11,-844 815.11,-844 809.11,-844 803.11,-838 803.11,-832 803.11,-832 803.11,-820 803.11,-820 803.11,-814 809.11,-808 815.11,-808 815.11,-808 1162.89,-808 1162.89,-808 1168.89,-808 1174.89,-814 1174.89,-820 1174.89,-820 1174.89,-832 1174.89,-832 1174.89,-838 1168.89,-844 1162.89,-844"/>
-<text xml:space="preserve" text-anchor="middle" x="989" y="-823" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_sieve_holder_smooth_approximation_exact_basis_count</text>
+<g id="a_node40"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L1033" xlink:title="private theorem · Statlib/Nonparametric/Approximation/Spline.lean:1033" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M1148.89,-844C1148.89,-844 801.11,-844 801.11,-844 795.11,-844 789.11,-838 789.11,-832 789.11,-832 789.11,-820 789.11,-820 789.11,-814 795.11,-808 801.11,-808 801.11,-808 1148.89,-808 1148.89,-808 1154.89,-808 1160.89,-814 1160.89,-820 1160.89,-820 1160.89,-832 1160.89,-832 1160.89,-838 1154.89,-844 1148.89,-844"/>
+<text xml:space="preserve" text-anchor="middle" x="975" y="-823" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_sieve_holder_smooth_approximation_exact_basis_count</text>
 </a>
 </g>
 </g>
 <!-- n39&#45;&gt;n4 -->
 <g id="edge100" class="edge">
 <title>n39&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" d="M1175.21,-820.99C1503.76,-811.41 2152,-780.19 2152,-683 2152,-683 2152,-683 2152,-537 2152,-496.34 2151.58,-449.13 2151.29,-420.68"/>
+<path fill="none" stroke="#64748b" d="M1161.17,-821.27C1492.95,-812.13 2152,-781.57 2152,-683 2152,-683 2152,-683 2152,-537 2152,-496.34 2151.58,-449.13 2151.29,-420.68"/>
 <polygon fill="#64748b" stroke="#64748b" points="2153.74,-420.98 2151.22,-414 2148.84,-421.03 2153.74,-420.98"/>
 </g>
 <!-- n39&#45;&gt;n6 -->
 <g id="edge99" class="edge">
 <title>n39&#45;&gt;n6</title>
-<path fill="none" stroke="#64748b" d="M851.72,-807.55C780,-789.9 707,-754.4 707,-683 707,-683 707,-683 707,-609 707,-470.76 618.89,-439.56 646,-304 652.8,-270.01 651.23,-256.26 676,-232 691.32,-216.99 711.4,-206.1 731.37,-198.25"/>
+<path fill="none" stroke="#64748b" d="M852.37,-807.56C781.8,-789.82 707,-754.22 707,-683 707,-683 707,-683 707,-609 707,-470.76 618.89,-439.56 646,-304 652.8,-270.01 651.23,-256.26 676,-232 691.32,-216.99 711.4,-206.1 731.37,-198.25"/>
 <polygon fill="#64748b" stroke="#64748b" points="732.18,-200.56 737.88,-195.81 730.47,-195.97 732.18,-200.56"/>
 </g>
 <!-- n39&#45;&gt;n7 -->
 <g id="edge103" class="edge">
 <title>n39&#45;&gt;n7</title>
-<path fill="none" stroke="#64748b" d="M860.37,-807.64C837.5,-799.74 815.45,-788.36 798,-772 767.44,-743.35 767,-724.89 767,-683 767,-683 767,-683 767,-537 767,-449.19 755.83,-427.73 752,-340 751.07,-318.64 750.85,-294.37 750.85,-276.58"/>
+<path fill="none" stroke="#64748b" d="M861.05,-807.53C838.36,-799.69 816.25,-788.36 799,-772 768.5,-743.07 767,-725.03 767,-683 767,-683 767,-683 767,-537 767,-449.19 755.83,-427.73 752,-340 751.07,-318.64 750.85,-294.37 750.85,-276.58"/>
 <polygon fill="#64748b" stroke="#64748b" points="753.3,-276.92 750.86,-269.92 748.4,-276.91 753.3,-276.92"/>
 </g>
 <!-- n39&#45;&gt;n16 -->
 <g id="edge102" class="edge">
 <title>n39&#45;&gt;n16</title>
-<path fill="none" stroke="#64748b" d="M1175.21,-821.71C1444.5,-815.96 1918.62,-801.75 1992,-772 2096.55,-729.61 2332,-507.82 2332,-395 2332,-395 2332,-395 2332,-321 2332,-280.55 2335.86,-265.36 2313,-232 2279.97,-183.8 2257.57,-180.9 2203,-160 2112.15,-125.2 1999.63,-113.2 1928.06,-109.09"/>
+<path fill="none" stroke="#64748b" d="M1161.16,-821.79C1433.25,-816.1 1915.44,-801.94 1990,-772 2094.97,-729.85 2332,-508.11 2332,-395 2332,-395 2332,-395 2332,-321 2332,-280.55 2335.86,-265.36 2313,-232 2279.97,-183.8 2257.57,-180.9 2203,-160 2112.15,-125.2 1999.63,-113.2 1928.06,-109.09"/>
 <polygon fill="#64748b" stroke="#64748b" points="1928.61,-106.67 1921.49,-108.73 1928.34,-111.56 1928.61,-106.67"/>
 </g>
 <!-- n39&#45;&gt;n23 -->
 <g id="edge101" class="edge">
 <title>n39&#45;&gt;n23</title>
-<path fill="none" stroke="#64748b" d="M868.45,-807.53C848.77,-799.6 830.46,-788.24 817,-772 791.61,-741.35 807,-722.8 807,-683 807,-683 807,-683 807,-609 807,-499.81 930.62,-548.62 1036,-520 1072.36,-510.12 1156.89,-496.58 1231.16,-485.65"/>
+<path fill="none" stroke="#64748b" d="M868.56,-807.66C848.82,-799.8 830.27,-788.43 817,-772 791.99,-741.04 807,-722.8 807,-683 807,-683 807,-683 807,-609 807,-499.81 930.62,-548.62 1036,-520 1072.36,-510.12 1156.89,-496.58 1231.16,-485.65"/>
 <polygon fill="#64748b" stroke="#64748b" points="1231.17,-488.13 1237.74,-484.69 1230.46,-483.28 1231.17,-488.13"/>
 </g>
 <!-- n39&#45;&gt;n38 -->
 <g id="edge104" class="edge">
 <title>n39&#45;&gt;n38</title>
-<path fill="none" stroke="#64748b" d="M993.94,-807.7C996.32,-799.39 999.21,-789.28 1001.82,-780.14"/>
-<polygon fill="#64748b" stroke="#64748b" points="1004.13,-780.96 1003.7,-773.56 999.42,-779.62 1004.13,-780.96"/>
+<path fill="none" stroke="#64748b" d="M983.4,-807.7C987.52,-799.22 992.55,-788.86 997.06,-779.58"/>
+<polygon fill="#64748b" stroke="#64748b" points="999.18,-780.83 1000.03,-773.47 994.77,-778.69 999.18,-780.83"/>
 </g>
 <!-- n40 -->
 <g id="node41" class="node">
 <title>n40</title>
-<g id="a_node41"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:1104" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:1104" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M1205.7,-916C1205.7,-916 772.3,-916 772.3,-916 766.3,-916 760.3,-910 760.3,-904 760.3,-904 760.3,-892 760.3,-892 760.3,-886 766.3,-880 772.3,-880 772.3,-880 1205.7,-880 1205.7,-880 1211.7,-880 1217.7,-886 1217.7,-892 1217.7,-892 1217.7,-904 1217.7,-904 1217.7,-910 1211.7,-916 1205.7,-916"/>
-<text xml:space="preserve" text-anchor="middle" x="989" y="-895" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_sieve_holder_smooth_approximation_exact_basis_count_of_projection_rate</text>
+<g id="a_node41"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L1104" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:1104" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M1178.35,-916C1178.35,-916 771.65,-916 771.65,-916 765.65,-916 759.65,-910 759.65,-904 759.65,-904 759.65,-892 759.65,-892 759.65,-886 765.65,-880 771.65,-880 771.65,-880 1178.35,-880 1178.35,-880 1184.35,-880 1190.35,-886 1190.35,-892 1190.35,-892 1190.35,-904 1190.35,-904 1190.35,-910 1184.35,-916 1178.35,-916"/>
+<text xml:space="preserve" text-anchor="middle" x="975" y="-895" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_holder_smooth_uniform_sieve_approximation_rate_of_projection_rate</text>
 </a>
 </g>
 </g>
 <!-- n40&#45;&gt;n4 -->
 <g id="edge106" class="edge">
 <title>n40&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" d="M1218.15,-892.17C1562.11,-881.82 2172,-850.06 2172,-755 2172,-755 2172,-755 2172,-537 2172,-495.9 2163.28,-448.81 2157.08,-420.52"/>
+<path fill="none" stroke="#64748b" d="M1190.73,-892.89C1535.43,-883.4 2172,-852.67 2172,-755 2172,-755 2172,-755 2172,-537 2172,-495.9 2163.28,-448.81 2157.08,-420.52"/>
 <polygon fill="#64748b" stroke="#64748b" points="2159.51,-420.14 2155.58,-413.84 2154.73,-421.21 2159.51,-420.14"/>
 </g>
 <!-- n40&#45;&gt;n6 -->
 <g id="edge105" class="edge">
 <title>n40&#45;&gt;n6</title>
-<path fill="none" stroke="#64748b" d="M832.43,-879.53C786.87,-871.4 745.01,-859.91 729,-844 659.4,-774.85 648.84,-509.51 638,-412 634.46,-380.19 637.22,-372 637,-340 636.66,-291.71 617.52,-268.63 649,-232 669.71,-207.89 701.56,-194.69 731.55,-187.48"/>
+<path fill="none" stroke="#64748b" d="M828.3,-879.55C783.37,-871.33 741.64,-859.77 726,-844 657.03,-774.42 648.5,-509.41 638,-412 634.57,-380.18 637.22,-372 637,-340 636.66,-291.71 617.52,-268.63 649,-232 669.71,-207.89 701.56,-194.69 731.55,-187.48"/>
 <polygon fill="#64748b" stroke="#64748b" points="731.77,-189.94 738.07,-186.01 730.7,-185.16 731.77,-189.94"/>
 </g>
 <!-- n40&#45;&gt;n7 -->
 <g id="edge109" class="edge">
 <title>n40&#45;&gt;n7</title>
-<path fill="none" stroke="#64748b" d="M867.57,-879.53C821.91,-870.8 776.93,-858.89 760,-844 728.33,-816.13 727,-797.19 727,-755 727,-755 727,-755 727,-537 727,-511.01 697.04,-328.4 706,-304 709.98,-293.17 717.26,-283.03 724.83,-274.58"/>
+<path fill="none" stroke="#64748b" d="M857.05,-879.53C813.01,-870.82 769.83,-858.92 754,-844 723.92,-815.65 727,-796.34 727,-755 727,-755 727,-755 727,-537 727,-511.01 697.04,-328.4 706,-304 709.98,-293.17 717.26,-283.03 724.83,-274.58"/>
 <polygon fill="#64748b" stroke="#64748b" points="726.55,-276.33 729.58,-269.57 722.99,-272.97 726.55,-276.33"/>
 </g>
 <!-- n40&#45;&gt;n16 -->
 <g id="edge108" class="edge">
 <title>n40&#45;&gt;n16</title>
-<path fill="none" stroke="#64748b" d="M1218.02,-894.8C1500.7,-890.6 1952.88,-878.53 2023,-844 2207.57,-753.12 2218.8,-666.38 2314,-484 2333.9,-445.87 2352,-438.01 2352,-395 2352,-395 2352,-395 2352,-321 2352,-235.57 2324.4,-196.16 2247,-160 2191.96,-134.28 2025.22,-118.72 1928.51,-111.62"/>
+<path fill="none" stroke="#64748b" d="M1190.81,-895.11C1475.39,-891.24 1948.69,-879.49 2021,-844 2206.19,-753.11 2217.64,-666.41 2314,-484 2334.09,-445.97 2352,-438.01 2352,-395 2352,-395 2352,-395 2352,-321 2352,-235.57 2324.4,-196.16 2247,-160 2191.96,-134.28 2025.22,-118.72 1928.51,-111.62"/>
 <polygon fill="#64748b" stroke="#64748b" points="1928.9,-109.19 1921.74,-111.12 1928.55,-114.07 1928.9,-109.19"/>
 </g>
 <!-- n40&#45;&gt;n18 -->
 <g id="edge107" class="edge">
 <title>n40&#45;&gt;n18</title>
-<path fill="none" stroke="#64748b" d="M819.08,-879.51C768.49,-871.35 721.36,-859.85 702,-844 581.93,-745.72 678.35,-632.98 572,-520 559.15,-506.35 542.07,-495.85 525.13,-487.94"/>
+<path fill="none" stroke="#64748b" d="M817.72,-879.5C767.95,-871.23 720.94,-859.64 702,-844 582.38,-745.18 678.35,-632.98 572,-520 559.15,-506.35 542.07,-495.85 525.13,-487.94"/>
 <polygon fill="#64748b" stroke="#64748b" points="526.14,-485.71 518.75,-485.1 524.15,-490.19 526.14,-485.71"/>
 </g>
 <!-- n40&#45;&gt;n39 -->
 <g id="edge110" class="edge">
 <title>n40&#45;&gt;n39</title>
-<path fill="none" stroke="#64748b" d="M989,-879.7C989,-871.47 989,-861.48 989,-852.42"/>
-<polygon fill="#64748b" stroke="#64748b" points="991.45,-852.62 989,-845.62 986.55,-852.62 991.45,-852.62"/>
+<path fill="none" stroke="#64748b" d="M975,-879.7C975,-871.47 975,-861.48 975,-852.42"/>
+<polygon fill="#64748b" stroke="#64748b" points="977.45,-852.62 975,-845.62 972.55,-852.62 977.45,-852.62"/>
 </g>
 <!-- n41 -->
 <g id="node42" class="node">
 <title>n41</title>
-<g id="a_node42"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:1153" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:1153" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M1163.97,-988C1163.97,-988 760.03,-988 760.03,-988 754.03,-988 748.03,-982 748.03,-976 748.03,-976 748.03,-964 748.03,-964 748.03,-958 754.03,-952 760.03,-952 760.03,-952 1163.97,-952 1163.97,-952 1169.97,-952 1175.97,-958 1175.97,-964 1175.97,-964 1175.97,-976 1175.97,-976 1175.97,-982 1169.97,-988 1163.97,-988"/>
-<text xml:space="preserve" text-anchor="middle" x="962" y="-967" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_sieve_holder_smooth_approximation_bound_of_approximation_sieve</text>
+<g id="a_node42"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L1153" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:1153" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M1124.55,-988C1124.55,-988 803.45,-988 803.45,-988 797.45,-988 791.45,-982 791.45,-976 791.45,-976 791.45,-964 791.45,-964 791.45,-958 797.45,-952 803.45,-952 803.45,-952 1124.55,-952 1124.55,-952 1130.55,-952 1136.55,-958 1136.55,-964 1136.55,-964 1136.55,-976 1136.55,-976 1136.55,-982 1130.55,-988 1124.55,-988"/>
+<text xml:space="preserve" text-anchor="middle" x="964" y="-967" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_holder_smooth_uniform_sieve_approximation_rate</text>
 </a>
 </g>
 </g>
 <!-- n41&#45;&gt;n4 -->
 <g id="edge113" class="edge">
 <title>n41&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" d="M1176.41,-964.23C1393.64,-954.66 1737.44,-926.45 2023,-844 2094.43,-823.37 2130.88,-832.57 2174,-772 2215.75,-713.34 2192,-683 2192,-611 2192,-611 2192,-611 2192,-537 2192,-494.73 2175.02,-448.06 2162.92,-420.16"/>
+<path fill="none" stroke="#64748b" d="M1136.66,-965.53C1348.73,-957.44 1717.66,-930.83 2021,-844 2093.25,-823.32 2130.26,-833.12 2174,-772 2215.9,-713.45 2192,-683 2192,-611 2192,-611 2192,-611 2192,-537 2192,-494.73 2175.02,-448.06 2162.92,-420.16"/>
 <polygon fill="#64748b" stroke="#64748b" points="2165.19,-419.25 2160.11,-413.85 2160.72,-421.24 2165.19,-419.25"/>
 </g>
 <!-- n41&#45;&gt;n6 -->
 <g id="edge111" class="edge">
 <title>n41&#45;&gt;n6</title>
-<path fill="none" stroke="#64748b" d="M808.33,-951.56C780.31,-943.66 752.53,-932.3 729,-916 665.96,-872.35 658.07,-844.8 634,-772 615.16,-715.03 590.36,-279.52 627,-232 640.2,-214.87 687.52,-201.46 730.86,-192.42"/>
+<path fill="none" stroke="#64748b" d="M807.06,-951.57C779.11,-943.65 751.46,-932.28 728,-916 665.21,-872.42 657.82,-844.62 634,-772 615.3,-714.98 590.36,-279.52 627,-232 640.2,-214.87 687.52,-201.46 730.86,-192.42"/>
 <polygon fill="#64748b" stroke="#64748b" points="731.32,-194.82 737.69,-191.03 730.35,-190.02 731.32,-194.82"/>
 </g>
 <!-- n41&#45;&gt;n7 -->
 <g id="edge115" class="edge">
 <title>n41&#45;&gt;n7</title>
-<path fill="none" stroke="#64748b" d="M851.94,-951.51C809.01,-942.65 766.4,-930.64 751,-916 726.75,-892.94 736.88,-876.52 729,-844 676.19,-625.93 700.93,-564.37 700,-340 699.93,-324 694.02,-318.84 700,-304 704.58,-292.64 712.88,-282.36 721.47,-273.94"/>
+<path fill="none" stroke="#64748b" d="M854.03,-951.52C810.45,-942.6 766.93,-930.55 751,-916 725.99,-893.15 734.26,-876.85 726,-844 671.31,-626.47 700.93,-564.3 700,-340 699.93,-324 694.02,-318.84 700,-304 704.58,-292.64 712.88,-282.36 721.47,-273.94"/>
 <polygon fill="#64748b" stroke="#64748b" points="722.85,-276 726.32,-269.44 719.52,-272.41 722.85,-276"/>
 </g>
 <!-- n41&#45;&gt;n16 -->
 <g id="edge114" class="edge">
 <title>n41&#45;&gt;n16</title>
-<path fill="none" stroke="#64748b" d="M1176.29,-964.56C1457.85,-955.44 1934.39,-927.77 2086,-844 2293.09,-729.58 2372,-631.6 2372,-395 2372,-395 2372,-395 2372,-321 2372,-238.59 2353.22,-197.82 2280,-160 2220.3,-129.16 2032.47,-115.41 1928.32,-110.01"/>
+<path fill="none" stroke="#64748b" d="M1136.83,-965.65C1409.77,-957.73 1925.95,-931.33 2085,-844 2292.6,-730.01 2372,-631.84 2372,-395 2372,-395 2372,-395 2372,-321 2372,-238.59 2353.22,-197.82 2280,-160 2220.3,-129.16 2032.47,-115.41 1928.32,-110.01"/>
 <polygon fill="#64748b" stroke="#64748b" points="1928.67,-107.58 1921.56,-109.67 1928.42,-112.47 1928.67,-107.58"/>
 </g>
 <!-- n41&#45;&gt;n19 -->
 <g id="edge112" class="edge">
 <title>n41&#45;&gt;n19</title>
-<path fill="none" stroke="#64748b" d="M853.35,-951.52C789.52,-941.24 708.84,-928.26 643.67,-917.77"/>
-<polygon fill="#64748b" stroke="#64748b" points="644.19,-915.38 636.89,-916.68 643.41,-920.21 644.19,-915.38"/>
+<path fill="none" stroke="#64748b" d="M854.85,-951.52C790.73,-941.24 709.67,-928.26 644.2,-917.77"/>
+<polygon fill="#64748b" stroke="#64748b" points="644.68,-915.37 637.38,-916.68 643.91,-920.21 644.68,-915.37"/>
 </g>
 <!-- n41&#45;&gt;n22 -->
 <g id="edge116" class="edge">
 <title>n41&#45;&gt;n22</title>
-<path fill="none" stroke="#64748b" d="M1176.18,-965.04C1527.36,-957.85 2191.45,-941.04 2237,-916 2427.65,-811.18 2432,-684.56 2432,-467 2432,-467 2432,-467 2432,-321 2432,-280.14 2437.81,-232.99 2441.95,-204.61"/>
+<path fill="none" stroke="#64748b" d="M1137.05,-965.86C1474.04,-959.18 2189.69,-942.01 2237,-916 2427.65,-811.18 2432,-684.56 2432,-467 2432,-467 2432,-467 2432,-321 2432,-280.14 2437.81,-232.99 2441.95,-204.61"/>
 <polygon fill="#64748b" stroke="#64748b" points="2444.33,-205.22 2442.94,-197.93 2439.49,-204.49 2444.33,-205.22"/>
 </g>
 <!-- n41&#45;&gt;n40 -->
 <g id="edge117" class="edge">
 <title>n41&#45;&gt;n40</title>
-<path fill="none" stroke="#64748b" d="M968.67,-951.7C971.91,-943.3 975.86,-933.07 979.41,-923.86"/>
-<polygon fill="#64748b" stroke="#64748b" points="981.62,-924.93 981.86,-917.52 977.05,-923.17 981.62,-924.93"/>
+<path fill="none" stroke="#64748b" d="M966.72,-951.7C968.01,-943.47 969.58,-933.48 971.01,-924.42"/>
+<polygon fill="#64748b" stroke="#64748b" points="973.41,-924.9 972.08,-917.6 968.57,-924.13 973.41,-924.9"/>
 </g>
 <!-- n42 -->
 <g id="node43" class="node">
 <title>n42</title>
-<g id="a_node43"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:1171" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:1171" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M1137.19,-1060C1137.19,-1060 758.81,-1060 758.81,-1060 752.81,-1060 746.81,-1054 746.81,-1048 746.81,-1048 746.81,-1036 746.81,-1036 746.81,-1030 752.81,-1024 758.81,-1024 758.81,-1024 1137.19,-1024 1137.19,-1024 1143.19,-1024 1149.19,-1030 1149.19,-1036 1149.19,-1036 1149.19,-1048 1149.19,-1048 1149.19,-1054 1143.19,-1060 1137.19,-1060"/>
-<text xml:space="preserve" text-anchor="middle" x="948" y="-1039" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_basis_holder_smooth_approximation_bound_of_projection_rate</text>
+<g id="a_node43"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L1171" xlink:title="private theorem · Statlib/Nonparametric/Approximation/Spline.lean:1171" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M1143.19,-1060C1143.19,-1060 764.81,-1060 764.81,-1060 758.81,-1060 752.81,-1054 752.81,-1048 752.81,-1048 752.81,-1036 752.81,-1036 752.81,-1030 758.81,-1024 764.81,-1024 764.81,-1024 1143.19,-1024 1143.19,-1024 1149.19,-1024 1155.19,-1030 1155.19,-1036 1155.19,-1036 1155.19,-1048 1155.19,-1048 1155.19,-1054 1149.19,-1060 1143.19,-1060"/>
+<text xml:space="preserve" text-anchor="middle" x="954" y="-1039" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_basis_holder_smooth_approximation_bound_of_projection_rate</text>
 </a>
 </g>
 </g>
 <!-- n42&#45;&gt;n4 -->
 <g id="edge118" class="edge">
 <title>n42&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" d="M1149.61,-1028.36C1515.63,-1002.69 2252,-937.34 2252,-827 2252,-827 2252,-827 2252,-753 2252,-614.12 2236.56,-576.55 2184,-448 2179.96,-438.12 2174.15,-428.01 2168.53,-419.29"/>
+<path fill="none" stroke="#64748b" d="M1155.39,-1028.22C1519.97,-1002.36 2252,-936.77 2252,-827 2252,-827 2252,-827 2252,-753 2252,-614.12 2236.56,-576.55 2184,-448 2179.96,-438.12 2174.15,-428.01 2168.53,-419.29"/>
 <polygon fill="#64748b" stroke="#64748b" points="2170.65,-418.06 2164.73,-413.6 2166.57,-420.78 2170.65,-418.06"/>
 </g>
 <!-- n42&#45;&gt;n7 -->
 <g id="edge122" class="edge">
 <title>n42&#45;&gt;n7</title>
-<path fill="none" stroke="#64748b" d="M803.63,-1023.54C780.08,-1015.57 757.41,-1004.2 739,-988 718.1,-969.61 647,-782.83 647,-755 647,-755 647,-755 647,-609 647,-471.91 628.48,-424.95 693,-304 699.16,-292.45 708.86,-282.11 718.57,-273.7"/>
+<path fill="none" stroke="#64748b" d="M860.29,-1023.59C833.4,-1015.66 805.13,-1004.27 782,-988 733.06,-953.57 647,-814.84 647,-755 647,-755 647,-755 647,-609 647,-471.91 628.48,-424.95 693,-304 699.16,-292.45 708.86,-282.11 718.57,-273.7"/>
 <polygon fill="#64748b" stroke="#64748b" points="719.91,-275.76 723.75,-269.42 716.79,-271.99 719.91,-275.76"/>
 </g>
 <!-- n42&#45;&gt;n8 -->
 <g id="edge120" class="edge">
 <title>n42&#45;&gt;n8</title>
-<path fill="none" stroke="#64748b" d="M839.85,-1023.52C769.45,-1012.13 678.44,-997.42 610.67,-986.47"/>
-<polygon fill="#64748b" stroke="#64748b" points="611.32,-984.09 604.02,-985.39 610.54,-988.93 611.32,-984.09"/>
+<path fill="none" stroke="#64748b" d="M844.35,-1023.52C772.61,-1012.08 679.76,-997.27 610.94,-986.3"/>
+<polygon fill="#64748b" stroke="#64748b" points="611.47,-983.9 604.17,-985.22 610.69,-988.74 611.47,-983.9"/>
 </g>
 <!-- n42&#45;&gt;n16 -->
 <g id="edge121" class="edge">
 <title>n42&#45;&gt;n16</title>
-<path fill="none" stroke="#64748b" d="M1149.3,-1034.61C1312.95,-1027.77 1549.56,-1014.16 1755,-988 1925.08,-966.34 1971.63,-971.09 2134,-916 2238.75,-880.46 2285.64,-869.97 2337,-772 2375.33,-698.89 2392,-513.78 2392,-467 2392,-467 2392,-467 2392,-321 2392,-280.03 2386.43,-268.59 2368,-232 2349.64,-195.55 2346.65,-179.88 2311,-160 2247.08,-124.36 2039.6,-112.56 1928.6,-108.75"/>
+<path fill="none" stroke="#64748b" d="M1155.55,-1034.53C1318.35,-1027.66 1553.1,-1014.05 1757,-988 1926.64,-966.33 1973.14,-971.21 2135,-916 2239.35,-880.4 2285.81,-869.65 2337,-772 2375.33,-698.89 2392,-513.78 2392,-467 2392,-467 2392,-467 2392,-321 2392,-280.03 2386.43,-268.59 2368,-232 2349.64,-195.55 2346.65,-179.88 2311,-160 2247.08,-124.36 2039.6,-112.56 1928.6,-108.75"/>
 <polygon fill="#64748b" stroke="#64748b" points="1928.72,-106.31 1921.64,-108.52 1928.55,-111.2 1928.72,-106.31"/>
 </g>
 <!-- n42&#45;&gt;n18 -->
 <g id="edge119" class="edge">
 <title>n42&#45;&gt;n18</title>
-<path fill="none" stroke="#64748b" d="M800.12,-1023.56C754.54,-1015.33 712.08,-1003.76 696,-988 660.81,-953.51 700.27,-919.63 671,-880 652.07,-854.37 629.78,-868.15 609,-844 514.77,-734.49 475.85,-558.19 464.13,-492.63"/>
-<polygon fill="#64748b" stroke="#64748b" points="466.59,-492.46 462.97,-485.98 461.76,-493.3 466.59,-492.46"/>
+<path fill="none" stroke="#64748b" d="M800.54,-1023.54C754.67,-1015.37 712.24,-1003.84 696,-988 660.73,-953.6 700.27,-919.63 671,-880 652.07,-854.37 629.78,-868.15 609,-844 560.49,-787.63 490.52,-567.37 467.59,-492.26"/>
+<polygon fill="#64748b" stroke="#64748b" points="469.97,-491.67 465.59,-485.68 465.28,-493.09 469.97,-491.67"/>
 </g>
 <!-- n42&#45;&gt;n19 -->
 <g id="edge123" class="edge">
 <title>n42&#45;&gt;n19</title>
-<path fill="none" stroke="#64748b" d="M766.43,-1023.56C734.88,-1015.61 703.43,-1004.23 676,-988 658.07,-977.39 662.61,-964.56 646,-952 628.48,-938.75 607.13,-927.93 587.38,-919.6"/>
+<path fill="none" stroke="#64748b" d="M766.62,-1023.58C734.99,-1015.6 703.52,-1004.21 676,-988 658.05,-977.43 662.61,-964.56 646,-952 628.48,-938.75 607.13,-927.93 587.38,-919.6"/>
 <polygon fill="#64748b" stroke="#64748b" points="588.41,-917.37 581.01,-916.98 586.55,-921.91 588.41,-917.37"/>
 </g>
 <!-- n42&#45;&gt;n41 -->
 <g id="edge124" class="edge">
 <title>n42&#45;&gt;n41</title>
-<path fill="none" stroke="#64748b" d="M951.46,-1023.7C953.11,-1015.47 955.1,-1005.48 956.92,-996.42"/>
-<polygon fill="#64748b" stroke="#64748b" points="959.31,-996.93 958.28,-989.59 954.51,-995.97 959.31,-996.93"/>
+<path fill="none" stroke="#64748b" d="M956.47,-1023.7C957.65,-1015.47 959.07,-1005.48 960.37,-996.42"/>
+<polygon fill="#64748b" stroke="#64748b" points="962.78,-996.88 961.34,-989.6 957.93,-996.19 962.78,-996.88"/>
 </g>
 <!-- n43 -->
 <g id="node44" class="node">
 <title>n43</title>
-<g id="a_node44"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:1210" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:1210" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M1724.97,-1132C1724.97,-1132 1321.03,-1132 1321.03,-1132 1315.03,-1132 1309.03,-1126 1309.03,-1120 1309.03,-1120 1309.03,-1108 1309.03,-1108 1309.03,-1102 1315.03,-1096 1321.03,-1096 1321.03,-1096 1724.97,-1096 1724.97,-1096 1730.97,-1096 1736.97,-1102 1736.97,-1108 1736.97,-1108 1736.97,-1120 1736.97,-1120 1736.97,-1126 1730.97,-1132 1724.97,-1132"/>
-<text xml:space="preserve" text-anchor="middle" x="1523" y="-1111" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_basis_holder_smooth_approximation_bound_of_projection_certificate</text>
+<g id="a_node44"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L1210" xlink:title="private theorem · Statlib/Nonparametric/Approximation/Spline.lean:1210" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M1728.97,-1132C1728.97,-1132 1325.03,-1132 1325.03,-1132 1319.03,-1132 1313.03,-1126 1313.03,-1120 1313.03,-1120 1313.03,-1108 1313.03,-1108 1313.03,-1102 1319.03,-1096 1325.03,-1096 1325.03,-1096 1728.97,-1096 1728.97,-1096 1734.97,-1096 1740.97,-1102 1740.97,-1108 1740.97,-1108 1740.97,-1120 1740.97,-1120 1740.97,-1126 1734.97,-1132 1728.97,-1132"/>
+<text xml:space="preserve" text-anchor="middle" x="1527" y="-1111" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_basis_holder_smooth_approximation_bound_of_projection_certificate</text>
 </a>
 </g>
 </g>
 <!-- n43&#45;&gt;n4 -->
 <g id="edge125" class="edge">
 <title>n43&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" d="M1737.27,-1106.36C1925.84,-1098.94 2176.58,-1084.6 2217,-1060 2256.72,-1035.82 2272,-1017.5 2272,-971 2272,-971 2272,-971 2272,-681 2272,-572.07 2251.76,-541.57 2196,-448 2189.83,-437.65 2181.64,-427.32 2173.93,-418.56"/>
+<path fill="none" stroke="#64748b" d="M1741.38,-1106.25C1928.72,-1098.77 2176.92,-1084.41 2217,-1060 2256.72,-1035.82 2272,-1017.5 2272,-971 2272,-971 2272,-971 2272,-681 2272,-572.07 2251.76,-541.57 2196,-448 2189.83,-437.65 2181.64,-427.32 2173.93,-418.56"/>
 <polygon fill="#64748b" stroke="#64748b" points="2175.97,-417.16 2169.46,-413.61 2172.33,-420.45 2175.97,-417.16"/>
 </g>
 <!-- n43&#45;&gt;n7 -->
 <g id="edge129" class="edge">
 <title>n43&#45;&gt;n7</title>
-<path fill="none" stroke="#64748b" d="M1508.17,-1095.78C1468.2,-1050.73 1352.67,-929.45 1227,-880 1137.15,-844.64 870.29,-903.18 794,-844 735.1,-798.31 747,-757.54 747,-683 747,-683 747,-683 747,-537 747,-433.44 743.1,-407.48 747,-304 747.34,-295.01 748,-285.18 748.69,-276.45"/>
+<path fill="none" stroke="#64748b" d="M1510.14,-1095.81C1464.79,-1050.82 1334.41,-929.69 1199,-880 1111.27,-847.81 849.82,-906.12 780,-844 725.43,-795.44 747,-756.04 747,-683 747,-683 747,-683 747,-537 747,-433.44 743.1,-407.48 747,-304 747.34,-295.01 748,-285.18 748.69,-276.45"/>
 <polygon fill="#64748b" stroke="#64748b" points="751.11,-276.85 749.25,-269.68 746.23,-276.45 751.11,-276.85"/>
 </g>
 <!-- n43&#45;&gt;n8 -->
 <g id="edge127" class="edge">
 <title>n43&#45;&gt;n8</title>
-<path fill="none" stroke="#64748b" d="M1308.74,-1112.37C1105.07,-1109.38 814.52,-1098.22 708,-1060 682.23,-1050.75 682.17,-1036.87 658,-1024 633.75,-1011.08 605.67,-999.93 580.84,-991.23"/>
+<path fill="none" stroke="#64748b" d="M1312.65,-1112.46C1107.94,-1109.54 815.21,-1098.45 708,-1060 682.22,-1050.76 682.17,-1036.87 658,-1024 633.75,-1011.08 605.67,-999.93 580.84,-991.23"/>
 <polygon fill="#64748b" stroke="#64748b" points="581.75,-988.95 574.33,-988.99 580.15,-993.59 581.75,-988.95"/>
 </g>
 <!-- n43&#45;&gt;n16 -->
 <g id="edge128" class="edge">
 <title>n43&#45;&gt;n16</title>
-<path fill="none" stroke="#64748b" d="M1737.16,-1107.48C1933.86,-1100.75 2201.05,-1086.81 2243,-1060 2473.93,-912.44 2412,-741.05 2412,-467 2412,-467 2412,-467 2412,-321 2412,-281.34 2368.68,-180.94 2335,-160 2268.7,-118.77 2044.18,-109.5 1927.99,-107.49"/>
+<path fill="none" stroke="#64748b" d="M1741.36,-1107.37C1936.83,-1100.58 2201.39,-1086.6 2243,-1060 2473.9,-912.39 2412,-741.05 2412,-467 2412,-467 2412,-467 2412,-321 2412,-281.34 2368.68,-180.94 2335,-160 2268.7,-118.77 2044.18,-109.5 1927.99,-107.49"/>
 <polygon fill="#64748b" stroke="#64748b" points="1928.36,-105.05 1921.32,-107.38 1928.28,-109.95 1928.36,-105.05"/>
 </g>
 <!-- n43&#45;&gt;n17 -->
 <g id="edge126" class="edge">
 <title>n43&#45;&gt;n17</title>
-<path fill="none" stroke="#64748b" d="M1308.57,-1112.13C1112.74,-1108.87 838.84,-1097.44 738,-1060 731.75,-1057.68 646.87,-992.55 642,-988 626.58,-973.58 629.45,-962.28 611,-952 521.38,-902.08 476.85,-957.43 383,-916 359.57,-905.66 358.4,-895.49 338,-880 316.19,-863.44 302.47,-867.25 288,-844 266.8,-809.95 273,-795.11 273,-755 273,-755 273,-755 273,-609 273,-559.99 232.96,-515.62 204.07,-489.98"/>
+<path fill="none" stroke="#64748b" d="M1312.89,-1111.43C1117.75,-1107.67 845.03,-1095.87 744,-1060 730.93,-1055.36 652.27,-997.33 642,-988 626.37,-973.81 629.45,-962.28 611,-952 521.38,-902.08 476.85,-957.43 383,-916 359.57,-905.66 358.4,-895.49 338,-880 316.19,-863.44 302.47,-867.25 288,-844 266.8,-809.95 273,-795.11 273,-755 273,-755 273,-755 273,-609 273,-559.99 232.96,-515.62 204.07,-489.98"/>
 <polygon fill="#64748b" stroke="#64748b" points="205.77,-488.21 198.87,-485.48 202.56,-491.91 205.77,-488.21"/>
 </g>
 <!-- n43&#45;&gt;n42 -->
 <g id="edge130" class="edge">
 <title>n43&#45;&gt;n42</title>
-<path fill="none" stroke="#64748b" d="M1379.39,-1095.52C1294.15,-1085.14 1186.19,-1072 1099.59,-1061.45"/>
-<polygon fill="#64748b" stroke="#64748b" points="1100.02,-1059.04 1092.78,-1060.63 1099.43,-1063.9 1100.02,-1059.04"/>
+<path fill="none" stroke="#64748b" d="M1383.89,-1095.52C1298.95,-1085.14 1191.36,-1072 1105.06,-1061.45"/>
+<polygon fill="#64748b" stroke="#64748b" points="1105.53,-1059.04 1098.28,-1060.63 1104.93,-1063.91 1105.53,-1059.04"/>
 </g>
 <!-- n44 -->
 <g id="node45" class="node">
 <title>n44</title>
-<g id="a_node45"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:1243" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:1243" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M1714.13,-1204C1714.13,-1204 1331.87,-1204 1331.87,-1204 1325.87,-1204 1319.87,-1198 1319.87,-1192 1319.87,-1192 1319.87,-1180 1319.87,-1180 1319.87,-1174 1325.87,-1168 1331.87,-1168 1331.87,-1168 1714.13,-1168 1714.13,-1168 1720.13,-1168 1726.13,-1174 1726.13,-1180 1726.13,-1180 1726.13,-1192 1726.13,-1192 1726.13,-1198 1720.13,-1204 1714.13,-1204"/>
-<text xml:space="preserve" text-anchor="middle" x="1523" y="-1183" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_basis_holder_smooth_approximation_bound_of_projection_error</text>
+<g id="a_node45"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L1243" xlink:title="private theorem · Statlib/Nonparametric/Approximation/Spline.lean:1243" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M1718.13,-1204C1718.13,-1204 1335.87,-1204 1335.87,-1204 1329.87,-1204 1323.87,-1198 1323.87,-1192 1323.87,-1192 1323.87,-1180 1323.87,-1180 1323.87,-1174 1329.87,-1168 1335.87,-1168 1335.87,-1168 1718.13,-1168 1718.13,-1168 1724.13,-1168 1730.13,-1174 1730.13,-1180 1730.13,-1180 1730.13,-1192 1730.13,-1192 1730.13,-1198 1724.13,-1204 1718.13,-1204"/>
+<text xml:space="preserve" text-anchor="middle" x="1527" y="-1183" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_spline_basis_holder_smooth_approximation_bound_of_projection_error</text>
 </a>
 </g>
 </g>
 <!-- n44&#45;&gt;n4 -->
 <g id="edge131" class="edge">
 <title>n44&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" d="M1726.62,-1169.02C1966.27,-1147.4 2332,-1104.36 2332,-1043 2332,-1043 2332,-1043 2332,-609 2332,-519.49 2271.74,-513.75 2211,-448 2201.24,-437.43 2189.56,-426.75 2179.11,-417.76"/>
+<path fill="none" stroke="#64748b" d="M1730.4,-1168.85C1968.87,-1147.12 2332,-1104 2332,-1043 2332,-1043 2332,-1043 2332,-609 2332,-519.49 2271.74,-513.75 2211,-448 2201.24,-437.43 2189.56,-426.75 2179.11,-417.76"/>
 <polygon fill="#64748b" stroke="#64748b" points="2180.87,-416.04 2173.95,-413.39 2177.7,-419.78 2180.87,-416.04"/>
 </g>
 <!-- n44&#45;&gt;n5 -->
 <g id="edge132" class="edge">
 <title>n44&#45;&gt;n5</title>
-<path fill="none" stroke="#64748b" d="M1726.33,-1177.69C1880.45,-1170.33 2078.51,-1156.46 2156,-1132 2291.42,-1089.25 2432,-1113.01 2432,-971 2432,-971 2432,-971 2432,-753 2432,-557.87 2383.12,-460 2207,-376 2128.29,-338.46 1495.01,-389.18 1423,-340 1408.54,-330.12 1396.26,-284.7 1391,-268 1366.52,-190.27 1379.52,-166.03 1356,-88 1353.18,-78.65 1349.3,-68.69 1345.58,-59.96"/>
+<path fill="none" stroke="#64748b" d="M1730.55,-1177.61C1883.78,-1170.22 2080.09,-1156.36 2157,-1132 2292.01,-1089.23 2432,-1112.63 2432,-971 2432,-971 2432,-971 2432,-753 2432,-557.87 2383.12,-460 2207,-376 2128.29,-338.46 1495.01,-389.18 1423,-340 1408.54,-330.12 1396.26,-284.7 1391,-268 1366.52,-190.27 1379.52,-166.03 1356,-88 1353.18,-78.65 1349.3,-68.69 1345.58,-59.96"/>
 <polygon fill="#64748b" stroke="#64748b" points="1347.9,-59.16 1342.85,-53.73 1343.41,-61.12 1347.9,-59.16"/>
 </g>
 <!-- n44&#45;&gt;n7 -->
 <g id="edge133" class="edge">
 <title>n44&#45;&gt;n7</title>
-<path fill="none" stroke="#64748b" d="M1319.64,-1180.47C1156.38,-1170.38 924.44,-1141.25 738,-1060 690.4,-1039.26 684.63,-1022.69 646,-988 629.4,-973.09 630.81,-962.27 611,-952 519.91,-904.8 449.64,-993.99 383,-916 372.61,-903.84 378.09,-895.23 383,-880 437.4,-711.18 546.98,-719.39 616,-556 647.62,-481.15 627.99,-454.75 648,-376 656.31,-343.31 651.56,-330.84 672,-304 681.46,-291.58 694.7,-281.11 707.64,-272.84"/>
+<path fill="none" stroke="#64748b" d="M1323.57,-1178.76C1161.16,-1167.68 930.7,-1138.05 744,-1060 694.13,-1039.15 686.76,-1023.5 646,-988 629.17,-973.34 630.81,-962.27 611,-952 519.91,-904.8 449.64,-993.99 383,-916 372.61,-903.84 378.09,-895.23 383,-880 437.4,-711.18 546.98,-719.39 616,-556 647.62,-481.15 627.99,-454.75 648,-376 656.31,-343.31 651.56,-330.84 672,-304 681.46,-291.58 694.7,-281.11 707.64,-272.84"/>
 <polygon fill="#64748b" stroke="#64748b" points="708.79,-275.01 713.48,-269.26 706.23,-270.83 708.79,-275.01"/>
 </g>
 <!-- n44&#45;&gt;n8 -->
 <g id="edge134" class="edge">
 <title>n44&#45;&gt;n8</title>
-<path fill="none" stroke="#64748b" d="M1319.38,-1181.11C1089.96,-1175.32 741.85,-1161.72 688,-1132 636.16,-1103.39 654.24,-1063.36 610,-1024 595.93,-1011.48 578.4,-1000.67 562.25,-992.14"/>
+<path fill="none" stroke="#64748b" d="M1323.42,-1181.18C1092.92,-1175.45 742.19,-1161.9 688,-1132 636.16,-1103.4 654.24,-1063.36 610,-1024 595.93,-1011.48 578.4,-1000.67 562.25,-992.14"/>
 <polygon fill="#64748b" stroke="#64748b" points="563.64,-990.1 556.29,-989.08 561.4,-994.46 563.64,-990.1"/>
 </g>
 <!-- n44&#45;&gt;n16 -->
 <g id="edge135" class="edge">
 <title>n44&#45;&gt;n16</title>
-<path fill="none" stroke="#64748b" d="M1726.42,-1185.23C1973.68,-1183.63 2364.62,-1174.32 2417,-1132 2473.96,-1085.98 2452,-1044.23 2452,-971 2452,-971 2452,-971 2452,-321 2452,-279.23 2390.23,-182.44 2355,-160 2285.99,-116.03 2049.22,-108.07 1928.71,-106.93"/>
+<path fill="none" stroke="#64748b" d="M1730.58,-1185.17C1976.79,-1183.49 2364.93,-1174.08 2417,-1132 2473.95,-1085.97 2452,-1044.23 2452,-971 2452,-971 2452,-971 2452,-321 2452,-279.23 2390.23,-182.44 2355,-160 2285.99,-116.03 2049.22,-108.07 1928.71,-106.93"/>
 <polygon fill="#64748b" stroke="#64748b" points="1928.77,-104.48 1921.75,-106.87 1928.73,-109.38 1928.77,-104.48"/>
 </g>
 <!-- n44&#45;&gt;n43 -->
 <g id="edge136" class="edge">
 <title>n44&#45;&gt;n43</title>
-<path fill="none" stroke="#64748b" d="M1523,-1167.7C1523,-1159.47 1523,-1149.48 1523,-1140.42"/>
-<polygon fill="#64748b" stroke="#64748b" points="1525.45,-1140.62 1523,-1133.62 1520.55,-1140.62 1525.45,-1140.62"/>
+<path fill="none" stroke="#64748b" d="M1527,-1167.7C1527,-1159.47 1527,-1149.48 1527,-1140.42"/>
+<polygon fill="#64748b" stroke="#64748b" points="1529.45,-1140.62 1527,-1133.62 1524.55,-1140.62 1529.45,-1140.62"/>
 </g>
 <!-- n45 -->
 <g id="node46" class="node">
 <title>n45</title>
-<g id="a_node46"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/SplineFacts.lean:27" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:27" target="_blank">
+<g id="a_node46"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/SplineFacts.lean#L27" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:27" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M372.17,-1060C372.17,-1060 187.83,-1060 187.83,-1060 181.83,-1060 175.83,-1054 175.83,-1048 175.83,-1048 175.83,-1036 175.83,-1036 175.83,-1030 181.83,-1024 187.83,-1024 187.83,-1024 372.17,-1024 372.17,-1024 378.17,-1024 384.17,-1030 384.17,-1036 384.17,-1036 384.17,-1048 384.17,-1048 384.17,-1054 378.17,-1060 372.17,-1060"/>
 <text xml:space="preserve" text-anchor="middle" x="280" y="-1039" font-family="Helvetica,sans-Serif" font-size="10.00">positiveDegreeCardinalBSpline_continuous</text>
 </a>
@@ -1254,7 +1254,7 @@
 <!-- n46 -->
 <g id="node47" class="node">
 <title>n46</title>
-<g id="a_node47"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/SplineFacts.lean:275" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:275" target="_blank">
+<g id="a_node47"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/SplineFacts.lean#L275" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:275" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M299.05,-1132C299.05,-1132 116.95,-1132 116.95,-1132 110.95,-1132 104.95,-1126 104.95,-1120 104.95,-1120 104.95,-1108 104.95,-1108 104.95,-1102 110.95,-1096 116.95,-1096 116.95,-1096 299.05,-1096 299.05,-1096 305.05,-1096 311.05,-1102 311.05,-1108 311.05,-1108 311.05,-1120 311.05,-1120 311.05,-1126 305.05,-1132 299.05,-1132"/>
 <text xml:space="preserve" text-anchor="middle" x="208" y="-1111" font-family="Helvetica,sans-Serif" font-size="10.00">positiveDegreeUniformBSpline_continuous</text>
 </a>
@@ -1275,7 +1275,7 @@
 <!-- n47 -->
 <g id="node48" class="node">
 <title>n47</title>
-<g id="a_node48"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/SplineFacts.lean:288" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:288" target="_blank">
+<g id="a_node48"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/SplineFacts.lean#L288" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:288" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M360.46,-1204C360.46,-1204 125.54,-1204 125.54,-1204 119.54,-1204 113.54,-1198 113.54,-1192 113.54,-1192 113.54,-1180 113.54,-1180 113.54,-1174 119.54,-1168 125.54,-1168 125.54,-1168 360.46,-1168 360.46,-1168 366.46,-1168 372.46,-1174 372.46,-1180 372.46,-1180 372.46,-1192 372.46,-1192 372.46,-1198 366.46,-1204 360.46,-1204"/>
 <text xml:space="preserve" text-anchor="middle" x="243" y="-1183" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductPositiveDegreeBSplineBasis_continuous</text>
 </a>
@@ -1302,7 +1302,7 @@
 <!-- n48 -->
 <g id="node49" class="node">
 <title>n48</title>
-<g id="a_node49"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/Nonparametric/Approximation/Spline.lean:1395" xlink:title="theorem · Statlib/Nonparametric/Approximation/Spline.lean:1395" target="_blank">
+<g id="a_node49"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Spline.lean#L1395" xlink:title="private theorem · Statlib/Nonparametric/Approximation/Spline.lean:1395" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M833.54,-1276C833.54,-1276 398.46,-1276 398.46,-1276 392.46,-1276 386.46,-1270 386.46,-1264 386.46,-1264 386.46,-1252 386.46,-1252 386.46,-1246 392.46,-1240 398.46,-1240 398.46,-1240 833.54,-1240 833.54,-1240 839.54,-1240 845.54,-1246 845.54,-1252 845.54,-1252 845.54,-1264 845.54,-1264 845.54,-1270 839.54,-1276 833.54,-1276"/>
 <text xml:space="preserve" text-anchor="middle" x="616" y="-1255" font-family="Helvetica,sans-Serif" font-size="10.00">tensor_product_positive_degree_bspline_holder_smooth_approximation_bound_of_projection_error</text>
 </a>
@@ -1311,7 +1311,7 @@
 <!-- n48&#45;&gt;n4 -->
 <g id="edge143" class="edge">
 <title>n48&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" d="M847.02,-1254.28C1073.74,-1249.67 1429.03,-1237.28 1735,-1204 1923.71,-1183.47 1971.16,-1175.25 2156,-1132 2264.85,-1106.53 2330.22,-1149.65 2397,-1060 2406.56,-1047.17 2398.32,-1039.95 2397,-1024 2386.97,-903.2 2352,-876.22 2352,-755 2352,-755 2352,-755 2352,-609 2352,-517.59 2253.37,-449.24 2194.29,-416.49"/>
+<path fill="none" stroke="#64748b" d="M846.78,-1254.42C1074.26,-1249.92 1431.47,-1237.61 1739,-1204 1926.4,-1183.52 1973.49,-1175.16 2157,-1132 2265.4,-1106.5 2330.52,-1149.35 2397,-1060 2406.55,-1047.16 2398.32,-1039.95 2397,-1024 2386.97,-903.2 2352,-876.22 2352,-755 2352,-755 2352,-755 2352,-609 2352,-517.59 2253.37,-449.24 2194.29,-416.49"/>
 <polygon fill="#64748b" stroke="#64748b" points="2195.58,-414.41 2188.26,-413.21 2193.24,-418.71 2195.58,-414.41"/>
 </g>
 <!-- n48&#45;&gt;n5 -->
@@ -1347,8 +1347,8 @@
 <!-- n48&#45;&gt;n44 -->
 <g id="edge148" class="edge">
 <title>n48&#45;&gt;n44</title>
-<path fill="none" stroke="#64748b" d="M846.93,-1239.18C989.85,-1228.15 1172,-1214.09 1311.21,-1203.35"/>
-<polygon fill="#64748b" stroke="#64748b" points="1311.18,-1205.8 1317.97,-1202.82 1310.81,-1200.92 1311.18,-1205.8"/>
+<path fill="none" stroke="#64748b" d="M846.77,-1239.27C990.83,-1228.2 1174.92,-1214.05 1315.25,-1203.27"/>
+<polygon fill="#64748b" stroke="#64748b" points="1315.29,-1205.73 1322.08,-1202.75 1314.91,-1200.84 1315.29,-1205.73"/>
 </g>
 <!-- n48&#45;&gt;n47 -->
 <g id="edge150" class="edge">

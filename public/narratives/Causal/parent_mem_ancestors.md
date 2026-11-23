@@ -1,13 +1,13 @@
 # Proof narrative — parent_mem_ancestors
 
-Root: **parent_mem_ancestors** (theorem) `Statlib/Causal/SCM/Theorems.lean:658` · topic `Causal`
+Root: **parent_mem_ancestors** (theorem) `Statlib/Causal/SCM/Theorems.lean:659` · topic `Causal`
 Closure: 3 declarations across 3 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 44: parentsIn, mem_parentsIn_iff, DependsOnlyOnParents, …)_
-  ◆ `AncestorsOf` — def · `Statlib/Causal/SCM/GFormulaGraph.lean:90`  _(also used by 7: acyclic_no_self_ancestor, ancestors_strictly_below, ancestor_trans, …)_
-★ `parent_mem_ancestors` — theorem · `Statlib/Causal/SCM/Theorems.lean:658` **← headline**
+  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 102: chainPA, gBarXZ, branchPA, …)_
+  ◆ `AncestorsOf` — def · `Statlib/Causal/SCM/GFormulaGraph.lean:90`  _(also used by 10: proper_ancestor_excludes_self, ancestorClosure, acyclic_no_self_ancestor, …)_
+★ `parent_mem_ancestors` — theorem · `Statlib/Causal/SCM/Theorems.lean:659` **← headline**
 
 ## Dependency diagram
 

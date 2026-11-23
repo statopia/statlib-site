@@ -1,13 +1,13 @@
 # Proof narrative — mem_parentsOf_iff
 
-Root: **mem_parentsOf_iff** (theorem) `Statlib/Causal/SCM/Theorems.lean:73` · topic `Causal`
+Root: **mem_parentsOf_iff** (theorem) `Statlib/Causal/SCM/Theorems.lean:74` · topic `Causal`
 Closure: 3 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 44: parentsIn, mem_parentsIn_iff, DependsOnlyOnParents, …)_
+  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 102: chainPA, gBarXZ, branchPA, …)_
   ◆ `parentsOf` — noncomputable def · `Statlib/Causal/SCM/Vocabulary.lean:55`
-★ `mem_parentsOf_iff` — theorem · `Statlib/Causal/SCM/Theorems.lean:73` **← headline**
+★ `mem_parentsOf_iff` — theorem · `Statlib/Causal/SCM/Theorems.lean:74` **← headline**
 
 ## Dependency diagram
 

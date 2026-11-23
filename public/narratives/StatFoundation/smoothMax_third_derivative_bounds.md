@@ -5,10 +5,10 @@ Closure: 5 declarations across 1 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  ◆ `smoothMax` — noncomputable def · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:37`  _(also used by 4: one_step_smooth_lindeberg_bound_bounded, smoothMax_def_measurable_continuous, smoothMax_bounds_max_log_card, …)_
-  ◆ `softmaxWeight` — noncomputable def · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:42`  _(also used by 2: one_step_smooth_lindeberg_bound_bounded, smoothMax_hessian_bounds)_
-  ★ `smoothMax_gradient_eq_softmax` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:173`  _(also used by 2: one_step_smooth_lindeberg_bound_bounded, smoothMax_hessian_bounds)_
-  ★ `softmax_weights_sum_nonneg` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:146`  _(also used by 1: smoothMax_hessian_bounds)_
+  ◆ `smoothMax` — noncomputable def · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:37`  _(also used by 28: expSmoothMaxDiff, smoothMax_contDiff_gradient, interpolation_pointwise_derivative, …)_
+  ◆ `softmaxWeight` — noncomputable def · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:42`  _(also used by 8: smoothMax_contDiff_gradient, smoothMax_test_linear_growth, interpolation_integral_derivative, …)_
+  ★ `smoothMax_gradient_eq_softmax` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:173`  _(also used by 6: smoothMax_contDiff_gradient, smoothMax_test_linear_growth, one_step_smooth_lindeberg_bound_bounded, …)_
+  ★ `softmax_weights_sum_nonneg` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:146`  _(also used by 6: smoothMax_test_linear_growth, interpolation_integral_derivative, interpolation_derivative_integrable, …)_
 ★ `smoothMax_third_derivative_bounds` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:599` **← headline**
 
 ## Dependency diagram

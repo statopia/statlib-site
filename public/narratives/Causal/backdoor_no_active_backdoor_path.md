@@ -1,18 +1,18 @@
 # Proof narrative — backdoor_no_active_backdoor_path
 
-Root: **backdoor_no_active_backdoor_path** (theorem) `Statlib/Causal/SCM/Theorems.lean:1586` · topic `Causal`
+Root: **backdoor_no_active_backdoor_path** (theorem) `Statlib/Causal/SCM/Theorems.lean:3014` · topic `Causal`
 Closure: 8 declarations across 3 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 40: parentsIn, mem_parentsIn_iff, DependsOnlyOnParents, …)_
-    ◆ `Descendant` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:79`  _(also used by 3: descendant_rev_ancestor, blocked_reverse, backdoor_criterion_of_parents_subset)_
-  ◆ `skeleton` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:45`  _(also used by 10: DSeparated, skeleton_adj_iff, skeleton_edge_moralized, …)_
-      ◆ `IsInterior` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:87`  _(also used by 6: IsInterior_reverse, getVert_rev_eq, getVert_rev_left_eq, …)_
-      ◆ `IsColliderOn` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:93`  _(also used by 3: collider_of_reverse, not_collider_of_reverse, blocked_reverse)_
-  ◆ `Blocked` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:103`  _(also used by 4: DSeparated, blocked_reverse, dseparated_symm, …)_
-  ◆ `BackDoorCriterion` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:131`  _(also used by 1: backdoor_criterion_of_parents_subset)_
-★ `backdoor_no_active_backdoor_path` — theorem · `Statlib/Causal/SCM/Theorems.lean:1586` **← headline**
+  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 98: chainPA, gBarXZ, branchPA, …)_
+    ◆ `Descendant` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:79`  _(also used by 8: BlockingAt, ActiveAt, descendant_empty_of_childless, …)_
+  ◆ `skeleton` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:45`  _(also used by 38: chain_skeleton_no_adj_from_2, dsep_chain_mutilated, branch_skeleton_no_adj_from_2, …)_
+      ◆ `IsInterior` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:87`  _(also used by 14: BlockingAt, not_collider_on_second_zero, collider_on_second_three, …)_
+      ◆ `IsColliderOn` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:93`  _(also used by 11: BlockingAt, ActiveAt, not_collider_on_second_zero, …)_
+  ◆ `Blocked` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:103`  _(also used by 11: DSeparated, not_dsep_conf_v_marginal, not_dsep_conf_v_given_3, …)_
+  ◆ `BackDoorCriterion` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:201`  _(also used by 1: backdoor_criterion_of_parents_subset)_
+★ `backdoor_no_active_backdoor_path` — theorem · `Statlib/Causal/SCM/Theorems.lean:3014` **← headline**
 
 ## Dependency diagram
 

@@ -54,7 +54,7 @@ export const featuredThms: FeaturedThm[] = [
               ((unitCubePositiveDegreeExtendedBSplineSystem q d K).basisCount : ℝ)
               (-(2 * ((r : ℝ) + beta)) / (d : ℝ)) := by`,
     svg: "Nonparametric/unit_cube_bspline_high_order_holder_smooth_uniform_sieve_approximation_rate.svg",
-    decls: 83,
+    decls: 85,
   },
   {
     name: "Gaussian concentration for Lipschitz functions",
@@ -79,7 +79,7 @@ export const featuredThms: FeaturedThm[] = [
       μ {ω | t ≤ |f (X ω) - ∫ ω', f (X ω') ∂μ|} ≤
       ENNReal.ofReal (2 * Real.exp (-t ^ 2 / (2 * (L : ℝ) ^ 2))) := by`,
     svg: "StatFoundation/gaussian_lipschitz_concentration.svg",
-    decls: 115,
+    decls: 116,
   },
   {
     name: "Wedin sin-theta theorem for singular subspaces",
@@ -110,7 +110,7 @@ export const featuredThms: FeaturedThm[] = [
         (frobeniusNorm (V1 * V1.transpose - Vhat1 * Vhat1.transpose)) ≤
       Real.sqrt (2 * (r : ℝ)) * opNorm E / δ := by`,
     svg: "HighDim/wedin_sin_theta.svg",
-    decls: 130,
+    decls: 131,
   },
   {
     name: "Debiased LASSO standard Wald coverage",

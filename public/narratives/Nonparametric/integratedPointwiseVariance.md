@@ -5,7 +5,7 @@ Closure: 3 declarations across 1 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-    ◆ `variance` — noncomputable def · `Statlib/Nonparametric/Vocabulary/Estimator.lean:32`
+    ◆ `variance` — noncomputable def · `Statlib/Nonparametric/Vocabulary/Estimator.lean:32`  _(also used by 1: kernel_density_mean_variance)_
   ◆ `pointwiseVariance` — noncomputable def · `Statlib/Nonparametric/Vocabulary/Estimator.lean:49`
 ◆ `integratedPointwiseVariance` — noncomputable def · `Statlib/Nonparametric/Vocabulary/Estimator.lean:64` **← headline**
 

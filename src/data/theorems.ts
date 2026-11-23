@@ -11,6 +11,8 @@
 //   "planned" -> on the roadmap, not yet stated
 // ---------------------------------------------------------------------------
 
+import { recentTheorems, recentTopics } from "./recent-results";
+
 export type TheoremStatus = "proved" | "wip" | "planned";
 
 export interface TheoremEntry {
@@ -887,3 +889,8 @@ export const topics: TopicArea[] = [
     ],
   },
 ];
+
+for (const topic of topics) {
+  topic.theorems.push(...(recentTheorems[topic.id] ?? []));
+}
+topics.push(...recentTopics);

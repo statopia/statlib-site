@@ -5,7 +5,7 @@ Closure: 2 declarations across 1 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  · `trace_pow_mul_comm` — lemma · `Statlib/HighDim/MatrixAnalysis/LiebThirring.lean:183`
+  · `trace_pow_mul_comm` — lemma · `Statlib/HighDim/MatrixAnalysis/LiebThirring.lean:183`  _(also used by 3: cfc_sqrt_sandwich_trace_pow, integer_lieb_thirring_of_diagonal_left_kernel, spectralAux0100)_
 · `sandwich_trace_pow` — lemma · `Statlib/HighDim/MatrixAnalysis/LiebThirring.lean:221` **← headline**
 
 ## Dependency diagram

@@ -35,8 +35,9 @@ Adding a page = adding a file under `src/pages/`. Docs/blog can be added later a
 - **Text & links:** edit `src/data/site.ts`.
 - **Library counts:** after committing Statlib source, run `npm run stats:refresh`
   with a sibling `../statlib` checkout (or pass its path after `--`). Commit the
-  generated `src/data/statlib-stats.json`. `npm run stats:check` detects a stale
-  snapshot. Public theorem declarations are counted separately; supporting
+  generated `src/data/statlib-stats.json` and `src/data/tree.ts` file tree.
+  `npm run stats:check` detects stale counts or tree content.
+  Public theorem declarations are counted separately; supporting
   lemmas include public `lemma`, private `lemma`, and private `theorem`
   declarations. The counter ignores comments and recognizes same-line Lean
   attributes. Proposition-valued `def` declarations define predicates and are

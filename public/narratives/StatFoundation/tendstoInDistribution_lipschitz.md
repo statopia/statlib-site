@@ -5,7 +5,7 @@ Closure: 2 declarations across 1 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  ★ `continuous_mapping` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/MappingTheorems.lean:131`  _(also used by 5: tendstoInDistribution_continuousLinearMap, tendstoInDistribution_norm, linear_combination_clt_to_finiteLinearCombination, …)_
+  ★ `continuous_mapping` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/MappingTheorems.lean:131`  _(also used by 7: wald_parametric_asymptotic_chisq_d, hotelling_t2_asymptotic_chisq_d, tendstoInDistribution_continuousLinearMap, …)_
 ★ `tendstoInDistribution_lipschitz` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/MappingTheorems.lean:142` **← headline**
 
 ## Dependency diagram

@@ -1,14 +1,14 @@
 # Proof narrative — skeleton_edge_moralized
 
-Root: **skeleton_edge_moralized** (theorem) `Statlib/Causal/SCM/Theorems.lean:1361` · topic `Causal`
+Root: **skeleton_edge_moralized** (theorem) `Statlib/Causal/SCM/Theorems.lean:1362` · topic `Causal`
 Closure: 4 declarations across 3 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 43: parentsIn, mem_parentsIn_iff, DependsOnlyOnParents, …)_
-  ◆ `skeleton` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:45`  _(also used by 13: IsColliderOn, Blocked, DSeparated, …)_
-  ◆ `moralize` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:60`  _(also used by 4: moralize_adj_iff, parent_edge_moralized, coparents_moralized, …)_
-★ `skeleton_edge_moralized` — theorem · `Statlib/Causal/SCM/Theorems.lean:1361` **← headline**
+  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 101: chainPA, gBarXZ, branchPA, …)_
+  ◆ `skeleton` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:45`  _(also used by 41: chain_skeleton_no_adj_from_2, dsep_chain_mutilated, branch_skeleton_no_adj_from_2, …)_
+  ◆ `moralize` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:60`  _(also used by 7: ancestralDAGJoint_moralSeparated_fiber_mass, obsDAGJoint_globalMarkov, moralize_adj_iff, …)_
+★ `skeleton_edge_moralized` — theorem · `Statlib/Causal/SCM/Theorems.lean:1362` **← headline**
 
 ## Dependency diagram
 

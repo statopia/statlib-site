@@ -1,6 +1,6 @@
 # Proof narrative — gformula_truncation
 
-Root: **gformula_truncation** (theorem) `Statlib/Causal/SCM/Theorems.lean:233` · topic `Causal`
+Root: **gformula_truncation** (theorem) `Statlib/Causal/SCM/Theorems.lean:234` · topic `Causal`
 Closure: 6 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
@@ -10,7 +10,7 @@ Reading order (foundations first, headline last):
   ◆ `uniM` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:43`  _(also used by 4: gformula_pins_intervened, gformula_do_decomp, gformula_marginal_prefix, …)_
   ◆ `gformulaJoint` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:65`  _(also used by 6: gformula_joint_markov, gformula_pins_intervened, gformula_do_decomp, …)_
   ◆ `interveneFamily` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:56`  _(also used by 7: gformula_pins_intervened, gformula_intervene_untouched, gformula_do_decomp, …)_
-★ `gformula_truncation` — theorem · `Statlib/Causal/SCM/Theorems.lean:233` **← headline**
+★ `gformula_truncation` — theorem · `Statlib/Causal/SCM/Theorems.lean:234` **← headline**
 
 ## Dependency diagram
 

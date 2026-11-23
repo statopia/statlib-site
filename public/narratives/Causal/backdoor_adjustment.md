@@ -1,13 +1,13 @@
 # Proof narrative — backdoor_adjustment
 
-Root: **backdoor_adjustment** (theorem) `Statlib/Causal/SCM/Theorems.lean:1602` · topic `Causal`
+Root: **backdoor_adjustment** (theorem) `Statlib/Causal/SCM/Theorems.lean:3030` · topic `Causal`
 Closure: 3 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
   ◆ `doIntervenedJoint` — noncomputable def · `Statlib/Causal/SCM/Backdoor.lean:50`  _(also used by 1: intervened_joint_marginal_expand)_
   ◆ `doOutcomeMarginal` — noncomputable def · `Statlib/Causal/SCM/Backdoor.lean:56`  _(also used by 1: intervened_joint_marginal_expand)_
-★ `backdoor_adjustment` — theorem · `Statlib/Causal/SCM/Theorems.lean:1602` **← headline**
+★ `backdoor_adjustment` — theorem · `Statlib/Causal/SCM/Theorems.lean:3030` **← headline**
 
 ## Dependency diagram
 

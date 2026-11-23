@@ -11,7 +11,7 @@ Reading order (foundations first, headline last):
   ◆ `IsAncillary` — def · `Statlib/StatFoundation/Statistics/Sufficiency/Basic.lean:40`
   · `indicator_one_nonneg` — lemma · `Statlib/StatFoundation/Statistics/Sufficiency/Basu.lean:36`
   · `indicator_one_le_one` — lemma · `Statlib/StatFoundation/Statistics/Sufficiency/Basu.lean:42`
-  ◆ `clip` — def · `Statlib/StatFoundation/Statistics/Sufficiency/Basu.lean:18`
+  ◆ `clip` — def · `Statlib/StatFoundation/Statistics/Sufficiency/Basu.lean:18`  _(also used by 1: interpolatedLowerOrthant_le_exp_logFactor)_
   · `clip_eq` — lemma · `Statlib/StatFoundation/Statistics/Sufficiency/Basu.lean:31`
   · `clip_measurable` — lemma · `Statlib/StatFoundation/Statistics/Sufficiency/Basu.lean:20`
   · `clip_bounded` — lemma · `Statlib/StatFoundation/Statistics/Sufficiency/Basu.lean:24`

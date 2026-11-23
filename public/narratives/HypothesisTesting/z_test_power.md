@@ -5,7 +5,7 @@ Closure: 2 declarations across 2 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  ★ `sample_mean_normal` — theorem · `Statlib/HypothesisTesting/NormalTheory/SampleMean.lean:9`  _(also used by 1: two_sample_mean_diff_normal)_
+  ★ `sample_mean_normal` — theorem · `Statlib/HypothesisTesting/NormalTheory/SampleMean.lean:9`  _(also used by 2: anova_F_test_level, two_sample_mean_diff_normal)_
 ★ `z_test_power` — theorem · `Statlib/HypothesisTesting/NormalTheory/ZTest.lean:123` **← headline**
 
 ## Dependency diagram

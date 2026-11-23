@@ -1,12 +1,12 @@
 # Proof narrative — doX_outcome_confounder_marginal_invariant
 
-Root: **doX_outcome_confounder_marginal_invariant** (theorem) `Statlib/Causal/SCM/Theorems.lean:1848` · topic `Causal`
+Root: **doX_outcome_confounder_marginal_invariant** (theorem) `Statlib/Causal/SCM/Theorems.lean:3276` · topic `Causal`
 Closure: 2 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-  ◆ `doXJointConfounded` — noncomputable def · `Statlib/Causal/SCM/FrontdoorCriterion.lean:67`  _(also used by 4: doXOutcomeLaw, front_door_doX_mediator_invariant, doX_outcome_law_mass_eq_confounded, …)_
-★ `doX_outcome_confounder_marginal_invariant` — theorem · `Statlib/Causal/SCM/Theorems.lean:1848` **← headline**
+  ◆ `doXJointConfounded` — noncomputable def · `Statlib/Causal/SCM/FrontdoorCriterion.lean:85`  _(also used by 5: doXOutcomeLaw, front_door_doX_mediator_invariant, doX_outcome_law_mass_eq_confounded, …)_
+★ `doX_outcome_confounder_marginal_invariant` — theorem · `Statlib/Causal/SCM/Theorems.lean:3276` **← headline**
 
 ## Dependency diagram
 

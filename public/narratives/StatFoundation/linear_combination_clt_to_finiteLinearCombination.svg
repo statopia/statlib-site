@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:29" xlink:title="noncomputable abbrev · Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:29" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean#L29" xlink:title="noncomputable abbrev · Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:29" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M187.53,-340C187.53,-340 90.47,-340 90.47,-340 84.47,-340 78.47,-334 78.47,-328 78.47,-328 78.47,-316 78.47,-316 78.47,-310 84.47,-304 90.47,-304 90.47,-304 187.53,-304 187.53,-304 193.53,-304 199.53,-310 199.53,-316 199.53,-316 199.53,-328 199.53,-328 199.53,-334 193.53,-340 187.53,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="139" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">finiteLinearCombination</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:43" xlink:title="abbrev · Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:43" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean#L43" xlink:title="abbrev · Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:43" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M306.33,-412C306.33,-412 93.67,-412 93.67,-412 87.67,-412 81.67,-406 81.67,-400 81.67,-400 81.67,-388 81.67,-388 81.67,-382 87.67,-376 93.67,-376 93.67,-376 306.33,-376 306.33,-376 312.33,-376 318.33,-382 318.33,-388 318.33,-388 318.33,-400 318.33,-400 318.33,-406 312.33,-412 306.33,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="200" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">HasFiniteLinearCombinationTendstoInDistribution</text>
 </a>
@@ -42,7 +42,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean:21" xlink:title="abbrev · Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean:21" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean#L21" xlink:title="abbrev · Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean:21" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M97.91,-268C97.91,-268 28.09,-268 28.09,-268 22.09,-268 16.09,-262 16.09,-256 16.09,-256 16.09,-244 16.09,-244 16.09,-238 22.09,-232 28.09,-232 28.09,-232 97.91,-232 97.91,-232 103.91,-232 109.91,-238 109.91,-244 109.91,-244 109.91,-256 109.91,-256 109.91,-262 103.91,-268 97.91,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="63" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">standardizedSum</text>
 </a>
@@ -51,7 +51,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean:24" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean:24" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean#L24" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean:24" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M515.82,-340C515.82,-340 388.18,-340 388.18,-340 382.18,-340 376.18,-334 376.18,-328 376.18,-328 376.18,-316 376.18,-316 376.18,-310 382.18,-304 388.18,-304 388.18,-304 515.82,-304 515.82,-304 521.82,-304 527.82,-310 527.82,-316 527.82,-316 527.82,-328 527.82,-328 527.82,-334 521.82,-340 515.82,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="452" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">measurable_standardizedSum</text>
 </a>
@@ -66,7 +66,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:563" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:563" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L563" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:563" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M238.36,-268C238.36,-268 139.64,-268 139.64,-268 133.64,-268 127.64,-262 127.64,-256 127.64,-256 127.64,-244 127.64,-244 127.64,-238 133.64,-232 139.64,-232 139.64,-232 238.36,-232 238.36,-232 244.36,-232 250.36,-238 250.36,-244 250.36,-244 250.36,-256 250.36,-256 250.36,-262 244.36,-268 238.36,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="189" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">lyapunov_third_moment</text>
 </a>
@@ -75,7 +75,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:282" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:282" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L282" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:282" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M373.92,-196C373.92,-196 294.08,-196 294.08,-196 288.08,-196 282.08,-190 282.08,-184 282.08,-184 282.08,-172 282.08,-172 282.08,-166 288.08,-160 294.08,-160 294.08,-160 373.92,-160 373.92,-160 379.92,-160 385.92,-166 385.92,-172 385.92,-172 385.92,-184 385.92,-184 385.92,-190 379.92,-196 373.92,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="334" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">charfun_sum_indep</text>
 </a>
@@ -84,7 +84,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:323" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:323" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L323" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:323" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M387.82,-268C387.82,-268 280.18,-268 280.18,-268 274.18,-268 268.18,-262 268.18,-256 268.18,-256 268.18,-244 268.18,-244 268.18,-238 274.18,-232 280.18,-232 280.18,-232 387.82,-232 387.82,-232 393.82,-232 399.82,-238 399.82,-244 399.82,-244 399.82,-256 399.82,-256 399.82,-262 393.82,-268 387.82,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="334" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">charfun_iid_sum_eq_prod</text>
 </a>
@@ -99,7 +99,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:272" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:272" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L272" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:272" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M568.66,-268C568.66,-268 429.34,-268 429.34,-268 423.34,-268 417.34,-262 417.34,-256 417.34,-256 417.34,-244 417.34,-244 417.34,-238 423.34,-232 429.34,-232 429.34,-232 568.66,-232 568.66,-232 574.66,-232 580.66,-238 580.66,-244 580.66,-244 580.66,-256 580.66,-256 580.66,-262 574.66,-268 568.66,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="499" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">charFun_gaussianReal_standard</text>
 </a>
@@ -108,7 +108,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:16" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:16" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L16" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:16" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M529.63,-52C529.63,-52 450.37,-52 450.37,-52 444.37,-52 438.37,-46 438.37,-40 438.37,-40 438.37,-28 438.37,-28 438.37,-22 444.37,-16 450.37,-16 450.37,-16 529.63,-16 529.63,-16 535.63,-16 541.63,-22 541.63,-28 541.63,-28 541.63,-40 541.63,-40 541.63,-46 535.63,-52 529.63,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="490" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">norm_ofReal_mul_I</text>
 </a>
@@ -117,7 +117,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:22" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:22" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L22" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:22" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M551.6,-124C551.6,-124 428.4,-124 428.4,-124 422.4,-124 416.4,-118 416.4,-112 416.4,-112 416.4,-100 416.4,-100 416.4,-94 422.4,-88 428.4,-88 428.4,-88 551.6,-88 551.6,-88 557.6,-88 563.6,-94 563.6,-100 563.6,-100 563.6,-112 563.6,-112 563.6,-118 557.6,-124 551.6,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="490" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">norm_cexp_sub_quadratic_le</text>
 </a>
@@ -132,7 +132,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:86" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:86" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L86" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:86" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M551.03,-196C551.03,-196 428.97,-196 428.97,-196 422.97,-196 416.97,-190 416.97,-184 416.97,-184 416.97,-172 416.97,-172 416.97,-166 422.97,-160 428.97,-160 428.97,-160 551.03,-160 551.03,-160 557.03,-160 563.03,-166 563.03,-172 563.03,-172 563.03,-184 563.03,-184 563.03,-190 557.03,-196 551.03,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="490" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">charfun_taylor_third_moment</text>
 </a>
@@ -147,7 +147,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:187" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:187" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L187" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:187" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M718.71,-196C718.71,-196 593.29,-196 593.29,-196 587.29,-196 581.29,-190 581.29,-184 581.29,-184 581.29,-172 581.29,-172 581.29,-166 587.29,-160 593.29,-160 593.29,-160 718.71,-160 718.71,-160 724.71,-160 730.71,-166 730.71,-172 730.71,-172 730.71,-184 730.71,-184 730.71,-190 724.71,-196 718.71,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="656" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">norm_prod_sub_prod_le_sum</text>
 </a>
@@ -156,7 +156,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:419" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:419" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L419" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:419" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M734.88,-268C734.88,-268 611.12,-268 611.12,-268 605.12,-268 599.12,-262 599.12,-256 599.12,-256 599.12,-244 599.12,-244 599.12,-238 605.12,-232 611.12,-232 611.12,-232 734.88,-232 734.88,-232 740.88,-232 746.88,-238 746.88,-244 746.88,-244 746.88,-256 746.88,-256 746.88,-262 740.88,-268 734.88,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="673" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">charfun_prod_vs_pow_bound</text>
 </a>
@@ -177,7 +177,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:350" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:350" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L350" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:350" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M903.61,-196C903.61,-196 760.39,-196 760.39,-196 754.39,-196 748.39,-190 748.39,-184 748.39,-184 748.39,-172 748.39,-172 748.39,-166 754.39,-160 760.39,-160 760.39,-160 903.61,-160 903.61,-160 909.61,-160 915.61,-166 915.61,-172 915.61,-172 915.61,-184 915.61,-184 915.61,-190 909.61,-196 903.61,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="832" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">complex_pow_approx_exp_decay</text>
 </a>
@@ -186,7 +186,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:401" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:401" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L401" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:401" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M887.48,-268C887.48,-268 776.52,-268 776.52,-268 770.52,-268 764.52,-262 764.52,-256 764.52,-256 764.52,-244 764.52,-244 764.52,-238 770.52,-232 776.52,-232 776.52,-232 887.48,-232 887.48,-232 893.48,-232 899.48,-238 899.48,-244 899.48,-244 899.48,-256 899.48,-256 899.48,-262 893.48,-268 887.48,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="832" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">complex_pow_approx_exp</text>
 </a>
@@ -201,7 +201,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:486" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:486" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L486" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:486" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1018.03,-196C1018.03,-196 945.97,-196 945.97,-196 939.97,-196 933.97,-190 933.97,-184 933.97,-184 933.97,-172 933.97,-172 933.97,-166 939.97,-160 945.97,-160 945.97,-160 1018.03,-160 1018.03,-160 1024.03,-160 1030.03,-166 1030.03,-172 1030.03,-172 1030.03,-184 1030.03,-184 1030.03,-190 1024.03,-196 1018.03,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="982" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">charfun_arith_aux</text>
 </a>
@@ -210,7 +210,7 @@
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<g id="a_node17"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:510" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:510" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L510" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:510" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1028.08,-268C1028.08,-268 929.92,-268 929.92,-268 923.92,-268 917.92,-262 917.92,-256 917.92,-256 917.92,-244 917.92,-244 917.92,-238 923.92,-232 929.92,-232 929.92,-232 1028.08,-232 1028.08,-232 1034.08,-232 1040.08,-238 1040.08,-244 1040.08,-244 1040.08,-256 1040.08,-256 1040.08,-262 1034.08,-268 1028.08,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="979" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">charfun_final_arithmetic</text>
 </a>
@@ -225,7 +225,7 @@
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<g id="a_node18"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:612" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:612" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L612" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:612" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M695.82,-340C695.82,-340 558.18,-340 558.18,-340 552.18,-340 546.18,-334 546.18,-328 546.18,-328 546.18,-316 546.18,-316 546.18,-310 552.18,-304 558.18,-304 558.18,-304 695.82,-304 695.82,-304 701.82,-304 707.82,-310 707.82,-316 707.82,-316 707.82,-328 707.82,-328 707.82,-334 701.82,-340 695.82,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="627" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">charfun_normalized_sum_bound</text>
 </a>
@@ -270,7 +270,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<g id="a_node19"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:15" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:15" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L15" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:15" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1149.64,-196C1149.64,-196 1060.36,-196 1060.36,-196 1054.36,-196 1048.36,-190 1048.36,-184 1048.36,-184 1048.36,-172 1048.36,-172 1048.36,-166 1054.36,-160 1060.36,-160 1060.36,-160 1149.64,-160 1149.64,-160 1155.64,-160 1161.64,-166 1161.64,-172 1161.64,-172 1161.64,-184 1161.64,-184 1161.64,-190 1155.64,-196 1149.64,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1105" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">compl_Icc_eq_abs_gt</text>
 </a>
@@ -279,7 +279,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<g id="a_node20"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:113" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:113" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean#L113" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:113" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1290.48,-124C1290.48,-124 1169.52,-124 1169.52,-124 1163.52,-124 1157.52,-118 1157.52,-112 1157.52,-112 1157.52,-100 1157.52,-100 1157.52,-94 1163.52,-88 1169.52,-88 1169.52,-88 1290.48,-88 1290.48,-88 1296.48,-88 1302.48,-94 1302.48,-100 1302.48,-100 1302.48,-112 1302.48,-112 1302.48,-118 1296.48,-124 1290.48,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1230" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">isTightMeasureSet_singleton</text>
 </a>
@@ -288,7 +288,7 @@
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<g id="a_node21"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:18" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:18" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean#L18" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:18" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1268.8,-196C1268.8,-196 1191.2,-196 1191.2,-196 1185.2,-196 1179.2,-190 1179.2,-184 1179.2,-184 1179.2,-172 1179.2,-172 1179.2,-166 1185.2,-160 1191.2,-160 1191.2,-160 1268.8,-160 1268.8,-160 1274.8,-160 1280.8,-166 1280.8,-172 1280.8,-172 1280.8,-184 1280.8,-184 1280.8,-190 1274.8,-196 1268.8,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1230" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">isTight_finiteRange</text>
 </a>
@@ -303,7 +303,7 @@
 <!-- n21 -->
 <g id="node22" class="node">
 <title>n21</title>
-<g id="a_node22"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:44" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:44" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L44" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:44" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1185.98,-268C1185.98,-268 1070.02,-268 1070.02,-268 1064.02,-268 1058.02,-262 1058.02,-256 1058.02,-256 1058.02,-244 1058.02,-244 1058.02,-238 1064.02,-232 1070.02,-232 1070.02,-232 1185.98,-232 1185.98,-232 1191.98,-232 1197.98,-238 1197.98,-244 1197.98,-244 1197.98,-256 1197.98,-256 1197.98,-262 1191.98,-268 1185.98,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1128" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">isTight_of_charFun_tendsto</text>
 </a>
@@ -324,7 +324,7 @@
 <!-- n22 -->
 <g id="node23" class="node">
 <title>n22</title>
-<g id="a_node23"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:31" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:31" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L31" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:31" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1359.34,-196C1359.34,-196 1310.66,-196 1310.66,-196 1304.66,-196 1298.66,-190 1298.66,-184 1298.66,-184 1298.66,-172 1298.66,-172 1298.66,-166 1304.66,-160 1310.66,-160 1310.66,-160 1359.34,-160 1359.34,-160 1365.34,-160 1371.34,-166 1371.34,-172 1371.34,-172 1371.34,-184 1371.34,-184 1371.34,-190 1365.34,-196 1359.34,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1335" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">levy_forward</text>
 </a>
@@ -333,7 +333,7 @@
 <!-- n23 -->
 <g id="node24" class="node">
 <title>n23</title>
-<g id="a_node24"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:168" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:168" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L168" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:168" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1325.54,-268C1325.54,-268 1228.46,-268 1228.46,-268 1222.46,-268 1216.46,-262 1216.46,-256 1216.46,-256 1216.46,-244 1216.46,-244 1216.46,-238 1222.46,-232 1228.46,-232 1228.46,-232 1325.54,-232 1325.54,-232 1331.54,-232 1337.54,-238 1337.54,-244 1337.54,-244 1337.54,-256 1337.54,-256 1337.54,-262 1331.54,-268 1325.54,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1277" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">charFun_eq_of_subseq</text>
 </a>
@@ -348,7 +348,7 @@
 <!-- n24 -->
 <g id="node25" class="node">
 <title>n24</title>
-<g id="a_node25"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:180" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:180" target="_blank">
+<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L180" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:180" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1508.22,-268C1508.22,-268 1367.78,-268 1367.78,-268 1361.78,-268 1355.78,-262 1355.78,-256 1355.78,-256 1355.78,-244 1355.78,-244 1355.78,-238 1361.78,-232 1367.78,-232 1367.78,-232 1508.22,-232 1508.22,-232 1514.22,-232 1520.22,-238 1520.22,-244 1520.22,-244 1520.22,-256 1520.22,-256 1520.22,-262 1514.22,-268 1508.22,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1438" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">probMeasure_eq_of_charFun_eq</text>
 </a>
@@ -357,7 +357,7 @@
 <!-- n25 -->
 <g id="node26" class="node">
 <title>n25</title>
-<g id="a_node26"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:223" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:223" target="_blank">
+<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L223" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:223" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1230.8,-340C1230.8,-340 1173.2,-340 1173.2,-340 1167.2,-340 1161.2,-334 1161.2,-328 1161.2,-328 1161.2,-316 1161.2,-316 1161.2,-310 1167.2,-304 1173.2,-304 1173.2,-304 1230.8,-304 1230.8,-304 1236.8,-304 1242.8,-310 1242.8,-316 1242.8,-316 1242.8,-328 1242.8,-328 1242.8,-334 1236.8,-340 1230.8,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1202" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">levy_continuity</text>
 </a>
@@ -384,7 +384,7 @@
 <!-- n26 -->
 <g id="node27" class="node">
 <title>n26</title>
-<g id="a_node27"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean:43" xlink:title="theorem · Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean:43" target="_blank">
+<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean#L43" xlink:title="theorem · Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean:43" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M503.58,-412C503.58,-412 400.42,-412 400.42,-412 394.42,-412 388.42,-406 388.42,-400 388.42,-400 388.42,-388 388.42,-388 388.42,-382 394.42,-376 400.42,-376 400.42,-376 503.58,-376 503.58,-376 509.58,-376 515.58,-382 515.58,-388 515.58,-388 515.58,-400 515.58,-400 515.58,-406 509.58,-412 503.58,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="452" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">iid_central_limit_theorem</text>
 </a>
@@ -417,7 +417,7 @@
 <!-- n27 -->
 <g id="node28" class="node">
 <title>n27</title>
-<g id="a_node28"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:163" xlink:title="def · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:163" target="_blank">
+<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L163" xlink:title="def · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:163" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1597.52,-196C1597.52,-196 1520.48,-196 1520.48,-196 1514.48,-196 1508.48,-190 1508.48,-184 1508.48,-184 1508.48,-172 1508.48,-172 1508.48,-166 1514.48,-160 1520.48,-160 1520.48,-160 1597.52,-160 1597.52,-160 1603.52,-160 1609.52,-166 1609.52,-172 1609.52,-172 1609.52,-184 1609.52,-184 1609.52,-190 1603.52,-196 1597.52,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1559" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">WeakConvergence</text>
 </a>
@@ -426,7 +426,7 @@
 <!-- n28 -->
 <g id="node29" class="node">
 <title>n28</title>
-<g id="a_node29"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:175" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:175" target="_blank">
+<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L175" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:175" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1795.73,-268C1795.73,-268 1590.27,-268 1590.27,-268 1584.27,-268 1578.27,-262 1578.27,-256 1578.27,-256 1578.27,-244 1578.27,-244 1578.27,-238 1584.27,-232 1590.27,-232 1590.27,-232 1795.73,-232 1795.73,-232 1801.73,-232 1807.73,-238 1807.73,-244 1807.73,-244 1807.73,-256 1807.73,-256 1807.73,-262 1801.73,-268 1795.73,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1693" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">tendstoInDistribution_iff_weakConvergence_law</text>
 </a>
@@ -441,7 +441,7 @@
 <!-- n29 -->
 <g id="node30" class="node">
 <title>n29</title>
-<g id="a_node30"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:204" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:204" target="_blank">
+<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L204" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:204" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1776.01,-340C1776.01,-340 1569.99,-340 1569.99,-340 1563.99,-340 1557.99,-334 1557.99,-328 1557.99,-328 1557.99,-316 1557.99,-316 1557.99,-310 1563.99,-304 1569.99,-304 1569.99,-304 1776.01,-304 1776.01,-304 1782.01,-304 1788.01,-310 1788.01,-316 1788.01,-316 1788.01,-328 1788.01,-328 1788.01,-334 1782.01,-340 1776.01,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1673" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">tendstoInDistribution_of_weakConvergence_law</text>
 </a>
@@ -462,7 +462,7 @@
 <!-- n30 -->
 <g id="node31" class="node">
 <title>n30</title>
-<g id="a_node31"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:189" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:189" target="_blank">
+<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L189" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:189" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1616.06,-412C1616.06,-412 1259.94,-412 1259.94,-412 1253.94,-412 1247.94,-406 1247.94,-400 1247.94,-400 1247.94,-388 1247.94,-388 1247.94,-382 1253.94,-376 1259.94,-376 1259.94,-376 1616.06,-376 1616.06,-376 1622.06,-376 1628.06,-382 1628.06,-388 1628.06,-388 1628.06,-400 1628.06,-400 1628.06,-406 1622.06,-412 1616.06,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1438" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">tendstoInDistribution_of_probabilityMeasure_tendsto_and_gaussianReal_charFun</text>
 </a>
@@ -489,7 +489,7 @@
 <!-- n31 -->
 <g id="node32" class="node">
 <title>n31</title>
-<g id="a_node32"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/AnalysisTools/MappingTheorems.lean:131" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/MappingTheorems.lean:131" target="_blank">
+<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/MappingTheorems.lean#L131" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/MappingTheorems.lean:131" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1742.15,-412C1742.15,-412 1657.85,-412 1657.85,-412 1651.85,-412 1645.85,-406 1645.85,-400 1645.85,-400 1645.85,-388 1645.85,-388 1645.85,-382 1651.85,-376 1657.85,-376 1657.85,-376 1742.15,-376 1742.15,-376 1748.15,-376 1754.15,-382 1754.15,-388 1754.15,-388 1754.15,-400 1754.15,-400 1754.15,-406 1748.15,-412 1742.15,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1700" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">continuous_mapping</text>
 </a>
@@ -498,7 +498,7 @@
 <!-- n32 -->
 <g id="node33" class="node">
 <title>n32</title>
-<g id="a_node33"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Convergence/CentralLimitTheorem/FiniteLinearCombination.lean:26" xlink:title="theorem · Statlib/StatFoundation/Convergence/CentralLimitTheorem/FiniteLinearCombination.lean:26" target="_blank">
+<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/FiniteLinearCombination.lean#L26" xlink:title="theorem · Statlib/StatFoundation/Convergence/CentralLimitTheorem/FiniteLinearCombination.lean:26" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M502.01,-484C502.01,-484 285.99,-484 285.99,-484 279.99,-484 273.99,-478 273.99,-472 273.99,-472 273.99,-460 273.99,-460 273.99,-454 279.99,-448 285.99,-448 285.99,-448 502.01,-448 502.01,-448 508.01,-448 514.01,-454 514.01,-460 514.01,-460 514.01,-472 514.01,-472 514.01,-478 508.01,-484 502.01,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="394" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">linear_combination_clt_to_finiteLinearCombination</text>
 </a>

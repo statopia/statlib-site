@@ -10,7 +10,7 @@ Reading order (foundations first, headline last):
   ★ `inProbabilityConvergence_of_tendstoInMeasure` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:712`  _(also used by 8: inProbabilityConvergence_iff_tendstoInMeasure, inProbabilityConvergence_congr_left, inProbabilityConvergence_congr_right, …)_
     ★ `tendstoInMeasure_comp_filter` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:813`
   ★ `tendstoInMeasure_subseq` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:822`
-    ★ `tendstoInMeasure_iff_dist` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:574`  _(also used by 5: tendstoInMeasure_lipschitz, tendstoInMeasure_inv_of_ne_zero, tendstoInMeasure_const_of_rescaled_tendstoInDistribution, …)_
+    ★ `tendstoInMeasure_iff_dist` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:574`  _(also used by 6: tendstoInMeasure_lipschitz, tendstoInMeasure_inv_of_ne_zero, tendstoInMeasure_const_of_rescaled_tendstoInDistribution, …)_
   ★ `tendstoInMeasure_of_inProbabilityConvergence` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:696`  _(also used by 10: inProbabilityConvergence_iff_tendstoInMeasure, inProbabilityConvergence_congr_left, inProbabilityConvergence_congr_right, …)_
 ★ `inProbabilityConvergence_subseq` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:848` **← headline**
 

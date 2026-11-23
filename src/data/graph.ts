@@ -18,10 +18,10 @@ export const graphIndexUrl = `${graphBase}/index.html`;
 
 // Headline numbers — sourced from the artifact's INDEX.md. EDIT when refreshed.
 export const graphStats: { label: string; value: string }[] = [
-  { label: "Declarations (nodes)", value: "2,765" },
-  { label: "Dependencies (edges)", value: "7,790" },
-  { label: "Proof narratives", value: "693" },
-  { label: "Substantial developments", value: "230" },
+  { label: "Declarations (nodes)", value: "7,418" },
+  { label: "Dependencies (edges)", value: "24,340" },
+  { label: "Proof narratives", value: "1,085" },
+  { label: "Substantial developments", value: "445" },
 ];
 
 // Selected proof/dependency maps to feature as clickable previews.
@@ -35,19 +35,19 @@ export const featured: {
   {
     name: "unit_cube_bspline_high_order_holder_smooth_uniform_sieve_approximation_rate",
     topic: "Nonparametric approximation",
-    decls: 83,
+    decls: 85,
     svg: "Nonparametric/unit_cube_bspline_high_order_holder_smooth_uniform_sieve_approximation_rate.svg",
   },
   {
     name: "gaussian_lipschitz_concentration",
     topic: "Statistical foundations",
-    decls: 115,
+    decls: 116,
     svg: "StatFoundation/gaussian_lipschitz_concentration.svg",
   },
   {
     name: "wedin_sin_theta",
     topic: "Matrix analysis",
-    decls: 130,
+    decls: 131,
     svg: "HighDim/wedin_sin_theta.svg",
   },
   {

@@ -12,17 +12,27 @@ const homeLean = [
 ];
 
 const libraryLeanByTopic: Record<string, string[]> = {
-  statistics: ["lehmannScheffe_umvue"],
+  statistics: ["lehmannScheffe_umvue", "frisch_waugh_lovell_identity"],
+  "information-theory": ["klDiv_conditional_pi_chain"],
+  "markov-chain": ["hmcKernel_invariant"],
   "uniform-integrability": [
     "inLpConvergence_one_of_inProbabilityConvergence_of_isUniformIntegrable",
   ],
   "empirical-processes": ["rademacher_generalization_bound"],
   "matrix-analysis": ["trace_exp_add_log_concave"],
-  "hd-concentration": ["matrix_bernstein"],
+  "hd-concentration": ["matrix_bernstein", "gaussianMax_kolmogorov_comparison"],
   covariance: ["marchenko_pastur_convergence"],
-  "hd-regression": ["tendsto_measure_debiasedLasso_standardWaldCI_coverage_iidScoreSum_real"],
+  "hd-regression": [
+    "tendsto_measure_debiasedLasso_standardWaldCI_coverage_iidScoreSum_real",
+    "lasso_infinity_norm_error_bound",
+  ],
+  spectral: ["gue_largest_eigenvalue_tracy_widom_limit"],
   "nonparametric-approximation": [
     "unit_cube_bspline_high_order_holder_smooth_uniform_sieve_approximation_rate",
+  ],
+  "nonparametric-estimation": [
+    "kernel_density_l1_error_concentration",
+    "exists_nonexpansive_density_projection",
   ],
 };
 

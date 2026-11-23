@@ -26,7 +26,8 @@ export const modules: LibraryModule[] = [
       "The probability and statistics core the rest of the library builds on: " +
       "stochastic-order asymptotics (big-O/little-o in probability, Slutsky), " +
       "uniform integrability and integral convergence, " +
-      "conformal prediction, sufficiency and statistical inference, " +
+      "conformal prediction, sufficiency, exact regression inference, " +
+      "information-theoretic identities and Markov-chain kernels, " +
       "convergence and limit theorems, empirical-process tools, " +
       "sub-Gaussian and sub-exponential variables, finite-dimensional Gaussian " +
       "functional inequalities, Lipschitz concentration, and concentration inequalities.",
@@ -43,6 +44,8 @@ export const modules: LibraryModule[] = [
       "random-variables",
       "concentration",
       "conformal",
+      "information-theory",
+      "markov-chain",
     ],
   },
   {
@@ -54,8 +57,9 @@ export const modules: LibraryModule[] = [
       "(Hanson–Wright, matrix Bernstein), Wedin sin-theta perturbation, covariance estimation, " +
       "L1 quadratic-process analysis, L1 RSE bounds from covariance, " +
       "high-dimensional geometry, low-rank matrix recovery and completion tools, " +
-      "random-design regression, and debiased LASSO inference. Related " +
-      "sample-covariance and Wigner limits are drawn from Statlib.RandomMatrix.",
+      "random-design regression, coordinatewise LASSO bounds, Gaussian maximum " +
+      "comparison, and debiased LASSO inference. Related " +
+      "sample-covariance, Wigner and GUE Tracy–Widom limits are drawn from Statlib.RandomMatrix.",
     roadmap:
       "Strengthen the operator-convexity, matrix-concentration, covariance, RIP, " +
       "spectral-perturbation, debiasing, and regression theorem chains; " +
@@ -77,7 +81,8 @@ export const modules: LibraryModule[] = [
     summary:
       "Approximation and risk vocabulary for nonparametric statistics: finite " +
       "sieves, Holder classes, high-order tensor-product B-spline and wavelet " +
-      "approximation, RKHS and neural-network rates, and oracle interfaces.",
+      "approximation, RKHS and neural-network rates, oracle interfaces, " +
+      "kernel and orthogonal-series density estimation, and L² risk correction.",
     roadmap:
       "Fill in the remaining nonparametric approximation chains while keeping " +
       "the sieve and risk interfaces reusable across estimators; " +
@@ -86,10 +91,12 @@ export const modules: LibraryModule[] = [
       "nonparametric-approximation",
       "nonparametric-vocabulary",
       "nonparametric-oracle",
+      "nonparametric-estimation",
     ],
     homeTopicIds: [
       "nonparametric-approximation",
       "nonparametric-oracle",
+      "nonparametric-estimation",
     ],
   },
 ];

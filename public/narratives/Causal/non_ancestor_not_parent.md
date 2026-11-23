@@ -1,13 +1,13 @@
 # Proof narrative — non_ancestor_not_parent
 
-Root: **non_ancestor_not_parent** (theorem) `Statlib/Causal/SCM/Theorems.lean:679` · topic `Causal`
+Root: **non_ancestor_not_parent** (theorem) `Statlib/Causal/SCM/Theorems.lean:680` · topic `Causal`
 Closure: 3 declarations across 3 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 44: parentsIn, mem_parentsIn_iff, DependsOnlyOnParents, …)_
-  ◆ `AncestorsOf` — def · `Statlib/Causal/SCM/GFormulaGraph.lean:90`  _(also used by 7: acyclic_no_self_ancestor, ancestors_strictly_below, parent_mem_ancestors, …)_
-★ `non_ancestor_not_parent` — theorem · `Statlib/Causal/SCM/Theorems.lean:679` **← headline**
+  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 102: chainPA, gBarXZ, branchPA, …)_
+  ◆ `AncestorsOf` — def · `Statlib/Causal/SCM/GFormulaGraph.lean:90`  _(also used by 10: proper_ancestor_excludes_self, ancestorClosure, acyclic_no_self_ancestor, …)_
+★ `non_ancestor_not_parent` — theorem · `Statlib/Causal/SCM/Theorems.lean:680` **← headline**
 
 ## Dependency diagram
 

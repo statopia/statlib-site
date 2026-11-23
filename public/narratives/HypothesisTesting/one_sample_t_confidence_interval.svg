@@ -23,7 +23,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean:33" xlink:title="def · Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean:33" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean#L33" xlink:title="def · Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean:33" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M111.58,-341.2C111.58,-341.2 28.42,-341.2 28.42,-341.2 22.42,-341.2 16.42,-335.2 16.42,-329.2 16.42,-329.2 16.42,-317.2 16.42,-317.2 16.42,-311.2 22.42,-305.2 28.42,-305.2 28.42,-305.2 111.58,-305.2 111.58,-305.2 117.58,-305.2 123.58,-311.2 123.58,-317.2 123.58,-317.2 123.58,-329.2 123.58,-329.2 123.58,-335.2 117.58,-341.2 111.58,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="70" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">IsConfidenceInterval</text>
 </a>
@@ -32,7 +32,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean:27" xlink:title="def · Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean:27" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean#L27" xlink:title="def · Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean:27" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M184,-341.2C184,-341.2 154,-341.2 154,-341.2 148,-341.2 142,-335.2 142,-329.2 142,-329.2 142,-317.2 142,-317.2 142,-311.2 148,-305.2 154,-305.2 154,-305.2 184,-305.2 184,-305.2 190,-305.2 196,-311.2 196,-317.2 196,-317.2 196,-329.2 196,-329.2 196,-335.2 190,-341.2 184,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="169" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">meanCI</text>
 </a>
@@ -41,7 +41,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:15" xlink:title="def · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:15" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L15" xlink:title="def · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:15" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M149.63,-124C149.63,-124 100.37,-124 100.37,-124 94.37,-124 88.37,-118 88.37,-112 88.37,-112 88.37,-100 88.37,-100 88.37,-94 94.37,-88 100.37,-88 100.37,-88 149.63,-88 149.63,-88 155.63,-88 161.63,-94 161.63,-100 161.63,-100 161.63,-112 161.63,-112 161.63,-118 155.63,-124 149.63,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="125" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">sampleMean</text>
 </a>
@@ -50,7 +50,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:19" xlink:title="def · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:19" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L19" xlink:title="def · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:19" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M125.85,-196C125.85,-196 62.15,-196 62.15,-196 56.15,-196 50.15,-190 50.15,-184 50.15,-184 50.15,-172 50.15,-172 50.15,-166 56.15,-160 62.15,-160 62.15,-160 125.85,-160 125.85,-160 131.85,-160 137.85,-166 137.85,-172 137.85,-172 137.85,-184 137.85,-184 137.85,-190 131.85,-196 125.85,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="94" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">sampleVariance</text>
 </a>
@@ -65,7 +65,7 @@
 <!-- n7 -->
 <g id="node5" class="node">
 <title>n7</title>
-<g id="a_node5"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HypothesisTesting/NormalTheory/ZTest.lean:14" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/ZTest.lean:14" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/ZTest.lean#L14" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/ZTest.lean:14" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M362.36,-269.2C362.36,-269.2 283.64,-269.2 283.64,-269.2 277.64,-269.2 271.64,-263.2 271.64,-257.2 271.64,-257.2 271.64,-245.2 271.64,-245.2 271.64,-239.2 277.64,-233.2 283.64,-233.2 283.64,-233.2 362.36,-233.2 362.36,-233.2 368.36,-233.2 374.36,-239.2 374.36,-245.2 374.36,-245.2 374.36,-257.2 374.36,-257.2 374.36,-263.2 368.36,-269.2 362.36,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="323" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">one_sample_z_test</text>
 </a>
@@ -74,7 +74,7 @@
 <!-- n6 -->
 <g id="node11" class="node">
 <title>n6</title>
-<g id="a_node11"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:31" xlink:title="abbrev · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:31" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L33" xlink:title="abbrev · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M807.74,-124C807.74,-124 756.26,-124 756.26,-124 750.26,-124 744.26,-118 744.26,-112 744.26,-112 744.26,-100 744.26,-100 744.26,-94 750.26,-88 756.26,-88 756.26,-88 807.74,-88 807.74,-88 813.74,-88 819.74,-94 819.74,-100 819.74,-100 819.74,-112 819.74,-112 819.74,-118 813.74,-124 807.74,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="782" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">standardReal</text>
 </a>
@@ -89,7 +89,7 @@
 <!-- n11 -->
 <g id="node6" class="node">
 <title>n11</title>
-<g id="a_node6"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:29" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:29" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L29" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:29" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M241.81,-269.2C241.81,-269.2 134.19,-269.2 134.19,-269.2 128.19,-269.2 122.19,-263.2 122.19,-257.2 122.19,-257.2 122.19,-245.2 122.19,-245.2 122.19,-239.2 128.19,-233.2 134.19,-233.2 134.19,-233.2 241.81,-233.2 241.81,-233.2 247.81,-233.2 253.81,-239.2 253.81,-245.2 253.81,-245.2 253.81,-257.2 253.81,-257.2 253.81,-263.2 247.81,-269.2 241.81,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="188" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">chiSquared_variance_test</text>
 </a>
@@ -110,7 +110,7 @@
 <!-- n8 -->
 <g id="node12" class="node">
 <title>n8</title>
-<g id="a_node12"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Probability/ChiSquared.lean:22" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/ChiSquared.lean:22" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/ChiSquared.lean#L22" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/ChiSquared.lean:22" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M598.75,-124C598.75,-124 517.25,-124 517.25,-124 511.25,-124 505.25,-118 505.25,-112 505.25,-112 505.25,-100 505.25,-100 505.25,-94 511.25,-88 517.25,-88 517.25,-88 598.75,-88 598.75,-88 604.75,-88 610.75,-94 610.75,-100 610.75,-100 610.75,-112 610.75,-112 610.75,-118 604.75,-124 598.75,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="558" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">chiSquaredMeasure</text>
 </a>
@@ -125,7 +125,7 @@
 <!-- n9 -->
 <g id="node13" class="node">
 <title>n9</title>
-<g id="a_node13"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Probability/ChiSquared.lean:39" xlink:title="lemma · Statlib/StatFoundation/Probability/ChiSquared.lean:39" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/ChiSquared.lean#L39" xlink:title="lemma · Statlib/StatFoundation/Probability/ChiSquared.lean:39" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M550.48,-196C550.48,-196 409.52,-196 409.52,-196 403.52,-196 397.52,-190 397.52,-184 397.52,-184 397.52,-172 397.52,-172 397.52,-166 403.52,-160 409.52,-160 409.52,-160 550.48,-160 550.48,-160 556.48,-160 562.48,-166 562.48,-172 562.48,-172 562.48,-184 562.48,-184 562.48,-190 556.48,-196 550.48,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="480" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">chiSquared_isProbabilityMeasure</text>
 </a>
@@ -140,7 +140,7 @@
 <!-- n10 -->
 <g id="node14" class="node">
 <title>n10</title>
-<g id="a_node14"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Probability/ChiSquared.lean:392" xlink:title="theorem · Statlib/StatFoundation/Probability/ChiSquared.lean:392" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/ChiSquared.lean#L392" xlink:title="theorem · Statlib/StatFoundation/Probability/ChiSquared.lean:392" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M679.53,-196C679.53,-196 592.47,-196 592.47,-196 586.47,-196 580.47,-190 580.47,-184 580.47,-184 580.47,-172 580.47,-172 580.47,-166 586.47,-160 592.47,-160 592.47,-160 679.53,-160 679.53,-160 685.53,-160 691.53,-166 691.53,-172 691.53,-172 691.53,-184 691.53,-184 691.53,-190 685.53,-196 679.53,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="636" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">chiSquared_additivity</text>
 </a>
@@ -155,7 +155,7 @@
 <!-- n14 -->
 <g id="node7" class="node">
 <title>n14</title>
-<g id="a_node7"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HypothesisTesting/NormalTheory/TTest.lean:1270" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/TTest.lean:1270" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/TTest.lean#L1270" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/TTest.lean:1270" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M362.25,-341.2C362.25,-341.2 285.75,-341.2 285.75,-341.2 279.75,-341.2 273.75,-335.2 273.75,-329.2 273.75,-329.2 273.75,-317.2 273.75,-317.2 273.75,-311.2 279.75,-305.2 285.75,-305.2 285.75,-305.2 362.25,-305.2 362.25,-305.2 368.25,-305.2 374.25,-311.2 374.25,-317.2 374.25,-317.2 374.25,-329.2 374.25,-329.2 374.25,-335.2 368.25,-341.2 362.25,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="324" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">one_sample_t_test</text>
 </a>
@@ -188,7 +188,7 @@
 <!-- n5 -->
 <g id="node10" class="node">
 <title>n5</title>
-<g id="a_node10"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Probability/TDistribution.lean:31" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/TDistribution.lean:31" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/TDistribution.lean#L31" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/TDistribution.lean:31" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M883.84,-124C883.84,-124 850.16,-124 850.16,-124 844.16,-124 838.16,-118 838.16,-112 838.16,-112 838.16,-100 838.16,-100 838.16,-94 844.16,-88 850.16,-88 850.16,-88 883.84,-88 883.84,-88 889.84,-88 895.84,-94 895.84,-100 895.84,-100 895.84,-112 895.84,-112 895.84,-118 889.84,-124 883.84,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="867" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">tMeasure</text>
 </a>
@@ -209,7 +209,7 @@
 <!-- n12 -->
 <g id="node15" class="node">
 <title>n12</title>
-<g id="a_node15"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Probability/TDistribution.lean:573" xlink:title="theorem · Statlib/StatFoundation/Probability/TDistribution.lean:573" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/TDistribution.lean#L573" xlink:title="theorem · Statlib/StatFoundation/Probability/TDistribution.lean:573" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M802.47,-196C802.47,-196 721.53,-196 721.53,-196 715.53,-196 709.53,-190 709.53,-184 709.53,-184 709.53,-172 709.53,-172 709.53,-166 715.53,-160 721.53,-160 721.53,-160 802.47,-160 802.47,-160 808.47,-160 814.47,-166 814.47,-172 814.47,-172 814.47,-184 814.47,-184 814.47,-190 808.47,-196 802.47,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="762" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">t_measure_eq_ratio</text>
 </a>
@@ -224,7 +224,7 @@
 <!-- n13 -->
 <g id="node16" class="node">
 <title>n13</title>
-<g id="a_node16"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:34" xlink:title="def · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:34" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L36" xlink:title="def · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M883.9,-196C883.9,-196 844.1,-196 844.1,-196 838.1,-196 832.1,-190 832.1,-184 832.1,-184 832.1,-172 832.1,-172 832.1,-166 838.1,-160 844.1,-160 844.1,-160 883.9,-160 883.9,-160 889.9,-160 895.9,-166 895.9,-172 895.9,-172 895.9,-184 895.9,-184 895.9,-190 889.9,-196 883.9,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="864" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">standardPi</text>
 </a>
@@ -239,7 +239,7 @@
 <!-- n15 -->
 <g id="node8" class="node">
 <title>n15</title>
-<g id="a_node8"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean:121" xlink:title="theorem · Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean:121" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean#L121" xlink:title="theorem · Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean:121" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M298.28,-413.2C298.28,-413.2 151.72,-413.2 151.72,-413.2 145.72,-413.2 139.72,-407.2 139.72,-401.2 139.72,-401.2 139.72,-389.2 139.72,-389.2 139.72,-383.2 145.72,-377.2 151.72,-377.2 151.72,-377.2 298.28,-377.2 298.28,-377.2 304.28,-377.2 310.28,-383.2 310.28,-389.2 310.28,-389.2 310.28,-401.2 310.28,-401.2 310.28,-407.2 304.28,-413.2 298.28,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="225" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">one_sample_t_confidence_interval</text>
 </a>
@@ -284,7 +284,7 @@
 <!-- n4 -->
 <g id="node9" class="node">
 <title>n4</title>
-<g id="a_node9"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/StatFoundation/Probability/TDistribution.lean:25" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/TDistribution.lean:25" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/TDistribution.lean#L25" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/TDistribution.lean:25" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M811.18,-52C811.18,-52 780.82,-52 780.82,-52 774.82,-52 768.82,-46 768.82,-40 768.82,-40 768.82,-28 768.82,-28 768.82,-22 774.82,-16 780.82,-16 780.82,-16 811.18,-16 811.18,-16 817.18,-16 823.18,-22 823.18,-28 823.18,-28 823.18,-40 823.18,-40 823.18,-46 817.18,-52 811.18,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="796" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">tPdfReal</text>
 </a>

@@ -1,13 +1,13 @@
 # Proof narrative — intervene_ne
 
-Root: **intervene_ne** (theorem) `Statlib/Causal/SCM/Theorems.lean:80` · topic `Causal`
+Root: **intervene_ne** (theorem) `Statlib/Causal/SCM/Theorems.lean:81` · topic `Causal`
 Closure: 3 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-    ◆ `doKernel` — noncomputable def · `Statlib/Causal/SCM/Vocabulary.lean:64`  _(also used by 2: intervene_self, induced_family_do_bridge)_
-  ◆ `intervene` — noncomputable def · `Statlib/Causal/SCM/Vocabulary.lean:68`  _(also used by 4: intervene_self, intervene_commutes_disjoint, induced_family_do_bridge, …)_
-★ `intervene_ne` — theorem · `Statlib/Causal/SCM/Theorems.lean:80` **← headline**
+    ◆ `doKernel` — noncomputable def · `Statlib/Causal/SCM/Vocabulary.lean:64`  _(also used by 6: doModel, isMarkovWrt_doModel, isMarkovKernel_doModel, …)_
+  ◆ `intervene` — noncomputable def · `Statlib/Causal/SCM/Vocabulary.lean:68`  _(also used by 5: intervene_self, intervene_commutes_disjoint, induced_family_do_bridge, …)_
+★ `intervene_ne` — theorem · `Statlib/Causal/SCM/Theorems.lean:81` **← headline**
 
 ## Dependency diagram
 

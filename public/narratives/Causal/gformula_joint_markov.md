@@ -1,6 +1,6 @@
 # Proof narrative — gformula_joint_markov
 
-Root: **gformula_joint_markov** (theorem) `Statlib/Causal/SCM/Theorems.lean:103` · topic `Causal`
+Root: **gformula_joint_markov** (theorem) `Statlib/Causal/SCM/Theorems.lean:104` · topic `Causal`
 Closure: 5 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
@@ -9,7 +9,7 @@ Reading order (foundations first, headline last):
   ◆ `PrefixKernelFamily` — abbrev · `Statlib/Causal/SCM/GFormula.lean:50`  _(also used by 11: interveneFamily, DependsOnlyOnParents, InducedPrefixFamily, …)_
     ◆ `uniM` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:43`  _(also used by 5: gformula_pins_intervened, gformula_truncation, gformula_do_decomp, …)_
   ◆ `gformulaJoint` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:65`  _(also used by 6: gformula_pins_intervened, gformula_truncation, gformula_do_decomp, …)_
-★ `gformula_joint_markov` — theorem · `Statlib/Causal/SCM/Theorems.lean:103` **← headline**
+★ `gformula_joint_markov` — theorem · `Statlib/Causal/SCM/Theorems.lean:104` **← headline**
 
 ## Dependency diagram
 

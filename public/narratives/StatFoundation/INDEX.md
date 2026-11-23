@@ -1,22 +1,29 @@
 # StatFoundation — proof narratives
 
-266 headline result(s).
+331 headline result(s).
 
-- [appendCalibrationTestScore_last](appendCalibrationTestScore_last.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:92`
-- [appendCalibrationTestScoreProcess_last](appendCalibrationTestScoreProcess_last.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:99`
+- [appendCalibrationTestScore_last](appendCalibrationTestScore_last.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:93`
+- [appendCalibrationTestScoreProcess_last](appendCalibrationTestScoreProcess_last.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:100`
+- [asymptotic_normality_of_sample_variance](asymptotic_normality_of_sample_variance.md) — theorem, 39 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/SampleVariance.lean:905`
 - [basu_indepFun](basu_indepFun.md) — theorem, 11 decl(s) · `Statlib/StatFoundation/Statistics/Sufficiency/Basu.lean:50`
-- [bennett_sum_meas_ge_le_exp](bennett_sum_meas_ge_le_exp.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Concentration/ExponentialType/bennett_sum_meas_ge_le_exp.lean:11`
 - [bernstein_martingale_bounded_sum_meas_abs_ge_le_two_exp](bernstein_martingale_bounded_sum_meas_abs_ge_le_two_exp.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Concentration/ExponentialType/bernstein_martingale_bounded_sum_meas_abs_ge_le_two_exp.lean:16`
 - [bernstein_martingale_sum_meas_abs_ge_le_two_exp](bernstein_martingale_sum_meas_abs_ge_le_two_exp.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Concentration/ExponentialType/bernstein_martingale_sum_meas_abs_ge_le_two_exp.lean:15`
 - [bernstein_sum_meas_ge_le_exp](bernstein_sum_meas_ge_le_exp.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Concentration/ExponentialType/bernstein_sum_meas_ge_le_exp.lean:12`
 - [bootstrap_coverage_from_distance_and_anticonc](bootstrap_coverage_from_distance_and_anticonc.md) — theorem, 14 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/BootstrapInterface.lean:143`
-- [bootstrapMaxAbsLaw](bootstrapMaxAbsLaw.md) — noncomputable def, 3 decl(s) · `Statlib/StatFoundation/Vocabulary/Resampling.lean:70`
+- [bootstrap_sample_variance_conditional_mean](bootstrap_sample_variance_conditional_mean.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/BootstrapMoments.lean:402`
+- [bootstrap_validity_from_rho_delta_diagonal](bootstrap_validity_from_rho_delta_diagonal.md) — theorem, 7 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:8813`
+- [bootstrapMaxAbsLaw](bootstrapMaxAbsLaw.md) — noncomputable def, 3 decl(s) · `Statlib/StatFoundation/Vocabulary/Resampling.lean:89`
+- [brier_score_calibration_decomposition](brier_score_calibration_decomposition.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Statistics/Calibration/Brier.lean:203`
+- [centered_subgaussian_product_factorial_moment_le](centered_subgaussian_product_factorial_moment_le.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/RandomVariable/SubExponential/ProductMoments.lean:301`
 - [chiSquared_expectation](chiSquared_expectation.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Probability/ChiSquared.lean:51`
 - [chiSquared_variance](chiSquared_variance.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Probability/ChiSquared.lean:180`
 - [chiSquaredPdfReal_eq_gamma](chiSquaredPdfReal_eq_gamma.md) — lemma, 2 decl(s) · `Statlib/StatFoundation/Probability/ChiSquared.lean:33`
+- [compactPositive_spectralAxis_sorted](compactPositive_spectralAxis_sorted.md) — theorem, 13 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1583`
+- [compactSelfAdjoint_tsum_expansion](compactSelfAdjoint_tsum_expansion.md) — theorem, 30 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1250`
 - [complete_implies_as](complete_implies_as.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1160`
 - [cond_subgaussian_linear_form_of_indep](cond_subgaussian_linear_form_of_indep.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/RandomVariable/SubGaussian/cond_subgaussian_linear_form_of_indep.lean:23`
 - [continuous_sampleAverage](continuous_sampleAverage.md) — lemma, 2 decl(s) · `Statlib/StatFoundation/Convergence/LawOfLargeNumbers/UniformStrongLaw.lean:45`
+- [countable_sup_reduction](countable_sup_reduction.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/PointwiseSeparability.lean:18`
 - [covarianceBilinearForm_comm](covarianceBilinearForm_comm.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/HilbertSpace.lean:210`
 - [covarianceBilinearForm_self_eq_variance](covarianceBilinearForm_self_eq_variance.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/HilbertSpace.lean:223`
 - [covarianceBilinearForm_self_nonneg](covarianceBilinearForm_self_nonneg.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/HilbertSpace.lean:216`
@@ -25,33 +32,61 @@
 - [cramer_rao_lower_bound](cramer_rao_lower_bound.md) — theorem, 7 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/CramerRao.lean:273`
 - [cramer_wold_iff](cramer_wold_iff.md) — theorem, 15 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/CramerWold.lean:332`
 - [delta_method_sqrt_n](delta_method_sqrt_n.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/MappingTheorems.lean:431`
+- [density_l1_tendsto_of_ae_of_l2_bound](density_l1_tendsto_of_ae_of_l2_bound.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/MeasureTheory/DensityConvergence.lean:209`
+- [directionalTaylor_remainder_le](directionalTaylor_remainder_le.md) — theorem, 8 decl(s) · `Statlib/StatFoundation/BasicAnalysis/DirectionalTaylor.lean:276`
 - [directionScoreInformationIdentity](directionScoreInformationIdentity.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/MultiParameter.lean:272`
 - [dudley_exists_subgaussian_max_bound](dudley_exists_subgaussian_max_bound.md) — lemma, 3 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/DudleyEntropyIntegral.lean:109`
-- [efron_stein_inequality](efron_stein_inequality.md) — theorem, 8 decl(s) · `Statlib/StatFoundation/Concentration/MomentType/efron_stein_inequality.lean:254`
+- [effectiveDimension_compare_min](effectiveDimension_compare_min.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1662`
+- [ellipsoid_head_cover_dist_le_l2](ellipsoid_head_cover_dist_le_l2.md) — lemma, 9 decl(s) · `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:842`
 - [empirical_process_bounded_difference](empirical_process_bounded_difference.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/BoundedDifference.lean:8`
 - [empirical_process_dudley_bound](empirical_process_dudley_bound.md) — theorem, 20 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/DudleyRademacher.lean:1085`
 - [f_variance](f_variance.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Probability/FDistribution.lean:1998`
-- [finite_class_one_sided_deviation_tail_from_rademacher_complexity](finite_class_one_sided_deviation_tail_from_rademacher_complexity.md) — theorem, 9 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/RademacherGeneralizationBound.lean:584`
+- [finite_class_one_sided_deviation_tail_from_good_empirical_rademacher_profile](finite_class_one_sided_deviation_tail_from_good_empirical_rademacher_profile.md) — theorem, 10 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/RademacherGeneralizationBound.lean:656`
+- [finite_population_correction_srs](finite_population_correction_srs.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Statistics/Sampling/FinitePopulation.lean:377`
 - [fisherInfoMatrix_quadForm](fisherInfoMatrix_quadForm.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/MultiParameter.lean:181`
 - [fisherInformationMatrix_posSemidef](fisherInformationMatrix_posSemidef.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/MultiParameter.lean:87`
-- [gaussian_lipschitz_concentration](gaussian_lipschitz_concentration.md) — theorem, 115 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/LipschitzConcentration.lean:606`
-- [gaussianMax_nazarov_anticoncentration_interface](gaussianMax_nazarov_anticoncentration_interface.md) — theorem, 7 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:33`
+- [frisch_waugh_lovell_identity](frisch_waugh_lovell_identity.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Statistics/LinearRegression/FrischWaughLovell.lean:213`
+- [gaussian_cameronMartin_density_moments](gaussian_cameronMartin_density_moments.md) — theorem, 18 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/CameronMartin.lean:2172`
+- [gaussian_lipschitz_concentration](gaussian_lipschitz_concentration.md) — theorem, 116 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/LipschitzConcentration.lean:606`
+- [gaussian_regression_residual_law](gaussian_regression_residual_law.md) — theorem, 21 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/Regression.lean:129`
+- [gaussianMax_anticoncentration_unionBound](gaussianMax_anticoncentration_unionBound.md) — theorem, 7 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:43`
+- [gaussianMax_bootstrap_critical_value_coverage_diagonal](gaussianMax_bootstrap_critical_value_coverage_diagonal.md) — theorem, 73 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:8771`
+- [gaussianMax_density_anticoncentration_diagonal](gaussianMax_density_anticoncentration_diagonal.md) — theorem, 15 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:2236`
+- [gaussianMax_deviation_diagonal](gaussianMax_deviation_diagonal.md) — theorem, 113 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:747`
+- [gaussianMax_g](gaussianMax_g__L4117.md) — private lemma, 2 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:4117`
+- [gaussianMax_g](gaussianMax_g__L4298.md) — private lemma, 2 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:4298`
+- [gaussianMax_g](gaussianMax_g__L4325.md) — private lemma, 2 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:4325`
+- [gaussianMax_g](gaussianMax_g__L4348.md) — private lemma, 2 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:4348`
+- [gaussianMax_g](gaussianMax_g__L4784.md) — private lemma, 2 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:4784`
+- [gaussianMax_gaussKernel_even](gaussianMax_gaussKernel_even.md) — private lemma, 2 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:4442`
+- [gaussianMax_gaussKernel_nonneg](gaussianMax_gaussKernel_nonneg.md) — private lemma, 2 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:4448`
+- [gaussianMax_nazarov_anticoncentration](gaussianMax_nazarov_anticoncentration.md) — theorem, 63 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:4488`
+- [gaussianMax_smoothStep_deriv_cont](gaussianMax_smoothStep_deriv_cont.md) — private lemma, 3 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:4885`
+- [gaussianMax_smoothStep_deriv2_formula](gaussianMax_smoothStep_deriv2_formula.md) — private lemma, 3 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:4934`
+- [gaussianMax_standardized_expectation_bound](gaussianMax_standardized_expectation_bound.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:2095`
+- [gaussianMax_supAlpha_coverage_from_rho_delta_diagonal](gaussianMax_supAlpha_coverage_from_rho_delta_diagonal.md) — theorem, 78 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:9196`
 - [gaussianMultiplierSum_hasGaussianLaw](gaussianMultiplierSum_hasGaussianLaw.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/BootstrapInterface.lean:543`
+- [gaussianVector_max_deviation_le_exp](gaussianVector_max_deviation_le_exp.md) — lemma, 121 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:3877`
+- [gaussianVector_max_expectation_le_sqrt_two_log](gaussianVector_max_expectation_le_sqrt_two_log.md) — lemma, 4 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:3749`
+- [gaussLocDensity_fisherInformation](gaussLocDensity_fisherInformation.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/LAN.lean:226`
+- [gaussLocDensity_score_clt](gaussLocDensity_score_clt.md) — theorem, 33 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/ScoreCLT.lean:160`
+- [gaussLocLogRatio_isLANAlong](gaussLocLogRatio_isLANAlong.md) — theorem, 8 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/LAN.lean:213`
 - [glivenko_cantelli_continuous_cdf](glivenko_cantelli_continuous_cdf.md) — theorem, 7 decl(s) · `Statlib/StatFoundation/Convergence/LawOfLargeNumbers/GlivenkoCantelli.lean:314`
 - [glivenko_cantelli_quantitative](glivenko_cantelli_quantitative.md) — theorem, 7 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/GlivenkoCantelliQuantitative.lean:937`
 - [graph_class_growth_le_sauer_shelah](graph_class_growth_le_sauer_shelah.md) — theorem, 8 decl(s) · `Statlib/StatFoundation/Vocabulary/VCDimension.lean:454`
 - [growth_function_real_le_sauer_shelah](growth_function_real_le_sauer_shelah.md) — theorem, 9 decl(s) · `Statlib/StatFoundation/Vocabulary/VCDimension.lean:442`
 - [growthFunction_le_two_pow](growthFunction_le_two_pow.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Vocabulary/VCDimension.lean:163`
-- [HasAtLeastKCalibrationScoresLE](HasAtLeastKCalibrationScoresLE.md) — def, 2 decl(s) · `Statlib/StatFoundation/Vocabulary/Conformal.lean:87`
 - [HasFiniteOrliczNorm](HasFiniteOrliczNorm.md) — def, 3 decl(s) · `Statlib/StatFoundation/Vocabulary/OrliczNorm.lean:51`
 - [hasUniformlyAbsolutelyContinuousIntegral_of_inLpConvergence_one](hasUniformlyAbsolutelyContinuousIntegral_of_inLpConvergence_one.md) — theorem, 11 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:192`
 - [hasUniformlyAbsolutelyContinuousLpIntegral_of_inLpConvergence](hasUniformlyAbsolutelyContinuousLpIntegral_of_inLpConvergence.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:118`
 - [HasUnitVariance](HasUnitVariance.md) — structure, 2 decl(s) · `Statlib/StatFoundation/Vocabulary/RandomVariable.lean:41`
-- [hermite_normalized_recurrence](hermite_normalized_recurrence.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:250`
+- [hellingerDist_withDensity](hellingerDist_withDensity.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/InformationTheory/Hellinger.lean:18`
 - [hermite_span_dense_L2_standard](hermite_span_dense_L2_standard.md) — theorem, 13 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:684`
 - [hilbertCovarianceForm_comm](hilbertCovarianceForm_comm.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/RandomVariable/HilbertValue/Covariance.lean:19`
 - [hilbertCovarianceForm_integrability_bridge](hilbertCovarianceForm_integrability_bridge.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/RandomVariable/HilbertValue/Covariance.lean:39`
 - [hilbertCovarianceForm_self_nonneg](hilbertCovarianceForm_self_nonneg.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/RandomVariable/HilbertValue/Covariance.lean:30`
+- [hmcKernel_invariant](hmcKernel_invariant.md) — theorem, 11 decl(s) · `Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:815`
+- [hmcKernel_markov](hmcKernel_markov.md) — theorem, 8 decl(s) · `Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:1310`
 - [hv_orthogonality](hv_orthogonality.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/RandomVariable/HilbertValue/Covariance.lean:55`
 - [inLpConvergence_congr](inLpConvergence_congr.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:935`
 - [inLpConvergence_iff_tendsto_Lp](inLpConvergence_iff_tendsto_Lp.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1018`
@@ -74,11 +109,10 @@
 - [inProbabilityConvergence_sub_of_isBigOInProbability_tendsto_zero_right](inProbabilityConvergence_sub_of_isBigOInProbability_tendsto_zero_right.md) — theorem, 14 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean:475`
 - [inProbabilityConvergence_subseq](inProbabilityConvergence_subseq.md) — theorem, 8 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:848`
 - [inProbabilityConvergence_zero_of_isLittleOInProbability_rate_isBigO_one](inProbabilityConvergence_zero_of_isLittleOInProbability_rate_isBigO_one.md) — theorem, 9 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean:546`
-- [integrable_exp_centered_lipschitz_standardPi](integrable_exp_centered_lipschitz_standardPi.md) — lemma, 6 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:312`
 - [integrable_innerDual](integrable_innerDual.md) — private theorem, 3 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/HilbertSpace.lean:175`
 - [integrable_of_ae_tendsto_of_isUniformIntegrable](integrable_of_ae_tendsto_of_isUniformIntegrable.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:255`
 - [integrable_of_tendstoInMeasure_of_isUniformIntegrable](integrable_of_tendstoInMeasure_of_isUniformIntegrable.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:225`
-- [integrable_polynomial_mul_pdf_standard](integrable_polynomial_mul_pdf_standard.md) — lemma, 5 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:162`
+- [integrable_polynomial_mul_pdf_standard](integrable_polynomial_mul_pdf_standard.md) — lemma, 5 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:164`
 - [integrable_quadratic_mul_exp_abs_mul_gaussianPDFReal](integrable_quadratic_mul_exp_abs_mul_gaussianPDFReal.md) — lemma, 3 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/LogSobolev.lean:876`
 - [integral_deriv_mul_hermite_normalized](integral_deriv_mul_hermite_normalized.md) — theorem, 16 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:407`
 - [integral_hermite_normalized_mul_eq](integral_hermite_normalized_mul_eq.md) — theorem, 21 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:226`
@@ -92,8 +126,13 @@
 - [isBigOInProbability_of_eventually_norm_le](isBigOInProbability_of_eventually_norm_le.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/TailGates.lean:16`
 - [isBigOInProbability_of_eventually_rate_le](isBigOInProbability_of_eventually_rate_le.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/RateBounds.lean:15`
 - [isBigOInProbability_sub](isBigOInProbability_sub.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/AlgebraSubBig.lean:11`
-- [IsBootstrapCriticalValue](IsBootstrapCriticalValue.md) — def, 2 decl(s) · `Statlib/StatFoundation/Vocabulary/MaxType.lean:67`
 - [isBoundedInProbability_iff_isBigOInProbability_one](isBoundedInProbability_iff_isBigOInProbability_one.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/Basic.lean:168`
+- [IsCenteredGaussianVector.map_eq_canonicalGaussianVector](IsCenteredGaussianVector.map_eq_canonicalGaussianVector.md) — lemma, 21 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:4471`
+- [IsCenteredGaussianVector.map_linearCombination](IsCenteredGaussianVector.map_linearCombination.md) — lemma, 3 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:201`
+- [IsCenteredGaussianVector.posSemidef_symmetrizedCovariance](IsCenteredGaussianVector.posSemidef_symmetrizedCovariance.md) — lemma, 4 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:4461`
+- [IsCenteredGaussianVector.pushforward_isGaussian](IsCenteredGaussianVector.pushforward_isGaussian.md) — lemma, 2 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:273`
+- [isContiguous_of_tiltedFamily](isContiguous_of_tiltedFamily.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/Contiguity.lean:199`
+- [isContiguous_refl](isContiguous_refl.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/Contiguity.lean:33`
 - [isLittleOInProbability_continuousLinearMap](isLittleOInProbability_continuousLinearMap.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/AlgebraMap.lean:114`
 - [isLittleOInProbability_mul_of_isBigOInProbability_tendsto_zero_left](isLittleOInProbability_mul_of_isBigOInProbability_tendsto_zero_left.md) — theorem, 15 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/SlutskyProduct.lean:45`
 - [isLittleOInProbability_mul_of_isBigOInProbability_tendsto_zero_right](isLittleOInProbability_mul_of_isBigOInProbability_tendsto_zero_right.md) — theorem, 15 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/SlutskyProduct.lean:57`
@@ -104,7 +143,6 @@
 - [isLittleOInProbability_of_eventually_rate_le](isLittleOInProbability_of_eventually_rate_le.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/RateBounds.lean:30`
 - [isLittleOInProbability_of_tail_tendsto](isLittleOInProbability_of_tail_tendsto.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/TailGates.lean:66`
 - [isLittleOInProbability_sub](isLittleOInProbability_sub.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/AlgebraSubLittle.lean:11`
-- [isTightMeasureSet_range_law_of_tendstoInDistribution](isTightMeasureSet_range_law_of_tendstoInDistribution.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:521`
 - [isTightMeasureSet_range_map_comp_continuousLinearMap](isTightMeasureSet_range_map_comp_continuousLinearMap.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:227`
 - [isTightMeasureSet_range_map_comp_norm](isTightMeasureSet_range_map_comp_norm.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:240`
 - [isTightMeasureSet_range_map_continuousLinearMap](isTightMeasureSet_range_map_continuousLinearMap.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:192`
@@ -131,27 +169,35 @@
 - [isUniformIntegrableInLp_subsingleton](isUniformIntegrableInLp_subsingleton.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:45`
 - [IsVCClass](IsVCClass.md) — def, 3 decl(s) · `Statlib/StatFoundation/Vocabulary/VCDimension.lean:147`
 - [IsVCRealClass](IsVCRealClass.md) — def, 5 decl(s) · `Statlib/StatFoundation/Vocabulary/VCDimension.lean:151`
-- [khintchine_inequality](khintchine_inequality.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/Concentration/MomentType/khintchine_inequality.lean:264`
+- [klDiv_conditional_pi_chain](klDiv_conditional_pi_chain.md) — theorem, 19 decl(s) · `Statlib/StatFoundation/InformationTheory/KullbackLeibler/ChainRule.lean:1105`
 - [le_liminf_measure_norm_lt_of_tendstoInDistribution](le_liminf_measure_norm_lt_of_tendstoInDistribution.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1325`
 - [le_liminf_measure_real_gt_of_tendstoInDistribution](le_liminf_measure_real_gt_of_tendstoInDistribution.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1432`
 - [le_liminf_measure_real_lt_of_tendstoInDistribution](le_liminf_measure_real_lt_of_tendstoInDistribution.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1392`
+- [leCam_third_lemma_map_gaussian](leCam_third_lemma_map_gaussian.md) — theorem, 12 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/Power.lean:50`
+- [leCam_third_lemma_power_Ioi](leCam_third_lemma_power_Ioi.md) — theorem, 12 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/Power.lean:98`
+- [leCam_third_lemma_power_Ioi_nonvacuous](leCam_third_lemma_power_Ioi_nonvacuous.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/Power.lean:180`
 - [lehmannScheffe_umvue](lehmannScheffe_umvue.md) — theorem, 8 decl(s) · `Statlib/StatFoundation/Statistics/Sufficiency/LehmannScheffe/UMVUE.lean:28`
 - [limsup_measure_norm_ge_le_of_tendstoInDistribution](limsup_measure_norm_ge_le_of_tendstoInDistribution.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1303`
 - [limsup_measure_real_ge_le_of_tendstoInDistribution](limsup_measure_real_ge_le_of_tendstoInDistribution.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1412`
 - [limsup_measure_real_le_le_of_tendstoInDistribution](limsup_measure_real_le_le_of_tendstoInDistribution.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1372`
 - [linear_combination_clt_to_finiteLinearCombination](linear_combination_clt_to_finiteLinearCombination.md) — theorem, 33 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/FiniteLinearCombination.lean:26`
+- [linear_smoother_risk](linear_smoother_risk.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/Statistics/LinearRegression/Risk.lean:287`
+- [llr_localAlternative_lanExpansion](llr_localAlternative_lanExpansion.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/LAN.lean:320`
+- [localized_rademacher_cs](localized_rademacher_cs.md) — lemma, 2 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:253`
+- [localizedEllipsoid_finite_cover_le_l2](localizedEllipsoid_finite_cover_le_l2.md) — theorem, 33 decl(s) · `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:1131`
+- [martingale_triangular_array_clt_from_conditional_lindeberg_profile_real](martingale_triangular_array_clt_from_conditional_lindeberg_profile_real.md) — theorem, 27 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/MartingaleTriangularArray.lean:840`
 - [maxAbsCoord_measurable](maxAbsCoord_measurable.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/MaxType.lean:36`
 - [maxAbsCoord_standardizedPartialSum_tendsto](maxAbsCoord_standardizedPartialSum_tendsto.md) — theorem, 25 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/MaxType.lean:265`
 - [maxAbsCoordLaw](maxAbsCoordLaw.md) — noncomputable abbrev, 2 decl(s) · `Statlib/StatFoundation/Vocabulary/MaxType.lean:49`
-- [maxCoord_lipschitz_ineq](maxCoord_lipschitz_ineq.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/MaxType.lean:112`
 - [maxCoord_standardizedPartialSum_tendsto](maxCoord_standardizedPartialSum_tendsto.md) — theorem, 25 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/MaxType.lean:241`
 - [maxLaw_CDF_bound_of_coordinatewise_proximity](maxLaw_CDF_bound_of_coordinatewise_proximity.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/BootstrapInterface.lean:695`
 - [measurable_Sn](measurable_Sn.md) — lemma, 4 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/IID.lean:32`
 - [memLp_of_ae_tendsto_of_isUniformIntegrableInLp](memLp_of_ae_tendsto_of_isUniformIntegrableInLp.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:245`
 - [mestimator_asymptotic_normal_of_linearization](mestimator_asymptotic_normal_of_linearization.md) — theorem, 30 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/AsymptoticLinear.lean:197`
 - [mestimator_consistent_sample_average_finite](mestimator_consistent_sample_average_finite.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/Consistency.lean:171`
+- [mh_rejection_tv_lower_bound](mh_rejection_tv_lower_bound.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/MarkovChain/MetropolisHastings.lean:112`
 - [mle_asymptotic_normal](mle_asymptotic_normal.md) — theorem, 14 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/MLE.lean:164`
-- [mle_asymptotically_efficient](mle_asymptotically_efficient.md) — theorem, 39 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/MultiParameter.lean:1331`
+- [mle_asymptotically_efficient](mle_asymptotically_efficient.md) — theorem, 39 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/MultiParameter.lean:1332`
 - [momentConvergence_one_of_inLpConvergence_one](momentConvergence_one_of_inLpConvergence_one.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:249`
 - [momentConvergence_one_of_inProbabilityConvergence_of_isUniformIntegrable](momentConvergence_one_of_inProbabilityConvergence_of_isUniformIntegrable.md) — theorem, 20 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:280`
 - [momentConvergence_two_of_tendsto_integral_norm_rpow_two](momentConvergence_two_of_tendsto_integral_norm_rpow_two.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:308`
@@ -160,25 +206,37 @@
 - [multiplierBootstrap_max_tendsto_gaussianMax](multiplierBootstrap_max_tendsto_gaussianMax.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/BootstrapInterface.lean:1175`
 - [multiplierSumVec_covariance_eq_sampleGram](multiplierSumVec_covariance_eq_sampleGram.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/BootstrapInterface.lean:225`
 - [multiplierSumVec_mean_zero](multiplierSumVec_mean_zero.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/BootstrapInterface.lean:185`
-- [multivariate_central_limit_theorem](multivariate_central_limit_theorem.md) — theorem, 29 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/Multivariate.lean:86`
+- [multivariate_central_limit_theorem](multivariate_central_limit_theorem.md) — theorem, 29 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/Multivariate.lean:109`
 - [norm_cexp_sub_quadratic_le_third](norm_cexp_sub_quadratic_le_third.md) — lemma, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:64`
-- [one_step_smooth_lindeberg_bound_bounded](one_step_smooth_lindeberg_bound_bounded.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothComparison.lean:35`
-- [prediction_coverage_of_score_subset](prediction_coverage_of_score_subset.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:32`
-- [prediction_miscoverage_of_subset](prediction_miscoverage_of_subset.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:42`
-- [RankEventsEquiprobable](RankEventsEquiprobable.md) — def, 3 decl(s) · `Statlib/StatFoundation/Vocabulary/Conformal.lean:56`
+- [oldb063p_delta_back_innovSum](oldb063p_delta_back_innovSum.md) — noncomputable def, 5 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/MartingaleTriangularArray.lean:68`
+- [prediction_coverage_of_score_subset](prediction_coverage_of_score_subset.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:33`
+- [prediction_miscoverage_of_subset](prediction_miscoverage_of_subset.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:43`
+- [quantile_le_of_coverage](quantile_le_of_coverage.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/CdfQuantile.lean:282`
+- [rademacher_weighted_jensen](rademacher_weighted_jensen.md) — theorem, 7 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:195`
+- [ridge_regression_mean_squared_error](ridge_regression_mean_squared_error.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Statistics/LinearRegression/Risk.lean:601`
+- [rosenthal_inequality](rosenthal_inequality.md) — theorem, 13 decl(s) · `Statlib/StatFoundation/Concentration/MomentType/rosenthal_inequality.lean:7238`
+- [rosenthal_uniform_khintchine_moment](rosenthal_uniform_khintchine_moment.md) — private lemma, 7 decl(s) · `Statlib/StatFoundation/Concentration/MomentType/rosenthal_inequality.lean:2481`
+- [score_clt](score_clt.md) — theorem, 32 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/ScoreCLT.lean:74`
 - [signedEmpiricalProcessSup](signedEmpiricalProcessSup.md) — noncomputable def, 2 decl(s) · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:84`
-- [smooth_cutoff_derivative_bounds](smooth_cutoff_derivative_bounds.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothCutoff.lean:111`
-- [smooth_cutoff_indicator_sandwich](smooth_cutoff_indicator_sandwich.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothCutoff.lean:43`
-- [smoothMax_bounds_max_log_card](smoothMax_bounds_max_log_card.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:75`
-- [smoothMax_def_measurable_continuous](smoothMax_def_measurable_continuous.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:46`
-- [smoothMax_hessian_bounds](smoothMax_hessian_bounds.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:290`
+- [smoothMax_expectation_comparison_bounded](smoothMax_expectation_comparison_bounded.md) — theorem, 10 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothComparison.lean:977`
 - [smoothMax_third_derivative_bounds](smoothMax_third_derivative_bounds.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:599`
+- [spectralDamping_bias_identity](spectralDamping_bias_identity.md) — theorem, 23 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2249`
+- [spectralDamping_hasSum](spectralDamping_hasSum.md) — lemma, 7 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2127`
+- [spectralEigenvalueAxis_downClosed](spectralEigenvalueAxis_downClosed.md) — lemma, 2 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1404`
+- [spectralEllipsoid_entropyIntegral_le_of_polynomial_decay](spectralEllipsoid_entropyIntegral_le_of_polynomial_decay.md) — theorem, 63 decl(s) · `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:2274`
+- [spectralEllipsoid_logEntropy_le_l2](spectralEllipsoid_logEntropy_le_l2.md) — lemma, 34 decl(s) · `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:1503`
+- [spectralEllipsoid_logEntropy_le_of_polynomial_decay](spectralEllipsoid_logEntropy_le_of_polynomial_decay.md) — theorem, 60 decl(s) · `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:2178`
+- [spectralEllipsoid_logEntropy_le_of_tail](spectralEllipsoid_logEntropy_le_of_tail.md) — lemma, 18 decl(s) · `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:492`
+- [spectralProjection_add_kernelComponent](spectralProjection_add_kernelComponent.md) — lemma, 5 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2058`
+- [spectralRegularizedSolution_hasSum](spectralRegularizedSolution_hasSum.md) — lemma, 7 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2098`
+- [spectralRegularizedSolution_normalEquation](spectralRegularizedSolution_normalEquation.md) — theorem, 12 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2149`
+- [spectralRegularizedSolution_T_eq_damping](spectralRegularizedSolution_T_eq_damping.md) — lemma, 8 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2134`
+- [split_conformal_score_miscoverage_bound_of_exchangeable](split_conformal_score_miscoverage_bound_of_exchangeable.md) — theorem, 20 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:356`
 - [standardizedPartialSumVec_tendstoInDistribution](standardizedPartialSumVec_tendstoInDistribution.md) — theorem, 21 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/MaxType.lean:224`
-- [standardPi_logSobolev_smooth_finiteFisher](standardPi_logSobolev_smooth_finiteFisher.md) — theorem, 59 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/LogSobolev.lean:11830`
-- [standardPi_sFinite](standardPi_sFinite.md) — instance, 3 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/LogSobolev.lean:11145`
+- [standardPi_logSobolev_smooth_finiteFisher](standardPi_logSobolev_smooth_finiteFisher.md) — theorem, 60 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/LogSobolev.lean:11830`
 - [standardReal_mehler_apply_continuous](standardReal_mehler_apply_continuous.md) — lemma, 5 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/LogSobolev.lean:1694`
 - [standardReal_ou_mehler_basic](standardReal_ou_mehler_basic.md) — theorem, 17 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/LogSobolev.lean:2089`
-- [strictLowerRankEvent_measurableSet](strictLowerRankEvent_measurableSet.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:81`
+- [steinIdentity_diagonal_gaussianVector](steinIdentity_diagonal_gaussianVector.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/GaussianStein.lean:266`
 - [sub_gauss_tail_sq](sub_gauss_tail_sq.md) — lemma, 2 decl(s) · `Statlib/StatFoundation/RandomVariable/SubExponential/subexp_mgf_le_of_sq_subgaussian.lean:45`
 - [subexp_cond_mgf_le_of_indep](subexp_cond_mgf_le_of_indep.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/RandomVariable/SubExponential/subexp_cond_mgf_le_of_indep.lean:24`
 - [subexp_exp_tail_of_subexp](subexp_exp_tail_of_subexp.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/RandomVariable/SubExponential/subexp_exp_tail_of_subexp.lean:27`
@@ -189,7 +247,6 @@
 - [subexp_sub](subexp_sub.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/RandomVariable/SubExponential/subexp_closure.lean:578`
 - [subexp_variance_le](subexp_variance_le.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/RandomVariable/SubExponential/subexp_variance_le.lean:9`
 - [subexponentialOrliczNorm](subexponentialOrliczNorm.md) — noncomputable abbrev, 3 decl(s) · `Statlib/StatFoundation/Vocabulary/OrliczNorm.lean:59`
-- [subgaussian_even_moment_le](subgaussian_even_moment_le.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/RandomVariable/SubGaussian/subgaussian_even_moment_le.lean:20`
 - [subgaussian_fourth_moment_le](subgaussian_fourth_moment_le.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/RandomVariable/SubGaussian/subgaussian_fourth_moment_le.lean:112`
 - [subgaussian_mgf_le_of_even_moment](subgaussian_mgf_le_of_even_moment.md) — theorem, 8 decl(s) · `Statlib/StatFoundation/RandomVariable/SubGaussian/subgaussian_mgf_le_of_even_moment.lean:184`
 - [subgaussian_mgf_le_of_exp_sq](subgaussian_mgf_le_of_exp_sq.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/RandomVariable/SubGaussian/subgaussian_mgf_le_of_exp_sq.lean:91`
@@ -255,16 +312,24 @@
 - [tendstoInDistribution_zero_of_isBigOInProbability_tendsto_zero](tendstoInDistribution_zero_of_isBigOInProbability_tendsto_zero.md) — theorem, 9 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean:593`
 - [tendstoInDistribution_zero_of_isLittleOInProbability_rate_isBigO_one](tendstoInDistribution_zero_of_isLittleOInProbability_rate_isBigO_one.md) — theorem, 8 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean:682`
 - [tendstoInMeasure_const_of_rescaled_tendstoInDistribution](tendstoInMeasure_const_of_rescaled_tendstoInDistribution.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/MappingTheorems.lean:189`
-- [tendstoInMeasure_continuousLinearMap](tendstoInMeasure_continuousLinearMap.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:783`
 - [tendstoInMeasure_norm](tendstoInMeasure_norm.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:795`
+- [tilted_apply_le](tilted_apply_le.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Statistics/Asymptotic/Contiguity.lean:85`
 - [TotalVariationConvergence](TotalVariationConvergence.md) — def, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:145`
 - [u_statistic_asymptotic_normal_of_hoeffding_remainder](u_statistic_asymptotic_normal_of_hoeffding_remainder.md) — theorem, 7 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/UStatistic.lean:32`
 - [unbiased_derivative_eq_cov_score_vec](unbiased_derivative_eq_cov_score_vec.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/MultiParameter.lean:408`
 - [uniform_deviation_finite_class](uniform_deviation_finite_class.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/UniformDeviationFiniteClass.lean:10`
 - [uniform_strong_law](uniform_strong_law.md) — theorem, 14 decl(s) · `Statlib/StatFoundation/Convergence/LawOfLargeNumbers/UniformStrongLaw.lean:408`
+- [uniformDeviation_le_two_rademacherComplexity](uniformDeviation_le_two_rademacherComplexity.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/Symmetrization.lean:1600`
 - [uniformEntropyIntegral](uniformEntropyIntegral.md) — noncomputable def, 5 decl(s) · `Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:115`
 - [variance_linearFunctional](variance_linearFunctional.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/BootstrapInterface.lean:349`
 - [vcDimensionReal](vcDimensionReal.md) — noncomputable def, 5 decl(s) · `Statlib/StatFoundation/Vocabulary/VCDimension.lean:100`
+- [w6_049_gHat_hasDerivAt_mid](w6_049_gHat_hasDerivAt_mid.md) — private lemma, 2 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:3077`
+- [w6_049_gHat_hasDerivAt_of_gt_t_add](w6_049_gHat_hasDerivAt_of_gt_t_add.md) — private lemma, 3 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:3060`
+- [w6_049_gHat_hasDerivAt_of_lt_t](w6_049_gHat_hasDerivAt_of_lt_t.md) — private lemma, 3 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:3049`
+- [w6_049_gHat_sandwich](w6_049_gHat_sandwich.md) — private lemma, 5 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:2990`
+- [w6_049_s_hasDerivAt_mid](w6_049_s_hasDerivAt_mid.md) — private lemma, 2 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:3030`
+- [w6_049_s_hasDerivAt_of_lt_zero](w6_049_s_hasDerivAt_of_lt_zero.md) — private lemma, 3 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:3018`
+- [w6_049_s_hasDerivAt_of_one_lt](w6_049_s_hasDerivAt_of_one_lt.md) — private lemma, 3 decl(s) · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:3024`
 - [z_estimator_asymptotic_normal](z_estimator_asymptotic_normal.md) — theorem, 7 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/AsymptoticLinear.lean:1404`
 - [z_estimator_asymptotic_normal_of_linearization](z_estimator_asymptotic_normal_of_linearization.md) — theorem, 9 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/AsymptoticLinear.lean:56`
 - [z_estimator_linearization_from_mvt](z_estimator_linearization_from_mvt.md) — theorem, 27 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/AsymptoticLinear.lean:309`

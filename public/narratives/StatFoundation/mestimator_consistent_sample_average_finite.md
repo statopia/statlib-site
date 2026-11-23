@@ -6,7 +6,7 @@ Closure: 5 declarations across 4 files. Generated from `proof_graph.json` — no
 Reading order (foundations first, headline last):
 
   ◆ `IsMEstimatorOn` — def · `Statlib/StatFoundation/Statistics/Estimation/Vocabulary.lean:102`  _(also used by 1: mestimator_asymptotic_normal_of_linearization)_
-  ★ `tendstoInMeasure_iff_measureReal_dist` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:617`  _(also used by 1: mle_asymptotic_normal_vec_cov)_
+  ★ `tendstoInMeasure_iff_measureReal_dist` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:617`  _(also used by 5: mann_whitney_u_asymptotic_normal, mann_whitney_u_asymptotic_normal_general, mann_whitney_u_fluctuation_clt_local, …)_
   ★ `finite_mestimator_consistent_of_uniform_gap` — theorem · `Statlib/StatFoundation/Statistics/Estimation/Consistency.lean:34`
   · `iSup_prop_le` — lemma · `Statlib/StatFoundation/Convergence/LawOfLargeNumbers/UniformStrongLaw.lean:143`  _(also used by 2: le_oscEnvelope, oscEnvelope_le_two_mul)_
 ★ `mestimator_consistent_sample_average_finite` — theorem · `Statlib/StatFoundation/Statistics/Estimation/Consistency.lean:171` **← headline**

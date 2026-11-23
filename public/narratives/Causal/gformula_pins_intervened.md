@@ -1,6 +1,6 @@
 # Proof narrative — gformula_pins_intervened
 
-Root: **gformula_pins_intervened** (theorem) `Statlib/Causal/SCM/Theorems.lean:114` · topic `Causal`
+Root: **gformula_pins_intervened** (theorem) `Statlib/Causal/SCM/Theorems.lean:115` · topic `Causal`
 Closure: 6 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
@@ -10,7 +10,7 @@ Reading order (foundations first, headline last):
   ◆ `uniM` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:43`  _(also used by 4: gformula_truncation, gformula_do_decomp, gformula_marginal_prefix, …)_
   ◆ `gformulaJoint` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:65`  _(also used by 6: gformula_joint_markov, gformula_truncation, gformula_do_decomp, …)_
   ◆ `interveneFamily` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:56`  _(also used by 7: gformula_intervene_untouched, gformula_truncation, gformula_do_decomp, …)_
-★ `gformula_pins_intervened` — theorem · `Statlib/Causal/SCM/Theorems.lean:114` **← headline**
+★ `gformula_pins_intervened` — theorem · `Statlib/Causal/SCM/Theorems.lean:115` **← headline**
 
 ## Dependency diagram
 

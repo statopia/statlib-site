@@ -1,6 +1,6 @@
 # Proof narrative — gformula_marginal_intervene_before
 
-Root: **gformula_marginal_intervene_before** (theorem) `Statlib/Causal/SCM/Theorems.lean:562` · topic `Causal`
+Root: **gformula_marginal_intervene_before** (theorem) `Statlib/Causal/SCM/Theorems.lean:563` · topic `Causal`
 Closure: 6 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
@@ -10,7 +10,7 @@ Reading order (foundations first, headline last):
   ◆ `uniM` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:43`  _(also used by 4: gformula_pins_intervened, gformula_truncation, gformula_do_decomp, …)_
   ◆ `gformulaJoint` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:65`  _(also used by 6: gformula_joint_markov, gformula_pins_intervened, gformula_truncation, …)_
   ◆ `interveneFamily` — noncomputable def · `Statlib/Causal/SCM/GFormula.lean:56`  _(also used by 7: gformula_pins_intervened, gformula_intervene_untouched, gformula_truncation, …)_
-★ `gformula_marginal_intervene_before` — theorem · `Statlib/Causal/SCM/Theorems.lean:562` **← headline**
+★ `gformula_marginal_intervene_before` — theorem · `Statlib/Causal/SCM/Theorems.lean:563` **← headline**
 
 ## Dependency diagram
 

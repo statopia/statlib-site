@@ -14,8 +14,9 @@ export const site = {
     "statlib builds the foundational layer that statistical and machine-learning " +
     "formalization needs: stochastic-order asymptotics, uniform integrability, " +
     "empirical-process tools, high-dimensional concentration, low-rank matrix recovery, " +
-    "matrix analysis, random-matrix limit laws and spectral edges, " +
-    "conformal prediction, and nonparametric approximation on top of Mathlib.",
+    "matrix analysis, random-matrix limits including GUE Tracy–Widom, " +
+    "exact regression inference, information theory, Markov-chain kernels, " +
+    "conformal prediction, and nonparametric estimation on top of Mathlib.",
 };
 
 // Generated snapshot of statlib main. Run `npm run stats:refresh` from a local

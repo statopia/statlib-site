@@ -9,7 +9,7 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 406)">
 <title>weyl_product_inequality</title>
 <polygon fill="white" stroke="none" points="-4,4 -4,-406 1233,-406 1233,4 -4,4"/>
-<text xml:space="preserve" text-anchor="middle" x="614.5" y="-385.4" font-family="Helvetica,sans-Serif" font-size="14.00">Proof narrative — weyl_product_inequality &#160;(18 decls)</text>
+<text xml:space="preserve" text-anchor="middle" x="614.5" y="-385.4" font-family="Helvetica,sans-Serif" font-size="14.00">Proof narrative — weyl_product_inequality &#160;(19 decls)</text>
 <g id="clust1" class="cluster">
 <title>cluster_0</title>
 <path fill="none" stroke="#cbd5e1" stroke-dasharray="5,2" d="M20,-8C20,-8 1209,-8 1209,-8 1215,-8 1221,-14 1221,-20 1221,-20 1221,-357.2 1221,-357.2 1221,-363.2 1215,-369.2 1209,-369.2 1209,-369.2 20,-369.2 20,-369.2 14,-369.2 8,-363.2 8,-357.2 8,-357.2 8,-20 8,-20 8,-14 14,-8 20,-8"/>
@@ -18,356 +18,383 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:22" xlink:title="noncomputable def · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:22" target="_blank">
-<path fill="#d6e9ff" stroke="#3b82f6" d="M299.8,-124C299.8,-124 242.2,-124 242.2,-124 236.2,-124 230.2,-118 230.2,-112 230.2,-112 230.2,-100 230.2,-100 230.2,-94 236.2,-88 242.2,-88 242.2,-88 299.8,-88 299.8,-88 305.8,-88 311.8,-94 311.8,-100 311.8,-100 311.8,-112 311.8,-112 311.8,-118 305.8,-124 299.8,-124"/>
-<text xml:space="preserve" text-anchor="middle" x="271" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues</text>
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean#L22" xlink:title="noncomputable def · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:22" target="_blank">
+<path fill="#d6e9ff" stroke="#3b82f6" d="M308.8,-124C308.8,-124 251.2,-124 251.2,-124 245.2,-124 239.2,-118 239.2,-112 239.2,-112 239.2,-100 239.2,-100 239.2,-94 245.2,-88 251.2,-88 251.2,-88 308.8,-88 308.8,-88 314.8,-88 320.8,-94 320.8,-100 320.8,-100 320.8,-112 320.8,-112 320.8,-118 314.8,-124 308.8,-124"/>
+<text xml:space="preserve" text-anchor="middle" x="280" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues</text>
 </a>
 </g>
 </g>
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/Vocabulary/SVD.lean:37" xlink:title="structure · Statlib/HighDim/Vocabulary/SVD.lean:37" target="_blank">
-<path fill="#e8dcff" stroke="#8b5cf6" d="M1129,-52C1129,-52 1099,-52 1099,-52 1093,-52 1087,-46 1087,-40 1087,-40 1087,-28 1087,-28 1087,-22 1093,-16 1099,-16 1099,-16 1129,-16 1129,-16 1135,-16 1141,-22 1141,-28 1141,-28 1141,-40 1141,-40 1141,-46 1135,-52 1129,-52"/>
-<text xml:space="preserve" text-anchor="middle" x="1114" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">SVD</text>
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/SVD.lean#L37" xlink:title="structure · Statlib/HighDim/Vocabulary/SVD.lean:37" target="_blank">
+<path fill="#e8dcff" stroke="#8b5cf6" d="M501,-52C501,-52 471,-52 471,-52 465,-52 459,-46 459,-40 459,-40 459,-28 459,-28 459,-22 465,-16 471,-16 471,-16 501,-16 501,-16 507,-16 513,-22 513,-28 513,-28 513,-40 513,-40 513,-46 507,-52 501,-52"/>
+<text xml:space="preserve" text-anchor="middle" x="486" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">SVD</text>
 </a>
 </g>
 </g>
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean:20" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean:20" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M1061.34,-124C1061.34,-124 1022.66,-124 1022.66,-124 1016.66,-124 1010.66,-118 1010.66,-112 1010.66,-112 1010.66,-100 1010.66,-100 1010.66,-94 1016.66,-88 1022.66,-88 1022.66,-88 1061.34,-88 1061.34,-88 1067.34,-88 1073.34,-94 1073.34,-100 1073.34,-100 1073.34,-112 1073.34,-112 1073.34,-118 1067.34,-124 1061.34,-124"/>
-<text xml:space="preserve" text-anchor="middle" x="1042" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">svd_exists</text>
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean#L20" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean:20" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M540.34,-124C540.34,-124 501.66,-124 501.66,-124 495.66,-124 489.66,-118 489.66,-112 489.66,-112 489.66,-100 489.66,-100 489.66,-94 495.66,-88 501.66,-88 501.66,-88 540.34,-88 540.34,-88 546.34,-88 552.34,-94 552.34,-100 552.34,-100 552.34,-112 552.34,-112 552.34,-118 546.34,-124 540.34,-124"/>
+<text xml:space="preserve" text-anchor="middle" x="521" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">svd_exists</text>
 </a>
 </g>
 </g>
 <!-- n2&#45;&gt;n1 -->
 <g id="edge1" class="edge">
 <title>n2&#45;&gt;n1</title>
-<path fill="none" stroke="#64748b" d="M1059.8,-87.7C1068.97,-78.78 1080.28,-67.78 1090.2,-58.14"/>
-<polygon fill="#64748b" stroke="#64748b" points="1091.76,-60.04 1095.07,-53.4 1088.35,-56.52 1091.76,-60.04"/>
+<path fill="none" stroke="#64748b" d="M512.35,-87.7C508.11,-79.22 502.93,-68.86 498.29,-59.58"/>
+<polygon fill="#64748b" stroke="#64748b" points="500.55,-58.62 495.23,-53.46 496.17,-60.81 500.55,-58.62"/>
 </g>
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/KyFan.lean:17" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/KyFan.lean:17" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M909.02,-196C909.02,-196 836.98,-196 836.98,-196 830.98,-196 824.98,-190 824.98,-184 824.98,-184 824.98,-172 824.98,-172 824.98,-166 830.98,-160 836.98,-160 836.98,-160 909.02,-160 909.02,-160 915.02,-160 921.02,-166 921.02,-172 921.02,-172 921.02,-184 921.02,-184 921.02,-190 915.02,-196 909.02,-196"/>
-<text xml:space="preserve" text-anchor="middle" x="873" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">sorted_svd_exists</text>
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/KyFan.lean#L17" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/KyFan.lean:17" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M478.02,-196C478.02,-196 405.98,-196 405.98,-196 399.98,-196 393.98,-190 393.98,-184 393.98,-184 393.98,-172 393.98,-172 393.98,-166 399.98,-160 405.98,-160 405.98,-160 478.02,-160 478.02,-160 484.02,-160 490.02,-166 490.02,-172 490.02,-172 490.02,-184 490.02,-184 490.02,-190 484.02,-196 478.02,-196"/>
+<text xml:space="preserve" text-anchor="middle" x="442" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">sorted_svd_exists</text>
 </a>
 </g>
 </g>
 <!-- n3&#45;&gt;n0 -->
 <g id="edge3" class="edge">
 <title>n3&#45;&gt;n0</title>
-<path fill="none" stroke="#64748b" d="M824.65,-161.89C821.74,-161.19 818.84,-160.56 816,-160 768.01,-150.6 445.05,-122.07 320.17,-111.23"/>
-<polygon fill="#64748b" stroke="#64748b" points="320.57,-108.81 313.38,-110.65 320.15,-113.69 320.57,-108.81"/>
+<path fill="none" stroke="#64748b" d="M401.54,-159.52C379.23,-149.88 351.38,-137.84 327.98,-127.73"/>
+<polygon fill="#64748b" stroke="#64748b" points="329.01,-125.51 321.62,-124.98 327.07,-130.01 329.01,-125.51"/>
 </g>
 <!-- n3&#45;&gt;n1 -->
 <g id="edge2" class="edge">
 <title>n3&#45;&gt;n1</title>
-<path fill="none" stroke="#64748b" d="M824.64,-161.93C821.73,-161.23 818.83,-160.58 816,-160 671.44,-130.66 392.22,-196.64 492,-88 531.82,-44.65 952.04,-36.71 1078.31,-35.3"/>
-<polygon fill="#64748b" stroke="#64748b" points="1078.05,-37.75 1085.03,-35.22 1078,-32.85 1078.05,-37.75"/>
+<path fill="none" stroke="#64748b" d="M447.4,-159.59C455.12,-134.65 469.39,-88.62 478.24,-60.03"/>
+<polygon fill="#64748b" stroke="#64748b" points="480.52,-60.97 480.25,-53.56 475.84,-59.52 480.52,-60.97"/>
 </g>
 <!-- n3&#45;&gt;n2 -->
 <g id="edge4" class="edge">
 <title>n3&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" d="M915.76,-159.58C940.9,-149.3 973.29,-136 1002,-124 1002.26,-123.89 1002.52,-123.78 1002.79,-123.67"/>
-<polygon fill="#64748b" stroke="#64748b" points="1003.67,-125.96 1009.18,-120.99 1001.77,-121.44 1003.67,-125.96"/>
+<path fill="none" stroke="#64748b" d="M461.53,-159.7C471.69,-150.69 484.24,-139.57 495.19,-129.87"/>
+<polygon fill="#64748b" stroke="#64748b" points="496.68,-131.83 500.29,-125.35 493.43,-128.16 496.68,-131.83"/>
 </g>
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/KyFan.lean:439" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:439" target="_blank">
-<path fill="#eef2f6" stroke="#94a3b8" d="M795.26,-196C795.26,-196 678.74,-196 678.74,-196 672.74,-196 666.74,-190 666.74,-184 666.74,-184 666.74,-172 666.74,-172 666.74,-166 672.74,-160 678.74,-160 678.74,-160 795.26,-160 795.26,-160 801.26,-160 807.26,-166 807.26,-172 807.26,-172 807.26,-184 807.26,-184 807.26,-190 801.26,-196 795.26,-196"/>
-<text xml:space="preserve" text-anchor="middle" x="737" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">orth_square_mul_transpose</text>
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/KyFan.lean#L439" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:439" target="_blank">
+<path fill="#eef2f6" stroke="#94a3b8" d="M758.26,-196C758.26,-196 641.74,-196 641.74,-196 635.74,-196 629.74,-190 629.74,-184 629.74,-184 629.74,-172 629.74,-172 629.74,-166 635.74,-160 641.74,-160 641.74,-160 758.26,-160 758.26,-160 764.26,-160 770.26,-166 770.26,-172 770.26,-172 770.26,-184 770.26,-184 770.26,-190 764.26,-196 758.26,-196"/>
+<text xml:space="preserve" text-anchor="middle" x="700" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">orth_square_mul_transpose</text>
 </a>
 </g>
 </g>
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:30" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:30" target="_blank">
-<path fill="#eef2f6" stroke="#94a3b8" d="M176.1,-196C176.1,-196 47.9,-196 47.9,-196 41.9,-196 35.9,-190 35.9,-184 35.9,-184 35.9,-172 35.9,-172 35.9,-166 41.9,-160 47.9,-160 47.9,-160 176.1,-160 176.1,-160 182.1,-160 188.1,-166 188.1,-172 188.1,-172 188.1,-184 188.1,-184 188.1,-190 182.1,-196 176.1,-196"/>
-<text xml:space="preserve" text-anchor="middle" x="112" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues_eq_vocabulary</text>
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean#L30" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:30" target="_blank">
+<path fill="#eef2f6" stroke="#94a3b8" d="M344.1,-196C344.1,-196 215.9,-196 215.9,-196 209.9,-196 203.9,-190 203.9,-184 203.9,-184 203.9,-172 203.9,-172 203.9,-166 209.9,-160 215.9,-160 215.9,-160 344.1,-160 344.1,-160 350.1,-160 356.1,-166 356.1,-172 356.1,-172 356.1,-184 356.1,-184 356.1,-190 350.1,-196 344.1,-196"/>
+<text xml:space="preserve" text-anchor="middle" x="280" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues_eq_vocabulary</text>
 </a>
 </g>
 </g>
 <!-- n5&#45;&gt;n0 -->
 <g id="edge5" class="edge">
 <title>n5&#45;&gt;n0</title>
-<path fill="none" stroke="#64748b" d="M151.71,-159.52C173.61,-149.88 200.94,-137.84 223.91,-127.73"/>
-<polygon fill="#64748b" stroke="#64748b" points="224.71,-130.05 230.13,-124.99 222.74,-125.57 224.71,-130.05"/>
+<path fill="none" stroke="#64748b" d="M280,-159.7C280,-151.47 280,-141.48 280,-132.42"/>
+<polygon fill="#64748b" stroke="#64748b" points="282.45,-132.62 280,-125.62 277.55,-132.62 282.45,-132.62"/>
 </g>
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:39" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:39" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M324.26,-196C324.26,-196 217.74,-196 217.74,-196 211.74,-196 205.74,-190 205.74,-184 205.74,-184 205.74,-172 205.74,-172 205.74,-166 211.74,-160 217.74,-160 217.74,-160 324.26,-160 324.26,-160 330.26,-160 336.26,-166 336.26,-172 336.26,-172 336.26,-184 336.26,-184 336.26,-190 330.26,-196 324.26,-196"/>
-<text xml:space="preserve" text-anchor="middle" x="271" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">singular_value_properties</text>
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean#L39" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:39" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M174.26,-196C174.26,-196 67.74,-196 67.74,-196 61.74,-196 55.74,-190 55.74,-184 55.74,-184 55.74,-172 55.74,-172 55.74,-166 61.74,-160 67.74,-160 67.74,-160 174.26,-160 174.26,-160 180.26,-160 186.26,-166 186.26,-172 186.26,-172 186.26,-184 186.26,-184 186.26,-190 180.26,-196 174.26,-196"/>
+<text xml:space="preserve" text-anchor="middle" x="121" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">singular_value_properties</text>
 </a>
 </g>
 </g>
 <!-- n6&#45;&gt;n0 -->
 <g id="edge6" class="edge">
 <title>n6&#45;&gt;n0</title>
-<path fill="none" stroke="#64748b" d="M271,-159.7C271,-151.47 271,-141.48 271,-132.42"/>
-<polygon fill="#64748b" stroke="#64748b" points="273.45,-132.62 271,-125.62 268.55,-132.62 273.45,-132.62"/>
+<path fill="none" stroke="#64748b" d="M160.71,-159.52C182.61,-149.88 209.94,-137.84 232.91,-127.73"/>
+<polygon fill="#64748b" stroke="#64748b" points="233.71,-130.05 239.13,-124.99 231.74,-125.57 233.71,-130.05"/>
 </g>
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/KyFan.lean:511" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:511" target="_blank">
-<path fill="#eef2f6" stroke="#94a3b8" d="M829.54,-124C829.54,-124 672.46,-124 672.46,-124 666.46,-124 660.46,-118 660.46,-112 660.46,-112 660.46,-100 660.46,-100 660.46,-94 666.46,-88 672.46,-88 672.46,-88 829.54,-88 829.54,-88 835.54,-88 841.54,-94 841.54,-100 841.54,-100 841.54,-112 841.54,-112 841.54,-118 835.54,-124 829.54,-124"/>
-<text xml:space="preserve" text-anchor="middle" x="751" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">sum_injective_eq_sum_subset_perm</text>
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/MatrixCompletion.lean#L59" xlink:title="def · Statlib/HighDim/Vocabulary/MatrixCompletion.lean:59" target="_blank">
+<path fill="#d6e9ff" stroke="#3b82f6" d="M986,-52C986,-52 956,-52 956,-52 950,-52 944,-46 944,-40 944,-40 944,-28 944,-28 944,-22 950,-16 956,-16 956,-16 986,-16 986,-16 992,-16 998,-22 998,-28 998,-28 998,-40 998,-40 998,-46 992,-52 986,-52"/>
+<text xml:space="preserve" text-anchor="middle" x="971" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">F</text>
 </a>
 </g>
 </g>
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/KyFan.lean:466" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:466" target="_blank">
-<path fill="#eef2f6" stroke="#94a3b8" d="M630.53,-124C630.53,-124 513.47,-124 513.47,-124 507.47,-124 501.47,-118 501.47,-112 501.47,-112 501.47,-100 501.47,-100 501.47,-94 507.47,-88 513.47,-88 513.47,-88 630.53,-88 630.53,-88 636.53,-88 642.53,-94 642.53,-100 642.53,-100 642.53,-112 642.53,-112 642.53,-118 636.53,-124 630.53,-124"/>
-<text xml:space="preserve" text-anchor="middle" x="572" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">prod_reindex_orderIsoOfFin</text>
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/KyFan.lean#L511" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:511" target="_blank">
+<path fill="#eef2f6" stroke="#94a3b8" d="M1049.54,-124C1049.54,-124 892.46,-124 892.46,-124 886.46,-124 880.46,-118 880.46,-112 880.46,-112 880.46,-100 880.46,-100 880.46,-94 886.46,-88 892.46,-88 892.46,-88 1049.54,-88 1049.54,-88 1055.54,-88 1061.54,-94 1061.54,-100 1061.54,-100 1061.54,-112 1061.54,-112 1061.54,-118 1055.54,-124 1049.54,-124"/>
+<text xml:space="preserve" text-anchor="middle" x="971" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">sum_injective_eq_sum_subset_perm</text>
 </a>
 </g>
+</g>
+<!-- n8&#45;&gt;n7 -->
+<g id="edge7" class="edge">
+<title>n8&#45;&gt;n7</title>
+<path fill="none" stroke="#64748b" d="M971,-87.7C971,-79.47 971,-69.48 971,-60.42"/>
+<polygon fill="#64748b" stroke="#64748b" points="973.45,-60.62 971,-53.62 968.55,-60.62 973.45,-60.62"/>
 </g>
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/KyFan.lean:490" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:490" target="_blank">
-<path fill="#eef2f6" stroke="#94a3b8" d="M980.93,-124C980.93,-124 871.07,-124 871.07,-124 865.07,-124 859.07,-118 859.07,-112 859.07,-112 859.07,-100 859.07,-100 859.07,-94 865.07,-88 871.07,-88 871.07,-88 980.93,-88 980.93,-88 986.93,-88 992.93,-94 992.93,-100 992.93,-100 992.93,-112 992.93,-112 992.93,-118 986.93,-124 980.93,-124"/>
-<text xml:space="preserve" text-anchor="middle" x="926" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">sum_eq_subtype_injective</text>
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/KyFan.lean#L466" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:466" target="_blank">
+<path fill="#eef2f6" stroke="#94a3b8" d="M709.53,-124C709.53,-124 592.47,-124 592.47,-124 586.47,-124 580.47,-118 580.47,-112 580.47,-112 580.47,-100 580.47,-100 580.47,-94 586.47,-88 592.47,-88 592.47,-88 709.53,-88 709.53,-88 715.53,-88 721.53,-94 721.53,-100 721.53,-100 721.53,-112 721.53,-112 721.53,-118 715.53,-124 709.53,-124"/>
+<text xml:space="preserve" text-anchor="middle" x="651" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">prod_reindex_orderIsoOfFin</text>
 </a>
 </g>
 </g>
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/KyFan.lean:611" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:611" target="_blank">
-<path fill="#eef2f6" stroke="#94a3b8" d="M1046.7,-196C1046.7,-196 971.3,-196 971.3,-196 965.3,-196 959.3,-190 959.3,-184 959.3,-184 959.3,-172 959.3,-172 959.3,-166 965.3,-160 971.3,-160 971.3,-160 1046.7,-160 1046.7,-160 1052.7,-160 1058.7,-166 1058.7,-172 1058.7,-172 1058.7,-184 1058.7,-184 1058.7,-190 1052.7,-196 1046.7,-196"/>
-<text xml:space="preserve" text-anchor="middle" x="1009" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">cauchy_binet_diag</text>
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/KyFan.lean#L490" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:490" target="_blank">
+<path fill="#eef2f6" stroke="#94a3b8" d="M1200.93,-124C1200.93,-124 1091.07,-124 1091.07,-124 1085.07,-124 1079.07,-118 1079.07,-112 1079.07,-112 1079.07,-100 1079.07,-100 1079.07,-94 1085.07,-88 1091.07,-88 1091.07,-88 1200.93,-88 1200.93,-88 1206.93,-88 1212.93,-94 1212.93,-100 1212.93,-100 1212.93,-112 1212.93,-112 1212.93,-118 1206.93,-124 1200.93,-124"/>
+<text xml:space="preserve" text-anchor="middle" x="1146" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">sum_eq_subtype_injective</text>
 </a>
 </g>
 </g>
 <!-- n10&#45;&gt;n7 -->
-<g id="edge7" class="edge">
-<title>n10&#45;&gt;n7</title>
-<path fill="none" stroke="#64748b" d="M958.95,-163.42C920.32,-152.94 866.35,-138.3 823.07,-126.55"/>
-<polygon fill="#64748b" stroke="#64748b" points="823.98,-124.26 816.58,-124.79 822.7,-128.99 823.98,-124.26"/>
-</g>
-<!-- n10&#45;&gt;n8 -->
 <g id="edge8" class="edge">
-<title>n10&#45;&gt;n8</title>
-<path fill="none" stroke="#64748b" d="M958.84,-162.98C954.18,-161.89 949.52,-160.87 945,-160 818.4,-135.55 782.29,-145.44 651.35,-123.98"/>
-<polygon fill="#64748b" stroke="#64748b" points="651.8,-121.58 644.49,-122.84 651,-126.41 651.8,-121.58"/>
-</g>
-<!-- n10&#45;&gt;n9 -->
-<g id="edge9" class="edge">
-<title>n10&#45;&gt;n9</title>
-<path fill="none" stroke="#64748b" d="M988.48,-159.7C977.71,-150.61 964.37,-139.36 952.79,-129.6"/>
-<polygon fill="#64748b" stroke="#64748b" points="954.66,-127.96 947.73,-125.32 951.5,-131.71 954.66,-127.96"/>
+<title>n10&#45;&gt;n7</title>
+<path fill="none" stroke="#64748b" d="M1102.29,-87.52C1072.62,-75.65 1033.9,-60.16 1006.21,-49.08"/>
+<polygon fill="#64748b" stroke="#64748b" points="1007.17,-46.83 999.76,-46.5 1005.35,-51.38 1007.17,-46.83"/>
 </g>
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/KyFan.lean:425" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:425" target="_blank">
-<path fill="#eef2f6" stroke="#94a3b8" d="M495.38,-196C495.38,-196 366.62,-196 366.62,-196 360.62,-196 354.62,-190 354.62,-184 354.62,-184 354.62,-172 354.62,-172 354.62,-166 360.62,-160 366.62,-160 366.62,-160 495.38,-160 495.38,-160 501.38,-160 507.38,-166 507.38,-172 507.38,-172 507.38,-184 507.38,-184 507.38,-190 501.38,-196 495.38,-196"/>
-<text xml:space="preserve" text-anchor="middle" x="431" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">matrix_eq_diagonal_of_offdiag</text>
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/KyFan.lean#L611" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:611" target="_blank">
+<path fill="#eef2f6" stroke="#94a3b8" d="M1200.7,-196C1200.7,-196 1125.3,-196 1125.3,-196 1119.3,-196 1113.3,-190 1113.3,-184 1113.3,-184 1113.3,-172 1113.3,-172 1113.3,-166 1119.3,-160 1125.3,-160 1125.3,-160 1200.7,-160 1200.7,-160 1206.7,-160 1212.7,-166 1212.7,-172 1212.7,-172 1212.7,-184 1212.7,-184 1212.7,-190 1206.7,-196 1200.7,-196"/>
+<text xml:space="preserve" text-anchor="middle" x="1163" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">cauchy_binet_diag</text>
 </a>
 </g>
+</g>
+<!-- n11&#45;&gt;n7 -->
+<g id="edge9" class="edge">
+<title>n11&#45;&gt;n7</title>
+<path fill="none" stroke="#64748b" d="M1112.9,-162.09C1109.9,-161.35 1106.91,-160.64 1104,-160 1052.84,-148.72 905.1,-163.77 871,-124 860.59,-111.85 862.75,-101.71 871,-88 885.05,-64.66 913.21,-51.05 936.08,-43.49"/>
+<polygon fill="#64748b" stroke="#64748b" points="936.51,-45.92 942.47,-41.5 935.06,-41.24 936.51,-45.92"/>
+</g>
+<!-- n11&#45;&gt;n8 -->
+<g id="edge10" class="edge">
+<title>n11&#45;&gt;n8</title>
+<path fill="none" stroke="#64748b" d="M1115.05,-159.52C1088.14,-149.71 1054.45,-137.43 1026.42,-127.21"/>
+<polygon fill="#64748b" stroke="#64748b" points="1027.51,-125 1020.1,-124.9 1025.83,-129.6 1027.51,-125"/>
+</g>
+<!-- n11&#45;&gt;n9 -->
+<g id="edge11" class="edge">
+<title>n11&#45;&gt;n9</title>
+<path fill="none" stroke="#64748b" d="M1112.94,-161.91C1109.93,-161.21 1106.93,-160.57 1104,-160 949.17,-130.05 907.27,-145.23 751,-124 744.23,-123.08 737.21,-122.05 730.18,-120.96"/>
+<polygon fill="#64748b" stroke="#64748b" points="730.72,-118.57 723.42,-119.89 729.96,-123.41 730.72,-118.57"/>
+</g>
+<!-- n11&#45;&gt;n10 -->
+<g id="edge12" class="edge">
+<title>n11&#45;&gt;n10</title>
+<path fill="none" stroke="#64748b" d="M1158.8,-159.7C1156.78,-151.39 1154.32,-141.28 1152.11,-132.14"/>
+<polygon fill="#64748b" stroke="#64748b" points="1154.54,-131.8 1150.51,-125.58 1149.78,-132.96 1154.54,-131.8"/>
 </g>
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/KyFan.lean:930" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:930" target="_blank">
-<path fill="#eef2f6" stroke="#94a3b8" d="M636.92,-196C636.92,-196 557.08,-196 557.08,-196 551.08,-196 545.08,-190 545.08,-184 545.08,-184 545.08,-172 545.08,-172 545.08,-166 551.08,-160 557.08,-160 557.08,-160 636.92,-160 636.92,-160 642.92,-160 648.92,-166 648.92,-172 648.92,-172 648.92,-184 648.92,-184 648.92,-190 642.92,-196 636.92,-196"/>
-<text xml:space="preserve" text-anchor="middle" x="597" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">prod_subset_le_top</text>
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/KyFan.lean#L425" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:425" target="_blank">
+<path fill="#eef2f6" stroke="#94a3b8" d="M929.38,-196C929.38,-196 800.62,-196 800.62,-196 794.62,-196 788.62,-190 788.62,-184 788.62,-184 788.62,-172 788.62,-172 788.62,-166 794.62,-160 800.62,-160 800.62,-160 929.38,-160 929.38,-160 935.38,-160 941.38,-166 941.38,-172 941.38,-172 941.38,-184 941.38,-184 941.38,-190 935.38,-196 929.38,-196"/>
+<text xml:space="preserve" text-anchor="middle" x="865" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">matrix_eq_diagonal_of_offdiag</text>
 </a>
 </g>
-</g>
-<!-- n12&#45;&gt;n8 -->
-<g id="edge10" class="edge">
-<title>n12&#45;&gt;n8</title>
-<path fill="none" stroke="#64748b" d="M590.82,-159.7C587.82,-151.3 584.17,-141.07 580.88,-131.86"/>
-<polygon fill="#64748b" stroke="#64748b" points="583.28,-131.3 578.62,-125.53 578.66,-132.95 583.28,-131.3"/>
 </g>
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/KyFan.lean:994" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/KyFan.lean:994" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M664.71,-268C664.71,-268 529.29,-268 529.29,-268 523.29,-268 517.29,-262 517.29,-256 517.29,-256 517.29,-244 517.29,-244 517.29,-238 523.29,-232 529.29,-232 529.29,-232 664.71,-232 664.71,-232 670.71,-232 676.71,-238 676.71,-244 676.71,-244 676.71,-256 676.71,-256 676.71,-262 670.71,-268 664.71,-268"/>
-<text xml:space="preserve" text-anchor="middle" x="597" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">ky_fan_singular_values_product</text>
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/KyFan.lean#L930" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/KyFan.lean:930" target="_blank">
+<path fill="#eef2f6" stroke="#94a3b8" d="M599.92,-196C599.92,-196 520.08,-196 520.08,-196 514.08,-196 508.08,-190 508.08,-184 508.08,-184 508.08,-172 508.08,-172 508.08,-166 514.08,-160 520.08,-160 520.08,-160 599.92,-160 599.92,-160 605.92,-160 611.92,-166 611.92,-172 611.92,-172 611.92,-184 611.92,-184 611.92,-190 605.92,-196 599.92,-196"/>
+<text xml:space="preserve" text-anchor="middle" x="560" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">prod_subset_le_top</text>
 </a>
 </g>
 </g>
-<!-- n13&#45;&gt;n0 -->
-<g id="edge11" class="edge">
-<title>n13&#45;&gt;n0</title>
-<path fill="none" stroke="#64748b" d="M573.22,-231.57C561.14,-221.96 546.78,-209.29 536,-196 524.47,-181.78 530.7,-170.91 516,-160 485.48,-137.35 382.56,-120.94 320.24,-112.79"/>
-<polygon fill="#64748b" stroke="#64748b" points="320.86,-110.4 313.61,-111.94 320.24,-115.26 320.86,-110.4"/>
-</g>
-<!-- n13&#45;&gt;n3 -->
-<g id="edge12" class="edge">
-<title>n13&#45;&gt;n3</title>
-<path fill="none" stroke="#64748b" d="M673.52,-231.52C715.68,-221.63 768.89,-208.72 816,-196 816.17,-195.95 816.35,-195.91 816.52,-195.86"/>
-<polygon fill="#64748b" stroke="#64748b" points="816.99,-198.27 823.08,-194.04 815.68,-193.55 816.99,-198.27"/>
-</g>
-<!-- n13&#45;&gt;n4 -->
+<!-- n13&#45;&gt;n9 -->
 <g id="edge13" class="edge">
-<title>n13&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" d="M631.97,-231.52C651.07,-221.97 674.86,-210.07 694.97,-200.01"/>
-<polygon fill="#64748b" stroke="#64748b" points="695.96,-202.26 701.13,-196.94 693.77,-197.88 695.96,-202.26"/>
-</g>
-<!-- n13&#45;&gt;n5 -->
-<g id="edge14" class="edge">
-<title>n13&#45;&gt;n5</title>
-<path fill="none" stroke="#64748b" d="M517.08,-239.98C436.18,-230.47 307.57,-214.36 197,-196 196.91,-195.99 196.82,-195.97 196.74,-195.96"/>
-<polygon fill="#64748b" stroke="#64748b" points="197.22,-193.55 189.9,-194.78 196.39,-198.38 197.22,-193.55"/>
-</g>
-<!-- n13&#45;&gt;n6 -->
-<g id="edge15" class="edge">
-<title>n13&#45;&gt;n6</title>
-<path fill="none" stroke="#64748b" d="M516.96,-232.41C467.63,-222.11 403.1,-208.5 346,-196 345.51,-195.89 345.02,-195.79 344.53,-195.68"/>
-<polygon fill="#64748b" stroke="#64748b" points="345.28,-193.33 337.91,-194.22 344.22,-198.12 345.28,-193.33"/>
-</g>
-<!-- n13&#45;&gt;n10 -->
-<g id="edge16" class="edge">
-<title>n13&#45;&gt;n10</title>
-<path fill="none" stroke="#64748b" d="M676.94,-237.52C744.53,-227.51 843.83,-212.12 930,-196 936.74,-194.74 943.79,-193.34 950.78,-191.9"/>
-<polygon fill="#64748b" stroke="#64748b" points="951.1,-194.34 957.45,-190.51 950.1,-189.54 951.1,-194.34"/>
-</g>
-<!-- n13&#45;&gt;n11 -->
-<g id="edge17" class="edge">
-<title>n13&#45;&gt;n11</title>
-<path fill="none" stroke="#64748b" d="M555.54,-231.52C532.58,-221.83 503.9,-209.74 479.85,-199.6"/>
-<polygon fill="#64748b" stroke="#64748b" points="481.02,-197.43 473.61,-196.97 479.11,-201.95 481.02,-197.43"/>
-</g>
-<!-- n13&#45;&gt;n12 -->
-<g id="edge18" class="edge">
-<title>n13&#45;&gt;n12</title>
-<path fill="none" stroke="#64748b" d="M597,-231.7C597,-223.47 597,-213.48 597,-204.42"/>
-<polygon fill="#64748b" stroke="#64748b" points="599.45,-204.62 597,-197.62 594.55,-204.62 599.45,-204.62"/>
+<title>n13&#45;&gt;n9</title>
+<path fill="none" stroke="#64748b" d="M582.49,-159.7C594.42,-150.53 609.2,-139.16 621.98,-129.33"/>
+<polygon fill="#64748b" stroke="#64748b" points="623.19,-131.48 627.25,-125.27 620.21,-127.6 623.19,-131.48"/>
 </g>
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/Vocabulary/SVD.lean:108" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/SVD.lean:108" target="_blank">
-<path fill="#d6e9ff" stroke="#3b82f6" d="M1160.8,-124C1160.8,-124 1103.2,-124 1103.2,-124 1097.2,-124 1091.2,-118 1091.2,-112 1091.2,-112 1091.2,-100 1091.2,-100 1091.2,-94 1097.2,-88 1103.2,-88 1103.2,-88 1160.8,-88 1160.8,-88 1166.8,-88 1172.8,-94 1172.8,-100 1172.8,-100 1172.8,-112 1172.8,-112 1172.8,-118 1166.8,-124 1160.8,-124"/>
-<text xml:space="preserve" text-anchor="middle" x="1132" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues</text>
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/KyFan.lean#L994" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/KyFan.lean:994" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M608.71,-268C608.71,-268 473.29,-268 473.29,-268 467.29,-268 461.29,-262 461.29,-256 461.29,-256 461.29,-244 461.29,-244 461.29,-238 467.29,-232 473.29,-232 473.29,-232 608.71,-232 608.71,-232 614.71,-232 620.71,-238 620.71,-244 620.71,-244 620.71,-256 620.71,-256 620.71,-262 614.71,-268 608.71,-268"/>
+<text xml:space="preserve" text-anchor="middle" x="541" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">ky_fan_singular_values_product</text>
 </a>
 </g>
+</g>
+<!-- n14&#45;&gt;n0 -->
+<g id="edge14" class="edge">
+<title>n14&#45;&gt;n0</title>
+<path fill="none" stroke="#64748b" d="M461.07,-234C434.71,-226.06 406.63,-214.06 385,-196 370.95,-184.27 377.61,-173.26 365,-160 353.27,-147.66 338.07,-137 323.78,-128.55"/>
+<polygon fill="#64748b" stroke="#64748b" points="325.02,-126.44 317.72,-125.08 322.58,-130.69 325.02,-126.44"/>
+</g>
+<!-- n14&#45;&gt;n3 -->
+<g id="edge15" class="edge">
+<title>n14&#45;&gt;n3</title>
+<path fill="none" stroke="#64748b" d="M516.27,-231.52C503.18,-222.26 486.97,-210.8 473.04,-200.95"/>
+<polygon fill="#64748b" stroke="#64748b" points="474.78,-199.18 467.65,-197.13 471.95,-203.18 474.78,-199.18"/>
+</g>
+<!-- n14&#45;&gt;n4 -->
+<g id="edge16" class="edge">
+<title>n14&#45;&gt;n4</title>
+<path fill="none" stroke="#64748b" d="M580.71,-231.52C602.61,-221.88 629.94,-209.84 652.91,-199.73"/>
+<polygon fill="#64748b" stroke="#64748b" points="653.71,-202.05 659.13,-196.99 651.74,-197.57 653.71,-202.05"/>
+</g>
+<!-- n14&#45;&gt;n5 -->
+<g id="edge17" class="edge">
+<title>n14&#45;&gt;n5</title>
+<path fill="none" stroke="#64748b" d="M475.81,-231.52C438.46,-221.5 391.48,-208.9 352.91,-198.55"/>
+<polygon fill="#64748b" stroke="#64748b" points="353.67,-196.22 346.27,-196.77 352.4,-200.95 353.67,-196.22"/>
+</g>
+<!-- n14&#45;&gt;n6 -->
+<g id="edge18" class="edge">
+<title>n14&#45;&gt;n6</title>
+<path fill="none" stroke="#64748b" d="M461.01,-238.45C392.62,-229.04 291.44,-214.19 194.85,-195.91"/>
+<polygon fill="#64748b" stroke="#64748b" points="195.54,-193.55 188.2,-194.64 194.62,-198.36 195.54,-193.55"/>
+</g>
+<!-- n14&#45;&gt;n11 -->
+<g id="edge19" class="edge">
+<title>n14&#45;&gt;n11</title>
+<path fill="none" stroke="#64748b" d="M620.91,-246.17C730.64,-241.22 933.75,-228.25 1104,-196 1104.27,-195.95 1104.55,-195.9 1104.83,-195.84"/>
+<polygon fill="#64748b" stroke="#64748b" points="1105.13,-198.28 1111.46,-194.43 1104.1,-193.49 1105.13,-198.28"/>
+</g>
+<!-- n14&#45;&gt;n12 -->
+<g id="edge20" class="edge">
+<title>n14&#45;&gt;n12</title>
+<path fill="none" stroke="#64748b" d="M621.09,-231.7C669.46,-221.25 731.06,-207.94 780.24,-197.31"/>
+<polygon fill="#64748b" stroke="#64748b" points="780.54,-199.76 786.86,-195.88 779.5,-194.97 780.54,-199.76"/>
+</g>
+<!-- n14&#45;&gt;n13 -->
+<g id="edge21" class="edge">
+<title>n14&#45;&gt;n13</title>
+<path fill="none" stroke="#64748b" d="M545.7,-231.7C547.95,-223.39 550.7,-213.28 553.18,-204.14"/>
+<polygon fill="#64748b" stroke="#64748b" points="555.49,-204.96 554.96,-197.57 550.76,-203.68 555.49,-204.96"/>
 </g>
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/SvdSortedExists.lean:13" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SvdSortedExists.lean:13" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M1181.02,-196C1181.02,-196 1108.98,-196 1108.98,-196 1102.98,-196 1096.98,-190 1096.98,-184 1096.98,-184 1096.98,-172 1096.98,-172 1096.98,-166 1102.98,-160 1108.98,-160 1108.98,-160 1181.02,-160 1181.02,-160 1187.02,-160 1193.02,-166 1193.02,-172 1193.02,-172 1193.02,-184 1193.02,-184 1193.02,-190 1187.02,-196 1181.02,-196"/>
-<text xml:space="preserve" text-anchor="middle" x="1145" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">svd_sorted_exists</text>
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/SVD.lean#L108" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/SVD.lean:108" target="_blank">
+<path fill="#d6e9ff" stroke="#3b82f6" d="M829.8,-124C829.8,-124 772.2,-124 772.2,-124 766.2,-124 760.2,-118 760.2,-112 760.2,-112 760.2,-100 760.2,-100 760.2,-94 766.2,-88 772.2,-88 772.2,-88 829.8,-88 829.8,-88 835.8,-88 841.8,-94 841.8,-100 841.8,-100 841.8,-112 841.8,-112 841.8,-118 835.8,-124 829.8,-124"/>
+<text xml:space="preserve" text-anchor="middle" x="801" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues</text>
 </a>
 </g>
-</g>
-<!-- n15&#45;&gt;n1 -->
-<g id="edge19" class="edge">
-<title>n15&#45;&gt;n1</title>
-<path fill="none" stroke="#64748b" d="M1161.11,-159.67C1175.92,-141.53 1193.9,-112.36 1182,-88 1174.85,-73.36 1161.49,-61.59 1148.49,-52.89"/>
-<polygon fill="#64748b" stroke="#64748b" points="1149.85,-50.86 1142.62,-49.19 1147.23,-55 1149.85,-50.86"/>
-</g>
-<!-- n15&#45;&gt;n2 -->
-<g id="edge21" class="edge">
-<title>n15&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" d="M1119.27,-159.52C1105.65,-150.26 1088.79,-138.8 1074.3,-128.95"/>
-<polygon fill="#64748b" stroke="#64748b" points="1075.82,-127.02 1068.65,-125.11 1073.06,-131.07 1075.82,-127.02"/>
-</g>
-<!-- n15&#45;&gt;n14 -->
-<g id="edge20" class="edge">
-<title>n15&#45;&gt;n14</title>
-<path fill="none" stroke="#64748b" d="M1141.79,-159.7C1140.26,-151.47 1138.4,-141.48 1136.72,-132.42"/>
-<polygon fill="#64748b" stroke="#64748b" points="1139.14,-132.03 1135.45,-125.59 1134.32,-132.92 1139.14,-132.03"/>
 </g>
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<g id="a_node17"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean:663" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean:663" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" d="M1201.1,-268C1201.1,-268 1082.9,-268 1082.9,-268 1076.9,-268 1070.9,-262 1070.9,-256 1070.9,-256 1070.9,-244 1070.9,-244 1070.9,-238 1076.9,-232 1082.9,-232 1082.9,-232 1201.1,-232 1201.1,-232 1207.1,-232 1213.1,-238 1213.1,-244 1213.1,-244 1213.1,-256 1213.1,-256 1213.1,-262 1207.1,-268 1201.1,-268"/>
-<text xml:space="preserve" text-anchor="middle" x="1142" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">svd_singular_values_unique</text>
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SvdSortedExists.lean#L13" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SvdSortedExists.lean:13" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M1083.02,-196C1083.02,-196 1010.98,-196 1010.98,-196 1004.98,-196 998.98,-190 998.98,-184 998.98,-184 998.98,-172 998.98,-172 998.98,-166 1004.98,-160 1010.98,-160 1010.98,-160 1083.02,-160 1083.02,-160 1089.02,-160 1095.02,-166 1095.02,-172 1095.02,-172 1095.02,-184 1095.02,-184 1095.02,-190 1089.02,-196 1083.02,-196"/>
+<text xml:space="preserve" text-anchor="middle" x="1047" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">svd_sorted_exists</text>
 </a>
 </g>
 </g>
 <!-- n16&#45;&gt;n1 -->
 <g id="edge22" class="edge">
 <title>n16&#45;&gt;n1</title>
-<path fill="none" stroke="#64748b" d="M1170.89,-231.5C1182.88,-222.53 1195.49,-210.44 1202,-196 1208.58,-181.41 1203.43,-175.94 1202,-160 1199.1,-127.61 1206.47,-115.43 1189,-88 1179.21,-72.63 1163.21,-60.42 1148.5,-51.61"/>
-<polygon fill="#64748b" stroke="#64748b" points="1150.02,-49.66 1142.73,-48.31 1147.59,-53.91 1150.02,-49.66"/>
+<path fill="none" stroke="#64748b" d="M998.73,-163.19C994.11,-162.04 989.48,-160.95 985,-160 882.09,-138.05 837.36,-184.12 751,-124 735.98,-113.54 745.7,-98.91 731,-88 698.11,-63.59 581.12,-46.42 521.49,-39.04"/>
+<polygon fill="#64748b" stroke="#64748b" points="521.87,-36.62 514.63,-38.21 521.28,-41.49 521.87,-36.62"/>
+</g>
+<!-- n16&#45;&gt;n2 -->
+<g id="edge24" class="edge">
+<title>n16&#45;&gt;n2</title>
+<path fill="none" stroke="#64748b" d="M998.6,-166.02C987.6,-163.79 975.93,-161.63 965,-160 791.08,-134.11 743,-160.56 571,-124 567.62,-123.28 564.15,-122.41 560.69,-121.44"/>
+<polygon fill="#64748b" stroke="#64748b" points="561.55,-119.14 554.14,-119.46 560.14,-123.83 561.55,-119.14"/>
+</g>
+<!-- n16&#45;&gt;n15 -->
+<g id="edge23" class="edge">
+<title>n16&#45;&gt;n15</title>
+<path fill="none" stroke="#64748b" d="M998.6,-163.74C951.27,-150.75 882.58,-131.79 856,-124 854.03,-123.42 852.02,-122.83 849.99,-122.22"/>
+<polygon fill="#64748b" stroke="#64748b" points="850.96,-119.96 843.56,-120.28 849.55,-124.65 850.96,-119.96"/>
 </g>
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<g id="a_node18"><a xlink:href="vscode://vscode-remote/wsl+Ubuntu/home/ai4stat/statlib/Statlib/HighDim/MatrixAnalysis/Weyl.lean:21" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/Weyl.lean:21" target="_blank">
-<path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M967.37,-340C967.37,-340 868.63,-340 868.63,-340 862.63,-340 856.63,-334 856.63,-328 856.63,-328 856.63,-316 856.63,-316 856.63,-310 862.63,-304 868.63,-304 868.63,-304 967.37,-304 967.37,-304 973.37,-304 979.37,-310 979.37,-316 979.37,-316 979.37,-328 979.37,-328 979.37,-334 973.37,-340 967.37,-340"/>
-<text xml:space="preserve" text-anchor="middle" x="918" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">weyl_product_inequality</text>
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean#L663" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean:663" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" d="M146.1,-268C146.1,-268 27.9,-268 27.9,-268 21.9,-268 15.9,-262 15.9,-256 15.9,-256 15.9,-244 15.9,-244 15.9,-238 21.9,-232 27.9,-232 27.9,-232 146.1,-232 146.1,-232 152.1,-232 158.1,-238 158.1,-244 158.1,-244 158.1,-256 158.1,-256 158.1,-262 152.1,-268 146.1,-268"/>
+<text xml:space="preserve" text-anchor="middle" x="87" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">svd_singular_values_unique</text>
 </a>
 </g>
 </g>
-<!-- n17&#45;&gt;n0 -->
-<g id="edge23" class="edge">
-<title>n17&#45;&gt;n0</title>
-<path fill="none" stroke="#64748b" d="M855.31,-320.65C737.02,-318.96 473.29,-310.3 256,-268 151.28,-247.61 90.12,-282.01 27,-196 -23.81,-126.76 136.04,-111.29 221.22,-107.9"/>
-<polygon fill="#64748b" stroke="#64748b" points="221.3,-110.35 228.21,-107.65 221.12,-105.45 221.3,-110.35"/>
-</g>
-<!-- n17&#45;&gt;n2 -->
-<g id="edge26" class="edge">
-<title>n17&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" d="M945.07,-302.71C984.62,-275.33 1054.92,-223.94 1068,-196 1077.82,-175.02 1068.39,-149.51 1058.24,-131.18"/>
-<polygon fill="#64748b" stroke="#64748b" points="1060.62,-130.4 1054.97,-125.6 1056.4,-132.88 1060.62,-130.4"/>
-</g>
-<!-- n17&#45;&gt;n3 -->
-<g id="edge30" class="edge">
-<title>n17&#45;&gt;n3</title>
-<path fill="none" stroke="#64748b" d="M912.21,-302.73C904.26,-277.64 889.93,-232.43 880.97,-204.16"/>
-<polygon fill="#64748b" stroke="#64748b" points="883.39,-203.69 878.94,-197.76 878.72,-205.17 883.39,-203.69"/>
-</g>
-<!-- n17&#45;&gt;n5 -->
-<g id="edge29" class="edge">
-<title>n17&#45;&gt;n5</title>
-<path fill="none" stroke="#64748b" d="M855.42,-318.89C756.21,-314.6 557.15,-302.18 392,-268 311.07,-251.25 220.41,-220.05 164.77,-199.4"/>
-<polygon fill="#64748b" stroke="#64748b" points="165.65,-197.11 158.24,-196.96 163.94,-201.71 165.65,-197.11"/>
-</g>
-<!-- n17&#45;&gt;n6 -->
-<g id="edge32" class="edge">
-<title>n17&#45;&gt;n6</title>
-<path fill="none" stroke="#64748b" d="M855.35,-317.4C774.21,-311.73 628.84,-298.07 508,-268 439.52,-250.96 363.71,-220.28 316.7,-199.78"/>
-<polygon fill="#64748b" stroke="#64748b" points="317.91,-197.63 310.51,-197.06 315.94,-202.12 317.91,-197.63"/>
-</g>
-<!-- n17&#45;&gt;n8 -->
-<g id="edge31" class="edge">
-<title>n17&#45;&gt;n8</title>
-<path fill="none" stroke="#64748b" d="M926.88,-302.65C941.4,-269.67 965.26,-200.1 930,-160 890.25,-114.79 725.5,-133.08 651.18,-123.78"/>
-<polygon fill="#64748b" stroke="#64748b" points="651.78,-121.39 644.5,-122.79 651.07,-126.24 651.78,-121.39"/>
-</g>
-<!-- n17&#45;&gt;n10 -->
+<!-- n17&#45;&gt;n1 -->
 <g id="edge25" class="edge">
-<title>n17&#45;&gt;n10</title>
-<path fill="none" stroke="#64748b" d="M929.71,-302.73C945.93,-277.42 975.26,-231.65 993.34,-203.43"/>
-<polygon fill="#64748b" stroke="#64748b" points="995.37,-204.8 997.09,-197.59 991.25,-202.16 995.37,-204.8"/>
+<title>n17&#45;&gt;n1</title>
+<path fill="none" stroke="#64748b" d="M63.72,-231.52C42.3,-213.26 16.22,-183.99 33,-160 81.78,-90.23 352.1,-51.14 450.32,-39.08"/>
+<polygon fill="#64748b" stroke="#64748b" points="450.57,-41.52 457.23,-38.24 449.98,-36.65 450.57,-41.52"/>
 </g>
-<!-- n17&#45;&gt;n13 -->
-<g id="edge24" class="edge">
-<title>n17&#45;&gt;n13</title>
-<path fill="none" stroke="#64748b" d="M855.35,-307.34C806.93,-296.78 739.3,-282.03 685.38,-270.27"/>
-<polygon fill="#64748b" stroke="#64748b" points="686.03,-267.91 678.66,-268.81 684.98,-272.69 686.03,-267.91"/>
+<!-- n18 -->
+<g id="node19" class="node">
+<title>n18</title>
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/Weyl.lean#L21" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/Weyl.lean:21" target="_blank">
+<path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M540.37,-340C540.37,-340 441.63,-340 441.63,-340 435.63,-340 429.63,-334 429.63,-328 429.63,-328 429.63,-316 429.63,-316 429.63,-310 435.63,-304 441.63,-304 441.63,-304 540.37,-304 540.37,-304 546.37,-304 552.37,-310 552.37,-316 552.37,-316 552.37,-328 552.37,-328 552.37,-334 546.37,-340 540.37,-340"/>
+<text xml:space="preserve" text-anchor="middle" x="491" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">weyl_product_inequality</text>
+</a>
 </g>
-<!-- n17&#45;&gt;n15 -->
-<g id="edge27" class="edge">
-<title>n17&#45;&gt;n15</title>
-<path fill="none" stroke="#64748b" d="M976.09,-302.51C996.73,-294.11 1019.23,-282.71 1037,-268 1052.01,-255.58 1047.96,-245.51 1062,-232 1074.38,-220.09 1089.83,-209.36 1104.03,-200.73"/>
-<polygon fill="#64748b" stroke="#64748b" points="1105.25,-202.85 1110.02,-197.18 1102.75,-198.64 1105.25,-202.85"/>
 </g>
-<!-- n17&#45;&gt;n16 -->
+<!-- n18&#45;&gt;n0 -->
+<g id="edge26" class="edge">
+<title>n18&#45;&gt;n0</title>
+<path fill="none" stroke="#64748b" d="M428.5,-309.49C381.19,-300.12 314.87,-285.6 258,-268 216.45,-255.14 208.09,-246.26 167,-232 114.4,-213.74 80.24,-240.67 47,-196 -1.92,-130.25 148.83,-113.08 230.76,-108.59"/>
+<polygon fill="#64748b" stroke="#64748b" points="230.57,-111.05 237.44,-108.25 230.32,-106.16 230.57,-111.05"/>
+</g>
+<!-- n18&#45;&gt;n2 -->
+<g id="edge29" class="edge">
+<title>n18&#45;&gt;n2</title>
+<path fill="none" stroke="#64748b" d="M553.69,-313.28C667.74,-297.81 901.86,-259 950,-196 959.71,-183.29 960.77,-171.84 950,-160 893.08,-97.41 653.72,-141.74 571,-124 567.62,-123.28 564.15,-122.4 560.7,-121.42"/>
+<polygon fill="#64748b" stroke="#64748b" points="561.55,-119.12 554.15,-119.45 560.14,-123.81 561.55,-119.12"/>
+</g>
+<!-- n18&#45;&gt;n3 -->
+<g id="edge33" class="edge">
+<title>n18&#45;&gt;n3</title>
+<path fill="none" stroke="#64748b" d="M473.91,-302.83C465.88,-293.21 457,-280.77 452,-268 444.06,-247.72 441.82,-222.99 441.41,-204.74"/>
+<polygon fill="#64748b" stroke="#64748b" points="443.86,-204.85 441.35,-197.87 438.96,-204.89 443.86,-204.85"/>
+</g>
+<!-- n18&#45;&gt;n5 -->
+<g id="edge32" class="edge">
+<title>n18&#45;&gt;n5</title>
+<path fill="none" stroke="#64748b" d="M463.85,-302.73C425.13,-276.67 354.15,-228.9 312.63,-200.96"/>
+<polygon fill="#64748b" stroke="#64748b" points="314.16,-199.04 306.98,-197.16 311.42,-203.1 314.16,-199.04"/>
+</g>
+<!-- n18&#45;&gt;n6 -->
+<g id="edge35" class="edge">
+<title>n18&#45;&gt;n6</title>
+<path fill="none" stroke="#64748b" d="M443.01,-302.58C373.77,-276.01 246.28,-227.08 174.23,-199.43"/>
+<polygon fill="#64748b" stroke="#64748b" points="175.41,-197.26 168,-197.04 173.65,-201.83 175.41,-197.26"/>
+</g>
+<!-- n18&#45;&gt;n9 -->
+<g id="edge34" class="edge">
+<title>n18&#45;&gt;n9</title>
+<path fill="none" stroke="#64748b" d="M553.8,-320.15C627.55,-317.28 752.45,-306.5 852,-268 905.46,-247.32 932.06,-246.6 959,-196 966.52,-181.88 969.41,-172.15 959,-160 926.58,-122.16 791.22,-132.61 729.91,-124.29"/>
+<polygon fill="#64748b" stroke="#64748b" points="730.56,-121.92 723.26,-123.23 729.78,-126.76 730.56,-121.92"/>
+</g>
+<!-- n18&#45;&gt;n11 -->
 <g id="edge28" class="edge">
-<title>n17&#45;&gt;n16</title>
-<path fill="none" stroke="#64748b" d="M977.15,-302.52C1008.33,-292.77 1046.62,-280.81 1078.44,-270.86"/>
-<polygon fill="#64748b" stroke="#64748b" points="1078.98,-273.26 1084.93,-268.83 1077.52,-268.58 1078.98,-273.26"/>
+<title>n18&#45;&gt;n11</title>
+<path fill="none" stroke="#64748b" d="M553.54,-317.85C672.06,-311.35 924.91,-294.77 1008,-268 1054.89,-252.89 1103.24,-222.29 1133.2,-201.22"/>
+<polygon fill="#64748b" stroke="#64748b" points="1134.53,-203.29 1138.81,-197.23 1131.69,-199.3 1134.53,-203.29"/>
+</g>
+<!-- n18&#45;&gt;n14 -->
+<g id="edge27" class="edge">
+<title>n18&#45;&gt;n14</title>
+<path fill="none" stroke="#64748b" d="M504.14,-302.61C510.22,-294.09 517.53,-283.85 524.03,-274.76"/>
+<polygon fill="#64748b" stroke="#64748b" points="525.85,-276.42 527.93,-269.3 521.87,-273.57 525.85,-276.42"/>
+</g>
+<!-- n18&#45;&gt;n16 -->
+<g id="edge30" class="edge">
+<title>n18&#45;&gt;n16</title>
+<path fill="none" stroke="#64748b" d="M553.47,-320.65C669.6,-318.98 913.47,-310.35 985,-268 1009.57,-253.45 1026.78,-224.91 1036.74,-204.06"/>
+<polygon fill="#64748b" stroke="#64748b" points="1038.89,-205.26 1039.57,-197.87 1034.43,-203.22 1038.89,-205.26"/>
+</g>
+<!-- n18&#45;&gt;n17 -->
+<g id="edge31" class="edge">
+<title>n18&#45;&gt;n17</title>
+<path fill="none" stroke="#64748b" d="M428.25,-311.2C363.84,-300.99 260.77,-284.25 172,-268 170.2,-267.67 168.37,-267.33 166.53,-266.99"/>
+<polygon fill="#64748b" stroke="#64748b" points="167.21,-264.62 159.88,-265.73 166.3,-269.44 167.21,-264.62"/>
 </g>
 </g>
 </svg>

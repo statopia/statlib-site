@@ -1,16 +1,16 @@
 # Proof narrative — ancestor_moralize_reachable
 
-Root: **ancestor_moralize_reachable** (theorem) `Statlib/Causal/SCM/Theorems.lean:1390` · topic `Causal`
+Root: **ancestor_moralize_reachable** (theorem) `Statlib/Causal/SCM/Theorems.lean:1391` · topic `Causal`
 Closure: 6 declarations across 4 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 41: parentsIn, mem_parentsIn_iff, DependsOnlyOnParents, …)_
-  ◆ `IsAcyclic` — def · `Statlib/Causal/SCM/Vocabulary.lean:42`  _(also used by 5: acyclic_of_topological_order, acyclic_no_self_ancestor, backdoor_blocks_into_x_of_parents_subset, …)_
-  ◆ `AncestorsOf` — def · `Statlib/Causal/SCM/GFormulaGraph.lean:90`  _(also used by 7: acyclic_no_self_ancestor, ancestors_strictly_below, parent_mem_ancestors, …)_
-  ◆ `moralize` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:60`  _(also used by 4: moralize_adj_iff, parent_edge_moralized, skeleton_edge_moralized, …)_
-  ★ `acyclic_no_self_loop` — theorem · `Statlib/Causal/SCM/Theorems.lean:64`
-★ `ancestor_moralize_reachable` — theorem · `Statlib/Causal/SCM/Theorems.lean:1390` **← headline**
+  ◆ `ParentMap` — abbrev · `Statlib/Causal/SCM/Vocabulary.lean:36`  _(also used by 99: chainPA, gBarXZ, branchPA, …)_
+  ◆ `IsAcyclic` — def · `Statlib/Causal/SCM/Vocabulary.lean:42`  _(also used by 9: acyclic_chainPA, proper_ancestor_excludes_self, acyclic_paConfV, …)_
+  ◆ `AncestorsOf` — def · `Statlib/Causal/SCM/GFormulaGraph.lean:90`  _(also used by 10: proper_ancestor_excludes_self, ancestorClosure, acyclic_no_self_ancestor, …)_
+  ◆ `moralize` — def · `Statlib/Causal/SCM/MoralizedGraph.lean:60`  _(also used by 7: ancestralDAGJoint_moralSeparated_fiber_mass, obsDAGJoint_globalMarkov, moralize_adj_iff, …)_
+  ★ `acyclic_no_self_loop` — theorem · `Statlib/Causal/SCM/Theorems.lean:65`  _(also used by 1: dseparated_to_ancestralMoral_separated)_
+★ `ancestor_moralize_reachable` — theorem · `Statlib/Causal/SCM/Theorems.lean:1391` **← headline**
 
 ## Dependency diagram
 

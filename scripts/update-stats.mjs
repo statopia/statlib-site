@@ -9,6 +9,7 @@ const siteRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const sourceRoot = resolve(process.argv.find((arg) => !arg.startsWith("--") && arg !== process.argv[0] && arg !== process.argv[1]) ?? join(siteRoot, "../statlib"));
 const check = process.argv.includes("--check");
 const outputPath = join(siteRoot, "src/data/statlib-stats.json");
+const treePath = join(siteRoot, "src/data/tree.ts");
 const modifiers = "private|protected|local|noncomputable|unsafe";
 const declaration = new RegExp(
   `^\\s*(?:@\\[[^\\]\\n]*\\]\\s*)*((?:(?:${modifiers})\\s+)*)(theorem|lemma)(?=\\s|$)`,
@@ -45,6 +46,18 @@ function* leanFiles(directory) {
   }
 }
 
+function libraryTree(directory, name = "Statlib") {
+  const children = readdirSync(directory, { withFileTypes: true })
+    .filter((entry) => !entry.name.startsWith("_") &&
+      (entry.isDirectory() || entry.name.endsWith(".lean")))
+    .sort((a, b) => Number(b.isDirectory()) - Number(a.isDirectory()) ||
+      a.name.localeCompare(b.name, "en"))
+    .map((entry) => entry.isDirectory()
+      ? libraryTree(join(directory, entry.name), entry.name)
+      : { name: entry.name, dir: false });
+  return { name, dir: true, children };
+}
+
 const sourceCommit = execFileSync("git", ["-C", sourceRoot, "rev-parse", "HEAD"], { encoding: "utf8" }).trim();
 const dirty = execFileSync("git", ["-C", sourceRoot, "status", "--porcelain", "--", "Statlib"], { encoding: "utf8" }).trim();
 if (dirty) throw new Error("Statlib/ has uncommitted changes; commit the source before refreshing site statistics");
@@ -69,9 +82,16 @@ const snapshot = {
   supportingLemmas: counts.publicLemmas + counts.privateLemmas + counts.privateTheorems,
 };
 const output = JSON.stringify(snapshot, null, 2) + "\n";
-if (check) {
-  if (readFileSync(outputPath, "utf8") !== output) throw new Error("Site statistics are stale; run npm run stats:refresh");
-} else {
-  writeFileSync(outputPath, output);
+const treeOutput = `// GENERATED from statlib commit ${sourceCommit}; excludes underscore-prefixed scratch directories.
+export interface TreeNode { name: string; dir?: boolean; children?: TreeNode[]; }
+
+export const libraryTree: TreeNode = ${JSON.stringify(libraryTree(join(sourceRoot, "Statlib")), null, 2)};
+`;
+for (const [path, content] of [[outputPath, output], [treePath, treeOutput]]) {
+  if (check) {
+    if (readFileSync(path, "utf8") !== content) throw new Error(`Site snapshot is stale: ${path}; run npm run stats:refresh`);
+  } else {
+    writeFileSync(path, content);
+  }
 }
 console.log(snapshot);

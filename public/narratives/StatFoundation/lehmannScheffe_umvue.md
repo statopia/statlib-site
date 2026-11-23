@@ -7,10 +7,10 @@ Reading order (foundations first, headline last):
 
   ◆ `ParametricFamily` — abbrev · `Statlib/StatFoundation/Statistics/Sufficiency/Basic.lean:52`
   ◆ `IsSufficient` — def · `Statlib/StatFoundation/Statistics/Sufficiency/Basic.lean:64`
-  ◆ `IsComplete` — def · `Statlib/StatFoundation/Statistics/Sufficiency/Basic.lean:57`
+  ◆ `IsComplete` — def · `Statlib/StatFoundation/Statistics/Sufficiency/Basic.lean:57`  _(also used by 1: exists_lipschitz_projection_closed_convex)_
   ◆ `IsUnbiased` — def · `Statlib/StatFoundation/Statistics/Sufficiency/Basic.lean:74`
   ★ `condExp_eq_of_sufficient` — theorem · `Statlib/StatFoundation/Statistics/Sufficiency/LehmannScheffe/CondExp.lean:17`
-  ★ `condExp_reduces_mse` — theorem · `Statlib/StatFoundation/Statistics/Sufficiency/LehmannScheffe/MSE.lean:19`
+  ★ `condExp_reduces_mse` — theorem · `Statlib/StatFoundation/Statistics/Sufficiency/LehmannScheffe/MSE.lean:19`  _(also used by 1: sampleCovariance_support_69)_
   ★ `ae_eq_of_complete_unbiased` — theorem · `Statlib/StatFoundation/Statistics/Sufficiency/LehmannScheffe/CompleteUnique.lean:15`
 ★ `lehmannScheffe_umvue` — theorem · `Statlib/StatFoundation/Statistics/Sufficiency/LehmannScheffe/UMVUE.lean:28` **← headline**
 

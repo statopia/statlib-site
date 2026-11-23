@@ -5,7 +5,7 @@ Closure: 2 declarations across 1 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  ◆ `stieltjesTransform` — noncomputable def · `Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean:48`  _(also used by 7: stieltjesTransform_asymptotic, stieltjesTransform_moment_expansion, stieltjesTransform_inversion_weak, …)_
+  ◆ `stieltjesTransform` — noncomputable def · `Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean:48`  _(also used by 30: sampleCovariance_support_47, normalizedLOO_mean_bias, row0_trace_identity, …)_
 ◆ `SatisfiesSelfConsistentEquation` — def · `Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean:88` **← headline**
 
 ## Dependency diagram
