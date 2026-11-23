@@ -146,7 +146,7 @@ export const topics = [
 
 > 只想改首页统计数字或精选哪几张图、不动产物 → 只改 `src/data/graph.ts` 即可。
 
-> 注：图里每个节点的链接是 `vscode://` 本地编辑器链接（对维护者有用，访客点了无效），属正常现象。
+> 图中节点链接到 GitHub 上对应版本的 Lean 源码和行号；`public/narratives/source.json` 记录该图谱对应的 statlib commit。更新图谱时保持这些链接与源码版本一致。
 
 ---
 

@@ -21,7 +21,7 @@ npm run preview  # serve the built site locally
 | Site name, tagline, links, hero stats | `src/data/site.ts` and `src/data/statlib-stats.json` |
 | Library catalog (the /library content) | `src/data/theorems.ts` |
 | Knowledge-graph page config (the /graph content) | `src/data/graph.ts` |
-| Knowledge-graph artifact (98 SVGs + narratives) | `public/narratives/` |
+| Knowledge-graph artifact (SVGs + narratives + source provenance) | `public/narratives/` |
 | Pages (one file = one route)           | `src/pages/*.astro` |
 | Shared shell (nav, footer, meta)       | `src/layouts/Layout.astro` |
 | Reusable pieces                        | `src/components/*.astro` |
