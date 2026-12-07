@@ -125,9 +125,9 @@ Reading order (foundations first, headline last):
       ★ `spectralAux0069` — private theorem · `Statlib/RandomMatrix/Wigner/FurediKomlos.lean:4062`
     ★ `bounded_trace_moment_estimate` — private theorem · `Statlib/RandomMatrix/Wigner/FurediKomlos.lean:4243`  _(also used by 1: exists_trace_even_moment_le)_
             ◆ `upperCoordinates` — private def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:17`  _(also used by 3: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, block_diagonalized_charpoly)_
-            ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:24`  _(also used by 8: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
-          ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/GUE.lean:28`  _(also used by 5: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
-      ◆ `eigenvalues` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:32`  _(also used by 100: trace_pow_eq_sum_of_charpoly_factorization, realification_charpoly, realification_eigenvalues_double, …)_
+            ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:24`  _(also used by 15: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
+          ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/GUE.lean:28`  _(also used by 7: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
+      ◆ `eigenvalues` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:32`  _(also used by 113: trace_pow_eq_sum_of_charpoly_factorization, realification_charpoly, realification_eigenvalues_double, …)_
         · `trace_pow_mul_comm` — lemma · `Statlib/HighDim/MatrixAnalysis/LiebThirring.lean:183`  _(also used by 3: sandwich_trace_pow, cfc_sqrt_sandwich_trace_pow, integer_lieb_thirring_of_diagonal_left_kernel)_
       ★ `spectralAux0100` — private theorem · `Statlib/RandomMatrix/Wigner/FurediKomlos.lean:5439`
     ★ `spectralAux0052` — private theorem · `Statlib/RandomMatrix/Wigner/FurediKomlos.lean:5507`
@@ -182,11 +182,11 @@ Reading order (foundations first, headline last):
           ★ `shared_edge_walk_pair_count_le` — private theorem · `Statlib/RandomMatrix/Wigner.lean:10208`
         ★ `wigner_moment_variance_bound_high_order` — private theorem · `Statlib/RandomMatrix/Wigner.lean:10392`
       ★ `wigner_moment_variance_uniform_aux` — private theorem · `Statlib/RandomMatrix/Wigner.lean:10767`  _(also used by 1: wigner_empirical_moment_variance_le)_
-        · `meas_ge_le_ofReal_integral_div` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:26`  _(also used by 1: gaussian_quadraticForm_fourth_moment_and_tail)_
+        · `meas_ge_le_ofReal_integral_div` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:26`  _(also used by 2: gaussian_quadraticForm_fourth_moment_and_tail, independent_hilbert_exponential_tail)_
       ★ `ae_moments_tendsto_of_variance_bound` — private theorem · `Statlib/RandomMatrix/Wigner.lean:11091`
       ★ `integrable_pow_wigner_empiricalMeasure` — private theorem · `Statlib/RandomMatrix/Wigner.lean:11245`
         · `measReal_ge_le_integral_div` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:10`
-        · `integral_eq_lintegral_toReal_of_nonneg` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:56`  _(also used by 4: kernel_density_l1_error_concentration, integratedSquaredError_eq_norm_toLp_sub_sq, klDiv_conditional_pi_chain_step_3, …)_
+        · `integral_eq_lintegral_toReal_of_nonneg` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:56`  _(also used by 5: kernel_density_l1_error_concentration, integratedSquaredError_eq_norm_toLp_sub_sq, klDiv_conditional_pi_chain_step_3, …)_
         ★ `semicircle_eq_of_moments` — theorem · `Statlib/RandomMatrix/Wigner.lean:11280`
       ★ `tendsto_semicircle_of_moments` — theorem · `Statlib/RandomMatrix/Wigner.lean:11562`
     ★ `wigner_semicircle_convergence` — theorem · `Statlib/RandomMatrix/Wigner.lean:12120`  _(also used by 2: ae_tendsto_base_topEigenvalue, ae_wigner_bulk_norm_and_gaussian_norm_limits)_

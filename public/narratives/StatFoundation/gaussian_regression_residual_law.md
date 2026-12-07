@@ -11,7 +11,7 @@ Reading order (foundations first, headline last):
   ◆ `gaussianVecMeasure` — private def · `Statlib/StatFoundation/RandomVariable/Gaussian/Regression.lean:17`
   ★ `gaussian_regression_residual_law_step_3` — private theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Regression.lean:30`
     ◆ `standardReal` — abbrev · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33`  _(also used by 114: single_square_law, wald_statistic_asymptotic_chisq1, score_statistic_asymptotic_chisq1, …)_
-  ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 125: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, sum_sq_standardPi_chisq_d, …)_
+  ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 126: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, sum_sq_standardPi_chisq_d, …)_
   ◆ `canonicalGaussianVector` — noncomputable def · `Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:408`  _(also used by 16: gaussianMax_lowerTail_of_positiveCorrelation_sum_step_4, stein_standardPi_moments, stein_canonical_covariance_moments, …)_
       · `star_dot_mulVec_adjoint'` — private lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:412`
     · `canonicalGaussianVector_linearCombination` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:422`  _(also used by 4: stein_standardPi_moments, stein_canonical_covariance_moments, stein_covariance_root_identity, …)_
@@ -19,7 +19,7 @@ Reading order (foundations first, headline last):
         · `standardReal_const_mul_gaussian` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:389`  _(also used by 7: gaussianMax_deviation_diagonal, gaussianMax_density_anticoncentration_diagonal, steinIdentity_1D_gaussianReal, …)_
       · `standardPi_projection_gaussian_one` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:397`
       · `standardPi_projection_gaussian_step` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:438`
-    ★ `standardPi_projection_gaussian` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513`  _(also used by 9: gaussianVector_max_deviation_le_exp, stein_standardPi_moments, statopia_math_node_1856637669_501c2fcb, …)_
+    ★ `standardPi_projection_gaussian` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513`  _(also used by 10: gaussian_krr_empirical_prediction_risk, gaussianVector_max_deviation_le_exp, stein_standardPi_moments, …)_
     · `canonicalGaussianVector_quadratic` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:441`  _(also used by 1: gaussianVector_rectangle_increment_le)_
   · `canonicalGaussianVector_isCenteredGaussianVector` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:466`  _(also used by 11: gaussianMax_lowerTail_of_positiveCorrelation_sum_step_4, stein_standardPi_moments, Statlib.StatFoundation.RandomVariable.Gaussian.gaussian_stein_integration_by_parts, …)_
     ◆ `finiteCoordinateVector` — noncomputable abbrev · `Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:25`  _(also used by 45: tendstoInDistribution_debiasedLasso_scaledCenteredFiniteCoordinate_of_linearScore_and_l1_rowApprox_real, tendstoInDistribution_debiasedLasso_scaledCenteredFiniteCoordinate_of_scoreVector_and_l1_rowApprox_real, tendstoInDistribution_studentizedDebiasedLasso_coordinate_of_scoreVector_l1_rowApprox_and_se_real, …)_

@@ -8,7 +8,7 @@ Reading order (foundations first, headline last):
     ★ `klDiv_conditional_pi_chain_step_1` — private theorem · `Statlib/StatFoundation/InformationTheory/KullbackLeibler/ChainRule.lean:13`
     ★ `rnDeriv_compProd` — theorem · `Statlib/StatFoundation/MeasureTheory/Kernel/RadonNikodym.lean:9`
     ★ `klDiv_conditional_pi_chain_step_2` — private theorem · `Statlib/StatFoundation/InformationTheory/KullbackLeibler/ChainRule.lean:117`
-        · `integral_eq_lintegral_toReal_of_nonneg` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:56`  _(also used by 4: kernel_density_l1_error_concentration, integratedSquaredError_eq_norm_toLp_sub_sq, tendsto_semicircle_of_moments, …)_
+        · `integral_eq_lintegral_toReal_of_nonneg` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:56`  _(also used by 5: kernel_density_l1_error_concentration, integratedSquaredError_eq_norm_toLp_sub_sq, tendsto_semicircle_of_moments, …)_
       ★ `klDiv_conditional_pi_chain_step_3` — private theorem · `Statlib/StatFoundation/InformationTheory/KullbackLeibler/ChainRule.lean:150`
     ★ `klDiv_conditional_pi_chain_step_4` — private theorem · `Statlib/StatFoundation/InformationTheory/KullbackLeibler/ChainRule.lean:477`
           ★ `klDiv_conditional_pi_chain_step_5` — private theorem · `Statlib/StatFoundation/InformationTheory/KullbackLeibler/ChainRule.lean:669`

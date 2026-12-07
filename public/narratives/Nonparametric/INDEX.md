@@ -1,10 +1,12 @@
 # Nonparametric — proof narratives
 
-290 headline result(s).
+292 headline result(s).
 
 - [abs_reluApproxBoundaryClip_le](abs_reluApproxBoundaryClip_le.md) — private theorem, 4 decl(s) · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:7236`
 - [abs_reluApproxBoundaryClip_le_complement](abs_reluApproxBoundaryClip_le_complement.md) — private theorem, 6 decl(s) · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:7245`
+- [adaptive_dyadic_spline_gaussian_risk_rate](adaptive_dyadic_spline_gaussian_risk_rate.md) — theorem, 191 decl(s) · `Statlib/Nonparametric/ModelSelection/AdaptiveSpline.lean:18`
 - [approximationError_le_of_exists_risk_le](approximationError_le_of_exists_risk_le.md) — theorem, 5 decl(s) · `Statlib/Nonparametric/OracleInterface/Risk.lean:21`
+- [bounded_random_design_ridge_population_risk](bounded_random_design_ridge_population_risk.md) — theorem, 16 decl(s) · `Statlib/Nonparametric/FunctionalData/RandomDesignRidge.lean:15`
 - [classApproximationError_le_of_exists_ise](classApproximationError_le_of_exists_ise.md) — theorem, 4 decl(s) · `Statlib/Nonparametric/Approximation/Metric.lean:120`
 - [classApproximationError_le_of_exists_pointwise_bound](classApproximationError_le_of_exists_pointwise_bound.md) — theorem, 8 decl(s) · `Statlib/Nonparametric/Approximation/Metric.lean:137`
 - [classApproximationError_le_of_member_ise](classApproximationError_le_of_member_ise.md) — theorem, 4 decl(s) · `Statlib/Nonparametric/Approximation/Metric.lean:49`
@@ -16,7 +18,7 @@
 - [dyadic_wavelet_high_order_holder_smooth_uniform_sieve_approximation_rate](dyadic_wavelet_high_order_holder_smooth_uniform_sieve_approximation_rate.md) — theorem, 41 decl(s) · `Statlib/Nonparametric/Approximation/Wavelet.lean:496`
 - [dyadic_wavelet_high_order_holder_smooth_uniform_sieve_approximation_rate_of_projection_certificate](dyadic_wavelet_high_order_holder_smooth_uniform_sieve_approximation_rate_of_projection_certificate.md) — theorem, 38 decl(s) · `Statlib/Nonparametric/Approximation/Wavelet.lean:593`
 - [dyadic_wavelet_high_order_holder_smooth_uniform_sieve_approximation_rate_of_projection_error](dyadic_wavelet_high_order_holder_smooth_uniform_sieve_approximation_rate_of_projection_error.md) — theorem, 39 decl(s) · `Statlib/Nonparametric/Approximation/Wavelet.lean:631`
-- [evaluationFunctional_apply](evaluationFunctional_apply.md) — theorem, 3 decl(s) · `Statlib/Nonparametric/Approximation/RKHS.lean:116`
+- [empirical_localized_rademacher_le_gram_spectrum](empirical_localized_rademacher_le_gram_spectrum.md) — theorem, 17 decl(s) · `Statlib/Nonparametric/Spectral/EmpiricalLocalizedRademacher.lean:14`
 - [evaluationFunctional_norm](evaluationFunctional_norm.md) — theorem, 3 decl(s) · `Statlib/Nonparametric/Approximation/RKHS.lean:124`
 - [exists_centeredMonomialFixedWidthApproxError_unit_radius_sigma_sum_le](exists_centeredMonomialFixedWidthApproxError_unit_radius_sigma_sum_le.md) — theorem, 2 decl(s) · `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:23358`
 - [exists_centeredMonomialFixedWidthApproxError_unit_radius_sigma_sum_quadratic_bound](exists_centeredMonomialFixedWidthApproxError_unit_radius_sigma_sum_quadratic_bound.md) — theorem, 2 decl(s) · `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:24014`
@@ -74,10 +76,12 @@
 - [freq_normalEquations](freq_normalEquations.md) — theorem, 4 decl(s) · `Statlib/Nonparametric/FunctionalData/Regression.lean:19`
 - [fullyConnectedReLUNet_hiddenState_follows_prescribed_relu_layer_recursion](fullyConnectedReLUNet_hiddenState_follows_prescribed_relu_layer_recursion.md) — theorem, 11 decl(s) · `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:18`
 - [functional_pca_reconstruction_mean_squared_error](functional_pca_reconstruction_mean_squared_error.md) — theorem, 10 decl(s) · `Statlib/Nonparametric/FunctionalData/PCA.lean:472`
+- [gaussian_krr_source_capacity_risk_rate](gaussian_krr_source_capacity_risk_rate.md) — theorem, 27 decl(s) · `Statlib/Nonparametric/KernelRegression/KRRSourceRate.lean:14`
 - [haar_wavelet_zero_order_holder_projection_rate_of_cell_selector](haar_wavelet_zero_order_holder_projection_rate_of_cell_selector.md) — theorem, 19 decl(s) · `Statlib/Nonparametric/Approximation/Wavelet.lean:711`
 - [haar_wavelet_zero_order_uniform_sieve_holder_approximation_rate_of_projection_error](haar_wavelet_zero_order_uniform_sieve_holder_approximation_rate_of_projection_error.md) — theorem, 48 decl(s) · `Statlib/Nonparametric/Approximation/Wavelet.lean:792`
 - [haarScalingWaveletSystem_isMeasurable](haarScalingWaveletSystem_isMeasurable.md) — theorem, 12 decl(s) · `Statlib/Nonparametric/Approximation/WaveletFacts.lean:32`
 - [HasEnvelope](HasEnvelope.md) — def, 2 decl(s) · `Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:28`
+- [hilbert_mean_empirical_bernstein_confidence_ball](hilbert_mean_empirical_bernstein_confidence_ball.md) — theorem, 18 decl(s) · `Statlib/Nonparametric/FunctionalData/HilbertEmpiricalBernstein.lean:15`
 - [holder_ball_class_approximation_error_self_le_zero](holder_ball_class_approximation_error_self_le_zero.md) — theorem, 6 decl(s) · `Statlib/Nonparametric/Approximation/Holder.lean:97`
 - [holder_class_approximation_error_le_of_net_member](holder_class_approximation_error_le_of_net_member.md) — theorem, 6 decl(s) · `Statlib/Nonparametric/Approximation/Holder.lean:56`
 - [holder_net_integrated_squared_error_bound](holder_net_integrated_squared_error_bound.md) — theorem, 4 decl(s) · `Statlib/Nonparametric/Approximation/Holder.lean:30`
@@ -127,7 +131,6 @@
 - [KernelRegressionBoundedAnalyticAssumptions](KernelRegressionBoundedAnalyticAssumptions.md) — structure, 7 decl(s) · `Statlib/Nonparametric/Vocabulary/KernelRegression.lean:108`
 - [KernelRegressionSubexponentialNoiseModel](KernelRegressionSubexponentialNoiseModel.md) — def, 2 decl(s) · `Statlib/Nonparametric/Vocabulary/KernelRegression.lean:119`
 - [KernelRegressionUniformInteriorWellposednessAssumptions](KernelRegressionUniformInteriorWellposednessAssumptions.md) — structure, 12 decl(s) · `Statlib/Nonparametric/Vocabulary/KernelRegression.lean:247`
-- [krr_closed_form_pos_lam](krr_closed_form_pos_lam.md) — theorem, 9 decl(s) · `Statlib/Nonparametric/KernelRegression/KRRClosedForm.lean:21`
 - [krr_closed_form_zero_lam_of_posDef](krr_closed_form_zero_lam_of_posDef.md) — theorem, 8 decl(s) · `Statlib/Nonparametric/KernelRegression/KRRClosedForm.lean:272`
 - [leading_functional_pca_perturbation_bound](leading_functional_pca_perturbation_bound.md) — theorem, 2 decl(s) · `Statlib/Nonparametric/FunctionalData/PCA.lean:578`
 - [linkedPredictionRisk](linkedPredictionRisk.md) — noncomputable def, 4 decl(s) · `Statlib/Nonparametric/Vocabulary/Models.lean:57`
@@ -139,6 +142,7 @@
 - [meanEstimator_unbiased](meanEstimator_unbiased.md) — theorem, 4 decl(s) · `Statlib/Nonparametric/FunctionalData/Mean.lean:19`
 - [mercer_feature_basis](mercer_feature_basis.md) — theorem, 24 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:5325`
 - [mercer_kernel_expansion_feature](mercer_kernel_expansion_feature.md) — lemma, 22 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:5191`
+- [mercer_kernel_expansion_uniform](mercer_kernel_expansion_uniform.md) — theorem, 22 decl(s) · `Statlib/Nonparametric/Spectral/MercerUniform.lean:13`
 - [mixedCenteredDifference_le_of_memCubeHolder](mixedCenteredDifference_le_of_memCubeHolder.md) — theorem, 39 decl(s) · `Statlib/Nonparametric/Approximation/HolderMixedDifference.lean:5343`
 - [mulPolarizationReLUHingeNet](mulPolarizationReLUHingeNet.md) — noncomputable def, 5 decl(s) · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:312`
 - [not_forall_unitCube_two_scale_box_selector_geometry](not_forall_unitCube_two_scale_box_selector_geometry.md) — theorem, 3 decl(s) · `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:28529`
@@ -227,7 +231,9 @@
 - [reluNetworkClassOfParameterCount](reluNetworkClassOfParameterCount.md) — def, 10 decl(s) · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:230`
 - [representer_minimizer_mem_span_of_pos_lam](representer_minimizer_mem_span_of_pos_lam.md) — theorem, 6 decl(s) · `Statlib/Nonparametric/KernelRegression/Representer.lean:81`
 - [representer_projection_minimizer](representer_projection_minimizer.md) — theorem, 3 decl(s) · `Statlib/Nonparametric/KernelRegression/Representer.lean:22`
+- [rkhs_covariance_regularized_whitening_moments](rkhs_covariance_regularized_whitening_moments.md) — theorem, 25 decl(s) · `Statlib/Nonparametric/Spectral/RegularizedCovariance.lean:15`
 - [rkhs_norm_eq_spectral_tsum](rkhs_norm_eq_spectral_tsum.md) — theorem, 51 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:3622`
+- [rkhs_square_loss_approx_erm_polynomial_rate](rkhs_square_loss_approx_erm_polynomial_rate.md) — theorem, 142 decl(s) · `Statlib/Nonparametric/Learning/RKHSPolynomialRate.lean:15`
 - [rkhsBall_classApproximationError_le_of_exists_pointwise](rkhsBall_classApproximationError_le_of_exists_pointwise.md) — theorem, 13 decl(s) · `Statlib/Nonparametric/Approximation/RKHS.lean:187`
 - [rkhsBall_coveringNumber_le_of_domainCover](rkhsBall_coveringNumber_le_of_domainCover.md) — theorem, 12 decl(s) · `Statlib/Nonparametric/Approximation/RKHS.lean:419`
 - [rkhsBall_empirical_dudley_le_of_gram_spectrum](rkhsBall_empirical_dudley_le_of_gram_spectrum.md) — theorem, 24 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:1615`
@@ -235,7 +241,6 @@
 - [rkhsBall_L2_logEntropy_le_of_eigenvalues](rkhsBall_L2_logEntropy_le_of_eigenvalues.md) — theorem, 85 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:4630`
 - [rkhsBall_L2_logEntropy_le_zero_of_tail](rkhsBall_L2_logEntropy_le_zero_of_tail.md) — theorem, 65 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:4780`
 - [rkhsBall_lipschitz](rkhsBall_lipschitz.md) — theorem, 6 decl(s) · `Statlib/Nonparametric/Approximation/RKHS.lean:48`
-- [rkhsBall_sample_image_eq_ellipsoid](rkhsBall_sample_image_eq_ellipsoid.md) — theorem, 7 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:496`
 - [rkhsBall_uniform_deviation_dudley_le_of_separable](rkhsBall_uniform_deviation_dudley_le_of_separable.md) — theorem, 48 decl(s) · `Statlib/Nonparametric/Approximation/RKHSSeparable.lean:13`
 - [rkhsCovarianceSingularVector_ne_zero](rkhsCovarianceSingularVector_ne_zero.md) — lemma, 13 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:3167`
 - [rkhsEmbedding_adjoint_apply](rkhsEmbedding_adjoint_apply.md) — theorem, 9 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:137`
@@ -247,17 +252,13 @@
 - [rkhsModel_kernel_psd](rkhsModel_kernel_psd.md) — theorem, 4 decl(s) · `Statlib/Nonparametric/Vocabulary/RKHS.lean:51`
 - [sampleCovarianceOperator_apply](sampleCovarianceOperator_apply.md) — theorem, 7 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:445`
 - [sampleGram_hasEigenvalue_iff_sampleCovariance](sampleGram_hasEigenvalue_iff_sampleCovariance.md) — theorem, 5 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:699`
-- [sampleGramOperator_apply](sampleGramOperator_apply.md) — theorem, 7 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:394`
 - [sampleNormalEquations](sampleNormalEquations.md) — theorem, 5 decl(s) · `Statlib/Nonparametric/FunctionalData/Regression.lean:492`
-- [sampleOperator_adjoint_apply](sampleOperator_adjoint_apply.md) — theorem, 6 decl(s) · `Statlib/Nonparametric/Spectral/Embedding.lean:428`
 - [selector_indicator_basis_series_function_eq](selector_indicator_basis_series_function_eq.md) — theorem, 4 decl(s) · `Statlib/Nonparametric/Approximation/Sieve.lean:494`
 - [selector_indicator_holder_class_approximation_error_le_rate](selector_indicator_holder_class_approximation_error_le_rate.md) — theorem, 12 decl(s) · `Statlib/Nonparametric/Approximation/Holder.lean:522`
 - [selector_indicator_holder_series_integrated_squared_error_bound](selector_indicator_holder_series_integrated_squared_error_bound.md) — theorem, 8 decl(s) · `Statlib/Nonparametric/Approximation/Holder.lean:141`
 - [selector_indicator_holder_sieve_approximation_error_le_of_net](selector_indicator_holder_sieve_approximation_error_le_of_net.md) — theorem, 10 decl(s) · `Statlib/Nonparametric/Approximation/Holder.lean:226`
 - [selector_indicator_uniform_sieve_holder_approximation_rate_of_cover](selector_indicator_uniform_sieve_holder_approximation_rate_of_cover.md) — theorem, 24 decl(s) · `Statlib/Nonparametric/Approximation/Holder.lean:498`
-- [series_function_abs_le_sum_abs_coeff_mul_abs_basis](series_function_abs_le_sum_abs_coeff_mul_abs_basis.md) — lemma, 2 decl(s) · `Statlib/Nonparametric/Approximation/Sieve.lean:18`
 - [series_function_lipschitz_of_basis_lipschitz](series_function_lipschitz_of_basis_lipschitz.md) — theorem, 5 decl(s) · `Statlib/Nonparametric/Approximation/Sieve.lean:106`
-- [series_function_uniform_bound_of_basis_bound](series_function_uniform_bound_of_basis_bound.md) — theorem, 5 decl(s) · `Statlib/Nonparametric/Approximation/Sieve.lean:87`
 - [seriesLeastSquaresObjective](seriesLeastSquaresObjective.md) — noncomputable def, 4 decl(s) · `Statlib/Nonparametric/Vocabulary/Sieve.lean:32`
 - [SupervisedEstimator](SupervisedEstimator.md) — abbrev, 2 decl(s) · `Statlib/Nonparametric/Vocabulary/Estimator.lean:24`
 - [supNormBall_classApproximationError_self_le_zero](supNormBall_classApproximationError_self_le_zero.md) — theorem, 5 decl(s) · `Statlib/Nonparametric/Approximation/FunctionClasses.lean:10`
@@ -271,7 +272,6 @@
 - [tensorProductPositiveDegreeBSplineBasis_eq_zero_of_exists_scaled_le_index](tensorProductPositiveDegreeBSplineBasis_eq_zero_of_exists_scaled_le_index.md) — theorem, 8 decl(s) · `Statlib/Nonparametric/Approximation/SplineFacts.lean:298`
 - [tensorProductPositiveDegreeBSplineBasis_nonneg](tensorProductPositiveDegreeBSplineBasis_nonneg.md) — theorem, 13 decl(s) · `Statlib/Nonparametric/Approximation/SplineFacts.lean:1997`
 - [tensorProductPositiveDegreeExtendedBSplineBasis_ne_zero_imp_coord_scaled_mem_Ioo](tensorProductPositiveDegreeExtendedBSplineBasis_ne_zero_imp_coord_scaled_mem_Ioo.md) — theorem, 12 decl(s) · `Statlib/Nonparametric/Approximation/SplineFacts.lean:1198`
-- [tensorProductSplineClass](tensorProductSplineClass.md) — noncomputable def, 5 decl(s) · `Statlib/Nonparametric/Vocabulary/Spline.lean:165`
 - [tikhonov_strong_minimality](tikhonov_strong_minimality.md) — theorem, 6 decl(s) · `Statlib/Nonparametric/FunctionalData/Tikhonov.lean:307`
 - [truncatedFloorReLUFunction_base_digit_decoder_exact_on_gap_code](truncatedFloorReLUFunction_base_digit_decoder_exact_on_gap_code.md) — theorem, 19 decl(s) · `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:28734`
 - [twoScale_decoded_taylor_blockwise_serial_global_error_bound](twoScale_decoded_taylor_blockwise_serial_global_error_bound.md) — theorem, 17 decl(s) · `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:30027`
@@ -279,14 +279,16 @@
 - [unit_cube_bspline_trace_zero_order_holder_uniform_sieve_approximation_rate](unit_cube_bspline_trace_zero_order_holder_uniform_sieve_approximation_rate.md) — theorem, 59 decl(s) · `Statlib/Nonparametric/Approximation/Spline.lean:804`
 - [unit_cube_bspline_trace_zero_order_holder_uniform_sieve_approximation_rate_explicit](unit_cube_bspline_trace_zero_order_holder_uniform_sieve_approximation_rate_explicit.md) — theorem, 59 decl(s) · `Statlib/Nonparametric/Approximation/Spline.lean:859`
 - [unit_cube_bspline_zero_order_holder_uniform_sieve_approximation_rate](unit_cube_bspline_zero_order_holder_uniform_sieve_approximation_rate.md) — theorem, 55 decl(s) · `Statlib/Nonparametric/Approximation/Spline.lean:226`
-- [unit_cube_haar_histogram_holder_rate_le](unit_cube_haar_histogram_holder_rate_le.md) — theorem, 29 decl(s) · `Statlib/Nonparametric/SeriesEstimation/HaarRate.lean:14`
 - [unit_cube_haar_selector_positive_holder_uniform_sieve_approximation_rate](unit_cube_haar_selector_positive_holder_uniform_sieve_approximation_rate.md) — theorem, 32 decl(s) · `Statlib/Nonparametric/Approximation/Wavelet.lean:939`
+- [unit_cube_holder_density_minimax_rate](unit_cube_holder_density_minimax_rate.md) — theorem, 38 decl(s) · `Statlib/Nonparametric/Minimax/HolderDensityMinimax.lean:19`
+- [unit_cube_holder_regression_minimax_rate](unit_cube_holder_regression_minimax_rate.md) — theorem, 35 decl(s) · `Statlib/Nonparametric/Minimax/HolderRegressionMinimax.lean:26`
 - [unit_cube_selector_indicator_uniform_sieve_holder_approximation_grid_rate](unit_cube_selector_indicator_uniform_sieve_holder_approximation_grid_rate.md) — theorem, 26 decl(s) · `Statlib/Nonparametric/Approximation/Holder.lean:744`
 - [unitCube_twoScale_tent_partition_holder_taylor_global_error_bound](unitCube_twoScale_tent_partition_holder_taylor_global_error_bound.md) — theorem, 21 decl(s) · `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:28859`
 - [unitCubeBSplineTensorDual_exists_sub_reproduction_degreeSucc_localStability](unitCubeBSplineTensorDual_exists_sub_reproduction_degreeSucc_localStability.md) — theorem, 33 decl(s) · `Statlib/Nonparametric/Approximation/SplineFacts.lean:6263`
 - [unitCubeBSplineTensorDual_polynomialReproduction](unitCubeBSplineTensorDual_polynomialReproduction.md) — theorem, 26 decl(s) · `Statlib/Nonparametric/Approximation/SplineFacts.lean:2551`
 - [unitCubePositiveDegreeExtendedBSplineBasis_continuous](unitCubePositiveDegreeExtendedBSplineBasis_continuous.md) — theorem, 16 decl(s) · `Statlib/Nonparametric/Approximation/SplineFacts.lean:2139`
 - [unitCubePositiveDegreeExtendedBSplineSystem_support_radius_degree_plus_two_div](unitCubePositiveDegreeExtendedBSplineSystem_support_radius_degree_plus_two_div.md) — theorem, 23 decl(s) · `Statlib/Nonparametric/Approximation/SplineFacts.lean:2164`
+- [universal_kernel_mmd_strong_consistency](universal_kernel_mmd_strong_consistency.md) — theorem, 15 decl(s) · `Statlib/Nonparametric/Testing/UniversalMMD.lean:17`
 - [UnsupervisedEstimator](UnsupervisedEstimator.md) — abbrev, 2 decl(s) · `Statlib/Nonparametric/Vocabulary/Estimator.lean:20`
 - [wavelet_high_order_holder_smooth_uniform_sieve_approximation_rate](wavelet_high_order_holder_smooth_uniform_sieve_approximation_rate.md) — theorem, 40 decl(s) · `Statlib/Nonparametric/Approximation/Wavelet.lean:424`
 - [wavelet_sieve_holder_smooth_approximation_exact_basis_count_of_projection_certificate](wavelet_sieve_holder_smooth_approximation_exact_basis_count_of_projection_certificate.md) — private theorem, 34 decl(s) · `Statlib/Nonparametric/Approximation/Wavelet.lean:278`

@@ -1,24 +1,24 @@
 # RandomMatrix — proof narratives
 
-105 headline result(s).
+111 headline result(s).
 
 - [_root_.Matrix.IsHermitian.isUnit_sub_smul_one](_root_.Matrix.IsHermitian.isUnit_sub_smul_one.md) — theorem, 5 decl(s) · `Statlib/RandomMatrix/SampleCovariance/MarchenkoPastur.lean:69`
 - [_root_.MeasureTheory.condExp_quadraticForm_sub_trace_eq_zero](_root_.MeasureTheory.condExp_quadraticForm_sub_trace_eq_zero.md) — theorem, 3 decl(s) · `Statlib/RandomMatrix/SampleCovariance/MarchenkoPastur.lean:1679`
 - [_root_.ProbabilityTheory.integral_norm_sq_quadraticForm_sub_trace_le](_root_.ProbabilityTheory.integral_norm_sq_quadraticForm_sub_trace_le.md) — theorem, 13 decl(s) · `Statlib/RandomMatrix/SampleCovariance/MarchenkoPastur.lean:1445`
 - [_root_.Statlib.RandomMatrix.sampleCovariance_sce_residual_bound](_root_.Statlib.RandomMatrix.sampleCovariance_sce_residual_bound.md) — theorem, 119 decl(s) · `Statlib/RandomMatrix/SampleCovariance/MarchenkoPastur.lean:12902`
 - [abs_lowerEdgeEigenvalue_sub_le](abs_lowerEdgeEigenvalue_sub_le.md) — theorem, 32 decl(s) · `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:29823`
-- [ae_strictAnti_eigenvalues](ae_strictAnti_eigenvalues.md) — theorem, 51 decl(s) · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:14360`
 - [ae_tendsto_topEigenvector_overlap_sq](ae_tendsto_topEigenvector_overlap_sq__L7206.md) — theorem, 170 decl(s) · `Statlib/RandomMatrix/SampleCovariance/Spiked.lean:7206`
 - [ae_tendsto_topEigenvector_overlap_sq](ae_tendsto_topEigenvector_overlap_sq__L5373.md) — theorem, 130 decl(s) · `Statlib/RandomMatrix/Wigner/Spiked.lean:5373`
-- [airy_fredholm_cdf_and_probability_measure](airy_fredholm_cdf_and_probability_measure.md) — private theorem, 159 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:14987`
-- [airy_fredholm_series_and_gue_gap_limit](airy_fredholm_series_and_gue_gap_limit.md) — private theorem, 30 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:12766`
-- [airy_integral_representation_smoothness_and_asymptotics](airy_integral_representation_smoothness_and_asymptotics.md) — private theorem, 14 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2020`
-- [airy_kernel_foundation](airy_kernel_foundation.md) — private theorem, 14 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3058`
-- [airy_positive_tail_asymptotics](airy_positive_tail_asymptotics.md) — theorem, 2 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2343`
-- [airyKernel_formula](airyKernel_formula.md) — theorem, 3 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3080`
-- [airyKernel_posSemidefinite](airyKernel_posSemidefinite.md) — theorem, 3 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3091`
+- [airy_fredholm_cdf_and_probability_measure](airy_fredholm_cdf_and_probability_measure.md) — private theorem, 159 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:14992`
+- [airy_fredholm_series_and_gue_gap_limit](airy_fredholm_series_and_gue_gap_limit.md) — private theorem, 30 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:12771`
+- [airy_integral_representation_smoothness_and_asymptotics](airy_integral_representation_smoothness_and_asymptotics.md) — private theorem, 14 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2025`
+- [airy_kernel_foundation](airy_kernel_foundation.md) — private theorem, 14 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3063`
+- [airy_positive_tail_asymptotics](airy_positive_tail_asymptotics.md) — theorem, 2 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2348`
+- [airyKernel_formula](airyKernel_formula.md) — theorem, 3 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3085`
+- [airyKernel_posSemidefinite](airyKernel_posSemidefinite.md) — theorem, 3 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3096`
 - [badProfileWalkFintype](badProfileWalkFintype.md) — private noncomputable instance, 13 decl(s) · `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:13038`
 - [colorCompatibleLabelsFintype](colorCompatibleLabelsFintype.md) — private noncomputable instance, 2 decl(s) · `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:13298`
+- [complex_wishart_eigenvalue_law](complex_wishart_eigenvalue_law.md) — def, 9 decl(s) · `Statlib/RandomMatrix/Vocabulary/ComplexWishart.lean:31`
 - [covarianceDefectProfileWordsFintype](covarianceDefectProfileWordsFintype.md) — private noncomputable instance, 47 decl(s) · `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:14853`
 - [covarianceNonTreeWordsFintype](covarianceNonTreeWordsFintype.md) — private noncomputable instance, 5 decl(s) · `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:14545`
 - [covariancePositiveDefectWordsFintype](covariancePositiveDefectWordsFintype.md) — private noncomputable instance, 6 decl(s) · `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:14691`
@@ -48,10 +48,14 @@
 - [exists_trace_even_moment_le](exists_trace_even_moment_le.md) — theorem, 120 decl(s) · `Statlib/RandomMatrix/Wigner/FurediKomlos.lean:6188`
 - [expectedSpectralMeasure_integral](expectedSpectralMeasure_integral.md) — theorem, 3 decl(s) · `Statlib/RandomMatrix/SpectralMeasure.lean:22`
 - [gramResolvent_hasDerivAt](gramResolvent_hasDerivAt.md) — theorem, 6 decl(s) · `Statlib/RandomMatrix/SampleCovariance/GramResolvent.lean:72`
-- [gue_largest_eigenvalue_tracy_widom_limit](gue_largest_eigenvalue_tracy_widom_limit.md) — theorem, 13 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15420`
-- [gue_largest_eigenvalue_tracy_widom_limit_full](gue_largest_eigenvalue_tracy_widom_limit_full.md) — private theorem, 145 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15306`
-- [hermite_airy_kernel_convergence](hermite_airy_kernel_convergence.md) — private theorem, 30 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:12000`
-- [hermite_airy_turning_point_foundation](hermite_airy_turning_point_foundation.md) — private theorem, 48 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:10673`
+- [gue_largest_eigenvalue_tracy_widom_limit_full](gue_largest_eigenvalue_tracy_widom_limit_full.md) — private theorem, 145 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15311`
+- [gue_mixed_edge_hermite_kernel_formula_and_limit](gue_mixed_edge_hermite_kernel_formula_and_limit.md) — private theorem, 11 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:17203`
+- [gue_spectral_norm_tracy_widom_calibration](gue_spectral_norm_tracy_widom_calibration.md) — theorem, 167 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:20546`
+- [gue_tracy_widom_critical_value_calibration](gue_tracy_widom_critical_value_calibration.md) — theorem, 18 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15847`
+- [gue_tracy_widom_right_tail_and_positive_moments](gue_tracy_widom_right_tail_and_positive_moments.md) — theorem, 141 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:20836`
+- [gue_two_edge_tracy_widom_uniform_limit_full](gue_two_edge_tracy_widom_uniform_limit_full.md) — private theorem, 27 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15744`
+- [hermite_airy_kernel_convergence](hermite_airy_kernel_convergence.md) — private theorem, 33 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:12005`
+- [hermite_airy_turning_point_foundation](hermite_airy_turning_point_foundation.md) — private theorem, 49 decl(s) · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:10678`
 - [hermiteFunction_orthonormal_and_kernel_identities](hermiteFunction_orthonormal_and_kernel_identities.md) — private theorem, 15 decl(s) · `Statlib/RandomMatrix/GaussianEdge/HermiteKernel.lean:1018`
 - [instDecidableEqResidualPathSegment](instDecidableEqResidualPathSegment.md) — private instance, 2 decl(s) · `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:24760`
 - [integrable_jointDensity](integrable_jointDensity.md) — theorem, 5 decl(s) · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:14319`
@@ -61,6 +65,7 @@
 - [jointDensity_eq_explicitJointDensity](jointDensity_eq_explicitJointDensity.md) — theorem, 6 decl(s) · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:14326`
 - [jointDensity_nonneg](jointDensity_nonneg.md) — theorem, 5 decl(s) · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:14315`
 - [kernelDet_mass_and_explicit_formula](kernelDet_mass_and_explicit_formula.md) — private theorem, 16 decl(s) · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:13926`
+- [laguerre_kernel_foundation](laguerre_kernel_foundation.md) — theorem, 13 decl(s) · `Statlib/RandomMatrix/ComplexWishart/LaguerreKernel.lean:1232`
 - [leaveOneOut_condMean_bias](leaveOneOut_condMean_bias.md) — lemma, 7 decl(s) · `Statlib/RandomMatrix/SampleCovariance/LeaveOneOut/CondMeanBias.lean:143`
 - [leaveOneOut_fullResolvent_quadratic_bound](leaveOneOut_fullResolvent_quadratic_bound.md) — theorem, 3 decl(s) · `Statlib/RandomMatrix/SampleCovariance/LeaveOneOut/FullResolventQuadraticBound.lean:28`
 - [leaveOneOut_offdiag_moment_bound](leaveOneOut_offdiag_moment_bound.md) — theorem, 5 decl(s) · `Statlib/RandomMatrix/SampleCovariance/LeaveOneOut/OffdiagMomentBound.lean:50`
@@ -98,6 +103,7 @@
 - [sampleCov_resolvent_efron_stein_bound](sampleCov_resolvent_efron_stein_bound.md) — theorem, 34 decl(s) · `Statlib/RandomMatrix/SampleCovariance/ResolventEfronSteinBound.lean:47`
 - [SampleCovariance.ae_tendsto_norm_and_lowerEdgeEigenvalue](SampleCovariance.ae_tendsto_norm_and_lowerEdgeEigenvalue.md) — theorem, 1395 decl(s) · `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:29771`
 - [SatisfiesSelfConsistentEquation](SatisfiesSelfConsistentEquation.md) — def, 2 decl(s) · `Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean:88`
+- [scaled_laguerre_kernel](scaled_laguerre_kernel.md) — def, 7 decl(s) · `Statlib/RandomMatrix/Vocabulary/LaguerreEdge.lean:20`
 - [semicircleMeasure_moment_catalan](semicircleMeasure_moment_catalan.md) — theorem, 11 decl(s) · `Statlib/RandomMatrix/SemicircleMoments.lean:1066`
 - [stieltjesTransform_asymptotic](stieltjesTransform_asymptotic.md) — theorem, 2 decl(s) · `Statlib/RandomMatrix/StieltjesAnalysis.lean:37`
 - [stieltjesTransform_empiricalSpectralMeasure_eq_trace](stieltjesTransform_empiricalSpectralMeasure_eq_trace.md) — theorem, 10 decl(s) · `Statlib/RandomMatrix/SampleCovariance/MarchenkoPasturConvergence.lean:1743`

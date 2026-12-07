@@ -23,7 +23,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/RandomVector.lean#L83" xlink:title="structure · Statlib/HighDim/Vocabulary/RandomVector.lean:83" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/RandomVector.lean#L83" xlink:title="structure · Statlib/HighDim/Vocabulary/RandomVector.lean:83" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M3365.4,-268C3365.4,-268 3330.6,-268 3330.6,-268 3324.6,-268 3318.6,-262 3318.6,-256 3318.6,-256 3318.6,-244 3318.6,-244 3318.6,-238 3324.6,-232 3330.6,-232 3330.6,-232 3365.4,-232 3365.4,-232 3371.4,-232 3377.4,-238 3377.4,-244 3377.4,-244 3377.4,-256 3377.4,-256 3377.4,-262 3371.4,-268 3365.4,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="3348" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">HasMean</text>
 </a>
@@ -32,7 +32,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/RandomVector.lean#L101" xlink:title="structure · Statlib/HighDim/Vocabulary/RandomVector.lean:101" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/RandomVector.lean#L101" xlink:title="structure · Statlib/HighDim/Vocabulary/RandomVector.lean:101" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M3211.79,-268C3211.79,-268 3124.21,-268 3124.21,-268 3118.21,-268 3112.21,-262 3112.21,-256 3112.21,-256 3112.21,-244 3112.21,-244 3112.21,-238 3118.21,-232 3124.21,-232 3124.21,-232 3211.79,-232 3211.79,-232 3217.79,-232 3223.79,-238 3223.79,-244 3223.79,-244 3223.79,-256 3223.79,-256 3223.79,-262 3217.79,-268 3211.79,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="3168" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">HasCovarianceMatrix</text>
 </a>
@@ -41,7 +41,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/RandomVector.lean#L52" xlink:title="structure · Statlib/HighDim/Vocabulary/RandomVector.lean:52" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/RandomVector.lean#L52" xlink:title="structure · Statlib/HighDim/Vocabulary/RandomVector.lean:52" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M1564.36,-268C1564.36,-268 1475.64,-268 1475.64,-268 1469.64,-268 1463.64,-262 1463.64,-256 1463.64,-256 1463.64,-244 1463.64,-244 1463.64,-238 1469.64,-232 1475.64,-232 1475.64,-232 1564.36,-232 1564.36,-232 1570.36,-232 1576.36,-238 1576.36,-244 1576.36,-244 1576.36,-256 1576.36,-256 1576.36,-262 1570.36,-268 1564.36,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1520" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">IsSubGaussianVector</text>
 </a>
@@ -50,7 +50,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L17" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:17" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/Norms.lean#L17" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:17" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1561,-413.2C1561,-413.2 1531,-413.2 1531,-413.2 1525,-413.2 1519,-407.2 1519,-401.2 1519,-401.2 1519,-389.2 1519,-389.2 1519,-383.2 1525,-377.2 1531,-377.2 1531,-377.2 1561,-377.2 1561,-377.2 1567,-377.2 1573,-383.2 1573,-389.2 1573,-389.2 1573,-401.2 1573,-401.2 1573,-407.2 1567,-413.2 1561,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1546" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">l1Norm</text>
 </a>
@@ -59,7 +59,7 @@
 <!-- n6 -->
 <g id="node5" class="node">
 <title>n6</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean#L199" xlink:title="noncomputable def · Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:199" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean#L199" xlink:title="noncomputable def · Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:199" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2063.14,-268C2063.14,-268 1968.86,-268 1968.86,-268 1962.86,-268 1956.86,-262 1956.86,-256 1956.86,-256 1956.86,-244 1956.86,-244 1956.86,-238 1962.86,-232 1968.86,-232 1968.86,-232 2063.14,-232 2063.14,-232 2069.14,-232 2075.14,-238 2075.14,-244 2075.14,-244 2075.14,-256 2075.14,-256 2075.14,-262 2069.14,-268 2063.14,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="2016" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">sampleSecondMoment</text>
 </a>
@@ -68,7 +68,7 @@
 <!-- n7 -->
 <g id="node6" class="node">
 <title>n7</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L100" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:100" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/Norms.lean#L100" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:100" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2757.69,-268C2757.69,-268 2702.31,-268 2702.31,-268 2696.31,-268 2690.31,-262 2690.31,-256 2690.31,-256 2690.31,-244 2690.31,-244 2690.31,-238 2696.31,-232 2702.31,-232 2702.31,-232 2757.69,-232 2757.69,-232 2763.69,-232 2769.69,-238 2769.69,-244 2769.69,-244 2769.69,-256 2769.69,-256 2769.69,-262 2763.69,-268 2757.69,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="2730" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">inner_eq_sum</text>
 </a>
@@ -77,7 +77,7 @@
 <!-- n9 -->
 <g id="node7" class="node">
 <title>n9</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Concentration/HansonWright.lean#L1916" xlink:title="lemma · Statlib/HighDim/Concentration/HansonWright.lean:1916" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Concentration/HansonWright.lean#L1916" xlink:title="lemma · Statlib/HighDim/Concentration/HansonWright.lean:1916" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2646.6,-268C2646.6,-268 2523.4,-268 2523.4,-268 2517.4,-268 2511.4,-262 2511.4,-256 2511.4,-256 2511.4,-244 2511.4,-244 2511.4,-238 2517.4,-232 2523.4,-232 2523.4,-232 2646.6,-232 2646.6,-232 2652.6,-232 2658.6,-238 2658.6,-244 2658.6,-244 2658.6,-256 2658.6,-256 2658.6,-262 2652.6,-268 2646.6,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="2585" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">subexponential_mgf_mono_b</text>
 </a>
@@ -86,7 +86,7 @@
 <!-- n8 -->
 <g id="node46" class="node">
 <title>n8</title>
-<g id="a_node46"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/RandomVariable.lean#L74" xlink:title="structure · Statlib/StatFoundation/Vocabulary/RandomVariable.lean:74" target="_blank">
+<g id="a_node46"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/RandomVariable.lean#L74" xlink:title="structure · Statlib/StatFoundation/Vocabulary/RandomVariable.lean:74" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M729.47,-196C729.47,-196 628.53,-196 628.53,-196 622.53,-196 616.53,-190 616.53,-184 616.53,-184 616.53,-172 616.53,-172 616.53,-166 622.53,-160 628.53,-160 628.53,-160 729.47,-160 729.47,-160 735.47,-160 741.47,-166 741.47,-172 741.47,-172 741.47,-184 741.47,-184 741.47,-190 735.47,-196 729.47,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="679" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">HasSubexponentialMGF</text>
 </a>
@@ -101,7 +101,7 @@
 <!-- n11 -->
 <g id="node8" class="node">
 <title>n11</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/CovQuadraticDeviation.lean#L459" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/CovQuadraticDeviation.lean:459" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/CovQuadraticDeviation.lean#L459" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/CovQuadraticDeviation.lean:459" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M2699.11,-341.2C2699.11,-341.2 2530.89,-341.2 2530.89,-341.2 2524.89,-341.2 2518.89,-335.2 2518.89,-329.2 2518.89,-329.2 2518.89,-317.2 2518.89,-317.2 2518.89,-311.2 2524.89,-305.2 2530.89,-305.2 2530.89,-305.2 2699.11,-305.2 2699.11,-305.2 2705.11,-305.2 2711.11,-311.2 2711.11,-317.2 2711.11,-317.2 2711.11,-329.2 2711.11,-329.2 2711.11,-335.2 2705.11,-341.2 2699.11,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2615" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">cov_quadratic_deviation_uniform_const</text>
 </a>
@@ -140,7 +140,7 @@
 <!-- n10 -->
 <g id="node47" class="node">
 <title>n10</title>
-<g id="a_node47"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Concentration/ExponentialType/subexp_mean_meas_ge_le_exp.lean#L11" xlink:title="theorem · Statlib/StatFoundation/Concentration/ExponentialType/subexp_mean_meas_ge_le_exp.lean:11" target="_blank">
+<g id="a_node47"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Concentration/ExponentialType/subexp_mean_meas_ge_le_exp.lean#L11" xlink:title="theorem · Statlib/StatFoundation/Concentration/ExponentialType/subexp_mean_meas_ge_le_exp.lean:11" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M871.28,-268C871.28,-268 734.72,-268 734.72,-268 728.72,-268 722.72,-262 722.72,-256 722.72,-256 722.72,-244 722.72,-244 722.72,-238 728.72,-232 734.72,-232 734.72,-232 871.28,-232 871.28,-232 877.28,-232 883.28,-238 883.28,-244 883.28,-244 883.28,-256 883.28,-256 883.28,-262 877.28,-268 871.28,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="803" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">subexp_mean_meas_ge_le_exp</text>
 </a>
@@ -155,7 +155,7 @@
 <!-- n12 -->
 <g id="node9" class="node">
 <title>n12</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean#L274" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:274" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean#L274" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:274" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2935.17,-341.2C2935.17,-341.2 2760.83,-341.2 2760.83,-341.2 2754.83,-341.2 2748.83,-335.2 2748.83,-329.2 2748.83,-329.2 2748.83,-317.2 2748.83,-317.2 2748.83,-311.2 2754.83,-305.2 2760.83,-305.2 2760.83,-305.2 2935.17,-305.2 2935.17,-305.2 2941.17,-305.2 2947.17,-311.2 2947.17,-317.2 2947.17,-317.2 2947.17,-329.2 2947.17,-329.2 2947.17,-335.2 2941.17,-341.2 2935.17,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2848" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">projection_sq_integral_eq_cov_quadratic</text>
 </a>
@@ -176,7 +176,7 @@
 <!-- n13 -->
 <g id="node10" class="node">
 <title>n13</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L13" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:13" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/Norms.lean#L13" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:13" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2432.23,-268C2432.23,-268 2395.77,-268 2395.77,-268 2389.77,-268 2383.77,-262 2383.77,-256 2383.77,-256 2383.77,-244 2383.77,-244 2383.77,-238 2389.77,-232 2395.77,-232 2395.77,-232 2432.23,-232 2432.23,-232 2438.23,-232 2444.23,-238 2444.23,-244 2444.23,-244 2444.23,-256 2444.23,-256 2444.23,-262 2438.23,-268 2432.23,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="2414" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">l2NormSq</text>
 </a>
@@ -185,7 +185,7 @@
 <!-- n14 -->
 <g id="node11" class="node">
 <title>n14</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L89" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:89" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/Norms.lean#L89" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:89" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2488.64,-341.2C2488.64,-341.2 2409.36,-341.2 2409.36,-341.2 2403.36,-341.2 2397.36,-335.2 2397.36,-329.2 2397.36,-329.2 2397.36,-317.2 2397.36,-317.2 2397.36,-311.2 2403.36,-305.2 2409.36,-305.2 2409.36,-305.2 2488.64,-305.2 2488.64,-305.2 2494.64,-305.2 2500.64,-311.2 2500.64,-317.2 2500.64,-317.2 2500.64,-329.2 2500.64,-329.2 2500.64,-335.2 2494.64,-341.2 2488.64,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2449" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">euclidean_norm_sq</text>
 </a>
@@ -200,7 +200,7 @@
 <!-- n15 -->
 <g id="node12" class="node">
 <title>n15</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean#L323" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:323" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean#L323" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:323" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M3097.48,-341.2C3097.48,-341.2 2996.52,-341.2 2996.52,-341.2 2990.52,-341.2 2984.52,-335.2 2984.52,-329.2 2984.52,-329.2 2984.52,-317.2 2984.52,-317.2 2984.52,-311.2 2990.52,-305.2 2996.52,-305.2 2996.52,-305.2 3097.48,-305.2 3097.48,-305.2 3103.48,-305.2 3109.48,-311.2 3109.48,-317.2 3109.48,-317.2 3109.48,-329.2 3109.48,-329.2 3109.48,-335.2 3103.48,-341.2 3097.48,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="3047" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">projection_sq_integrable</text>
 </a>
@@ -221,7 +221,7 @@
 <!-- n16 -->
 <g id="node13" class="node">
 <title>n16</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L1934" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:1934" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L1934" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:1934" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2958.93,-413.2C2958.93,-413.2 2675.07,-413.2 2675.07,-413.2 2669.07,-413.2 2663.07,-407.2 2663.07,-401.2 2663.07,-401.2 2663.07,-389.2 2663.07,-389.2 2663.07,-383.2 2669.07,-377.2 2675.07,-377.2 2675.07,-377.2 2958.93,-377.2 2958.93,-377.2 2964.93,-377.2 2970.93,-383.2 2970.93,-389.2 2970.93,-389.2 2970.93,-401.2 2970.93,-401.2 2970.93,-407.2 2964.93,-413.2 2958.93,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2817" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">coordinate_product_tail_from_fixed_direction_quadratic_deviation</text>
 </a>
@@ -284,7 +284,7 @@
 <!-- n17 -->
 <g id="node14" class="node">
 <title>n17</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L1507" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:1507" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L1507" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:1507" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M3137,-413.2C3137,-413.2 3001,-413.2 3001,-413.2 2995,-413.2 2989,-407.2 2989,-401.2 2989,-401.2 2989,-389.2 2989,-389.2 2989,-383.2 2995,-377.2 3001,-377.2 3001,-377.2 3137,-377.2 3137,-377.2 3143,-377.2 3149,-383.2 3149,-389.2 3149,-389.2 3149,-401.2 3149,-401.2 3149,-407.2 3143,-413.2 3137,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="3069" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">finite_coordinate_pair_tail_union</text>
 </a>
@@ -293,7 +293,7 @@
 <!-- n18 -->
 <g id="node15" class="node">
 <title>n18</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L1538" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:1538" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L1538" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:1538" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2346.96,-341.2C2346.96,-341.2 2127.04,-341.2 2127.04,-341.2 2121.04,-341.2 2115.04,-335.2 2115.04,-329.2 2115.04,-329.2 2115.04,-317.2 2115.04,-317.2 2115.04,-311.2 2121.04,-305.2 2127.04,-305.2 2127.04,-305.2 2346.96,-305.2 2346.96,-305.2 2352.96,-305.2 2358.96,-311.2 2358.96,-317.2 2358.96,-317.2 2358.96,-329.2 2358.96,-329.2 2358.96,-335.2 2352.96,-341.2 2346.96,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2237" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">sample_covariance_entry_centered_representation</text>
 </a>
@@ -314,7 +314,7 @@
 <!-- n19 -->
 <g id="node16" class="node">
 <title>n19</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2146" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2146" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2146" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2146" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2633.16,-413.2C2633.16,-413.2 2344.84,-413.2 2344.84,-413.2 2338.84,-413.2 2332.84,-407.2 2332.84,-401.2 2332.84,-401.2 2332.84,-389.2 2332.84,-389.2 2332.84,-383.2 2338.84,-377.2 2344.84,-377.2 2344.84,-377.2 2633.16,-377.2 2633.16,-377.2 2639.16,-377.2 2645.16,-383.2 2645.16,-389.2 2645.16,-389.2 2645.16,-401.2 2645.16,-401.2 2645.16,-407.2 2639.16,-413.2 2633.16,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2489" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">sample_covariance_entry_bad_event_eq_centered_product_event</text>
 </a>
@@ -341,7 +341,7 @@
 <!-- n20 -->
 <g id="node17" class="node">
 <title>n20</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2171" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2171" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2171" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2171" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2742.4,-485.2C2742.4,-485.2 2563.6,-485.2 2563.6,-485.2 2557.6,-485.2 2551.6,-479.2 2551.6,-473.2 2551.6,-473.2 2551.6,-461.2 2551.6,-461.2 2551.6,-455.2 2557.6,-449.2 2563.6,-449.2 2563.6,-449.2 2742.4,-449.2 2742.4,-449.2 2748.4,-449.2 2754.4,-455.2 2754.4,-461.2 2754.4,-461.2 2754.4,-473.2 2754.4,-473.2 2754.4,-479.2 2748.4,-485.2 2742.4,-485.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2653" y="-464.2" font-family="Helvetica,sans-Serif" font-size="10.00">sample_covariance_coordinate_tail_union</text>
 </a>
@@ -392,7 +392,7 @@
 <!-- n21 -->
 <g id="node18" class="node">
 <title>n21</title>
-<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2287" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2287" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2287" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2287" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2587.03,-557.2C2587.03,-557.2 2360.97,-557.2 2360.97,-557.2 2354.97,-557.2 2348.97,-551.2 2348.97,-545.2 2348.97,-545.2 2348.97,-533.2 2348.97,-533.2 2348.97,-527.2 2354.97,-521.2 2360.97,-521.2 2360.97,-521.2 2587.03,-521.2 2587.03,-521.2 2593.03,-521.2 2599.03,-527.2 2599.03,-533.2 2599.03,-533.2 2599.03,-545.2 2599.03,-545.2 2599.03,-551.2 2593.03,-557.2 2587.03,-557.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2474" y="-536.2" font-family="Helvetica,sans-Serif" font-size="10.00">sample_covariance_coordinate_tail_union_absorbed</text>
 </a>
@@ -431,7 +431,7 @@
 <!-- n22 -->
 <g id="node19" class="node">
 <title>n22</title>
-<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2389" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2389" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2389" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2389" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2612.04,-629.2C2612.04,-629.2 2315.96,-629.2 2315.96,-629.2 2309.96,-629.2 2303.96,-623.2 2303.96,-617.2 2303.96,-617.2 2303.96,-605.2 2303.96,-605.2 2303.96,-599.2 2309.96,-593.2 2315.96,-593.2 2315.96,-593.2 2612.04,-593.2 2612.04,-593.2 2618.04,-593.2 2624.04,-599.2 2624.04,-605.2 2624.04,-605.2 2624.04,-617.2 2624.04,-617.2 2624.04,-623.2 2618.04,-629.2 2612.04,-629.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2464" y="-608.2" font-family="Helvetica,sans-Serif" font-size="10.00">sample_covariance_centered_entrywise_good_compl_tail_absorbed</text>
 </a>
@@ -470,7 +470,7 @@
 <!-- n23 -->
 <g id="node20" class="node">
 <title>n23</title>
-<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean#L204" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:204" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean#L204" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:204" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1964.94,-341.2C1964.94,-341.2 1785.06,-341.2 1785.06,-341.2 1779.06,-341.2 1773.06,-335.2 1773.06,-329.2 1773.06,-329.2 1773.06,-317.2 1773.06,-317.2 1773.06,-311.2 1779.06,-305.2 1785.06,-305.2 1785.06,-305.2 1964.94,-305.2 1964.94,-305.2 1970.94,-305.2 1976.94,-311.2 1976.94,-317.2 1976.94,-317.2 1976.94,-329.2 1976.94,-329.2 1976.94,-335.2 1970.94,-341.2 1964.94,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1875" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">sampleSecondMoment_entry_measurable</text>
 </a>
@@ -485,7 +485,7 @@
 <!-- n24 -->
 <g id="node21" class="node">
 <title>n24</title>
-<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2438" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2438" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2438" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2438" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2243.03,-413.2C2243.03,-413.2 1986.97,-413.2 1986.97,-413.2 1980.97,-413.2 1974.97,-407.2 1974.97,-401.2 1974.97,-401.2 1974.97,-389.2 1974.97,-389.2 1974.97,-383.2 1980.97,-377.2 1986.97,-377.2 1986.97,-377.2 2243.03,-377.2 2243.03,-377.2 2249.03,-377.2 2255.03,-383.2 2255.03,-389.2 2255.03,-389.2 2255.03,-401.2 2255.03,-401.2 2255.03,-407.2 2249.03,-413.2 2243.03,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2115" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">sample_covariance_centered_entrywise_good_measurable</text>
 </a>
@@ -506,7 +506,7 @@
 <!-- n25 -->
 <g id="node22" class="node">
 <title>n25</title>
-<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2459" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2459" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2459" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2459" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M2496.69,-701.2C2496.69,-701.2 2247.31,-701.2 2247.31,-701.2 2241.31,-701.2 2235.31,-695.2 2235.31,-689.2 2235.31,-689.2 2235.31,-677.2 2235.31,-677.2 2235.31,-671.2 2241.31,-665.2 2247.31,-665.2 2247.31,-665.2 2496.69,-665.2 2496.69,-665.2 2502.69,-665.2 2508.69,-671.2 2508.69,-677.2 2508.69,-677.2 2508.69,-689.2 2508.69,-689.2 2508.69,-695.2 2502.69,-701.2 2496.69,-701.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2372" y="-680.2" font-family="Helvetica,sans-Serif" font-size="10.00">sample_covariance_centered_entrywise_good_profile_tail</text>
 </a>
@@ -551,7 +551,7 @@
 <!-- n26 -->
 <g id="node23" class="node">
 <title>n26</title>
-<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Concentration/HansonWright.lean#L1341" xlink:title="lemma · Statlib/HighDim/Concentration/HansonWright.lean:1341" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Concentration/HansonWright.lean#L1341" xlink:title="lemma · Statlib/HighDim/Concentration/HansonWright.lean:1341" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1682.76,-341.2C1682.76,-341.2 1571.24,-341.2 1571.24,-341.2 1565.24,-341.2 1559.24,-335.2 1559.24,-329.2 1559.24,-329.2 1559.24,-317.2 1559.24,-317.2 1559.24,-311.2 1565.24,-305.2 1571.24,-305.2 1571.24,-305.2 1682.76,-305.2 1682.76,-305.2 1688.76,-305.2 1694.76,-311.2 1694.76,-317.2 1694.76,-317.2 1694.76,-329.2 1694.76,-329.2 1694.76,-335.2 1688.76,-341.2 1682.76,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1627" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">subgaussian_vector_coord</text>
 </a>
@@ -572,7 +572,7 @@
 <!-- n28 -->
 <g id="node24" class="node">
 <title>n28</title>
-<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2511" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2511" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L2511" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:2511" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1804.8,-413.2C1804.8,-413.2 1603.2,-413.2 1603.2,-413.2 1597.2,-413.2 1591.2,-407.2 1591.2,-401.2 1591.2,-401.2 1591.2,-389.2 1591.2,-389.2 1591.2,-383.2 1597.2,-377.2 1603.2,-377.2 1603.2,-377.2 1804.8,-377.2 1804.8,-377.2 1810.8,-377.2 1816.8,-383.2 1816.8,-389.2 1816.8,-389.2 1816.8,-401.2 1816.8,-401.2 1816.8,-407.2 1810.8,-413.2 1804.8,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1704" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">coordinate_sample_envelope_good_profile_tail</text>
 </a>
@@ -593,7 +593,7 @@
 <!-- n27 -->
 <g id="node48" class="node">
 <title>n27</title>
-<g id="a_node48"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/SubGaussian/subgaussian_meas_abs_ge_le_two_exp.lean#L9" xlink:title="theorem · Statlib/StatFoundation/RandomVariable/SubGaussian/subgaussian_meas_abs_ge_le_two_exp.lean:9" target="_blank">
+<g id="a_node48"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/SubGaussian/subgaussian_meas_abs_ge_le_two_exp.lean#L9" xlink:title="theorem · Statlib/StatFoundation/RandomVariable/SubGaussian/subgaussian_meas_abs_ge_le_two_exp.lean:9" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M692.34,-268C692.34,-268 519.66,-268 519.66,-268 513.66,-268 507.66,-262 507.66,-256 507.66,-256 507.66,-244 507.66,-244 507.66,-238 513.66,-232 519.66,-232 519.66,-232 692.34,-232 692.34,-232 698.34,-232 704.34,-238 704.34,-244 704.34,-244 704.34,-256 704.34,-256 704.34,-262 698.34,-268 692.34,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="606" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">subgaussian_meas_abs_ge_le_two_exp</text>
 </a>
@@ -608,7 +608,7 @@
 <!-- n29 -->
 <g id="node25" class="node">
 <title>n29</title>
-<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8775" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8775" target="_blank">
+<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8775" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8775" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M2388.53,-773.2C2388.53,-773.2 2147.47,-773.2 2147.47,-773.2 2141.47,-773.2 2135.47,-767.2 2135.47,-761.2 2135.47,-761.2 2135.47,-749.2 2135.47,-749.2 2135.47,-743.2 2141.47,-737.2 2147.47,-737.2 2147.47,-737.2 2388.53,-737.2 2388.53,-737.2 2394.53,-737.2 2400.53,-743.2 2400.53,-749.2 2400.53,-749.2 2400.53,-761.2 2400.53,-761.2 2400.53,-767.2 2394.53,-773.2 2388.53,-773.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2268" y="-752.2" font-family="Helvetica,sans-Serif" font-size="10.00">rademacher_l1_sample_energy_inputs_good_event_tail</text>
 </a>
@@ -659,7 +659,7 @@
 <!-- n32 -->
 <g id="node26" class="node">
 <title>n32</title>
-<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7375" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7375" target="_blank">
+<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7375" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7375" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1208.82,-341.2C1208.82,-341.2 1111.18,-341.2 1111.18,-341.2 1105.18,-341.2 1099.18,-335.2 1099.18,-329.2 1099.18,-329.2 1099.18,-317.2 1099.18,-317.2 1099.18,-311.2 1105.18,-305.2 1111.18,-305.2 1111.18,-305.2 1208.82,-305.2 1208.82,-305.2 1214.82,-305.2 1220.82,-311.2 1220.82,-317.2 1220.82,-317.2 1220.82,-329.2 1220.82,-329.2 1220.82,-335.2 1214.82,-341.2 1208.82,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1160" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">finset_range_bddAbove</text>
 </a>
@@ -668,7 +668,7 @@
 <!-- n33 -->
 <g id="node27" class="node">
 <title>n33</title>
-<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7382" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7382" target="_blank">
+<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7382" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7382" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1468.61,-413.2C1468.61,-413.2 1335.39,-413.2 1335.39,-413.2 1329.39,-413.2 1323.39,-407.2 1323.39,-401.2 1323.39,-401.2 1323.39,-389.2 1323.39,-389.2 1323.39,-383.2 1329.39,-377.2 1335.39,-377.2 1335.39,-377.2 1468.61,-377.2 1468.61,-377.2 1474.61,-377.2 1480.61,-383.2 1480.61,-389.2 1480.61,-389.2 1480.61,-401.2 1480.61,-401.2 1480.61,-407.2 1474.61,-413.2 1468.61,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1402" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">abs_sup_mul_eq_sup_abs_mul</text>
 </a>
@@ -683,7 +683,7 @@
 <!-- n34 -->
 <g id="node28" class="node">
 <title>n34</title>
-<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7417" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7417" target="_blank">
+<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7417" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7417" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1531.31,-485.2C1531.31,-485.2 1438.69,-485.2 1438.69,-485.2 1432.69,-485.2 1426.69,-479.2 1426.69,-473.2 1426.69,-473.2 1426.69,-461.2 1426.69,-461.2 1426.69,-455.2 1432.69,-449.2 1438.69,-449.2 1438.69,-449.2 1531.31,-449.2 1531.31,-449.2 1537.31,-449.2 1543.31,-455.2 1543.31,-461.2 1543.31,-461.2 1543.31,-473.2 1543.31,-473.2 1543.31,-479.2 1537.31,-485.2 1531.31,-485.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1485" y="-464.2" font-family="Helvetica,sans-Serif" font-size="10.00">sum_sup_abs_mul_eq</text>
 </a>
@@ -698,7 +698,7 @@
 <!-- n35 -->
 <g id="node29" class="node">
 <title>n35</title>
-<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/MatrixCompletion.lean#L59" xlink:title="def · Statlib/HighDim/Vocabulary/MatrixCompletion.lean:59" target="_blank">
+<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/MatrixCompletion.lean#L59" xlink:title="def · Statlib/HighDim/Vocabulary/MatrixCompletion.lean:59" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2005,-485.2C2005,-485.2 1975,-485.2 1975,-485.2 1969,-485.2 1963,-479.2 1963,-473.2 1963,-473.2 1963,-461.2 1963,-461.2 1963,-455.2 1969,-449.2 1975,-449.2 1975,-449.2 2005,-449.2 2005,-449.2 2011,-449.2 2017,-455.2 2017,-461.2 2017,-461.2 2017,-473.2 2017,-473.2 2017,-479.2 2011,-485.2 2005,-485.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1990" y="-464.2" font-family="Helvetica,sans-Serif" font-size="10.00">F</text>
 </a>
@@ -707,7 +707,7 @@
 <!-- n36 -->
 <g id="node30" class="node">
 <title>n36</title>
-<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7469" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7469" target="_blank">
+<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7469" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7469" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1678.83,-485.2C1678.83,-485.2 1573.17,-485.2 1573.17,-485.2 1567.17,-485.2 1561.17,-479.2 1561.17,-473.2 1561.17,-473.2 1561.17,-461.2 1561.17,-461.2 1561.17,-455.2 1567.17,-449.2 1573.17,-449.2 1573.17,-449.2 1678.83,-449.2 1678.83,-449.2 1684.83,-449.2 1690.83,-455.2 1690.83,-461.2 1690.83,-461.2 1690.83,-473.2 1690.83,-473.2 1690.83,-479.2 1684.83,-485.2 1678.83,-485.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1626" y="-464.2" font-family="Helvetica,sans-Serif" font-size="10.00">finset_sup&#39;_univ_eq_iSup</text>
 </a>
@@ -722,7 +722,7 @@
 <!-- n37 -->
 <g id="node31" class="node">
 <title>n37</title>
-<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7522" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7522" target="_blank">
+<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7522" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7522" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1098.94,-413.2C1098.94,-413.2 959.06,-413.2 959.06,-413.2 953.06,-413.2 947.06,-407.2 947.06,-401.2 947.06,-401.2 947.06,-389.2 947.06,-389.2 947.06,-383.2 953.06,-377.2 959.06,-377.2 959.06,-377.2 1098.94,-377.2 1098.94,-377.2 1104.94,-377.2 1110.94,-383.2 1110.94,-389.2 1110.94,-389.2 1110.94,-401.2 1110.94,-401.2 1110.94,-407.2 1104.94,-413.2 1098.94,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1029" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">sum_aug_sup_le_iSup_abs_sum</text>
 </a>
@@ -737,7 +737,7 @@
 <!-- n38 -->
 <g id="node32" class="node">
 <title>n38</title>
-<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7447" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7447" target="_blank">
+<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7447" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7447" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1223.48,-485.2C1223.48,-485.2 1112.52,-485.2 1112.52,-485.2 1106.52,-485.2 1100.52,-479.2 1100.52,-473.2 1100.52,-473.2 1100.52,-461.2 1100.52,-461.2 1100.52,-455.2 1106.52,-449.2 1112.52,-449.2 1112.52,-449.2 1223.48,-449.2 1223.48,-449.2 1229.48,-449.2 1235.48,-455.2 1235.48,-461.2 1235.48,-461.2 1235.48,-473.2 1235.48,-473.2 1235.48,-479.2 1229.48,-485.2 1223.48,-485.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1168" y="-464.2" font-family="Helvetica,sans-Serif" font-size="10.00">sum_le_sum_of_expect_le</text>
 </a>
@@ -746,7 +746,7 @@
 <!-- n39 -->
 <g id="node33" class="node">
 <title>n39</title>
-<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7432" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7432" target="_blank">
+<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7432" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7432" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1293.31,-413.2C1293.31,-413.2 1200.69,-413.2 1200.69,-413.2 1194.69,-413.2 1188.69,-407.2 1188.69,-401.2 1188.69,-401.2 1188.69,-389.2 1188.69,-389.2 1188.69,-383.2 1194.69,-377.2 1200.69,-377.2 1200.69,-377.2 1293.31,-377.2 1293.31,-377.2 1299.31,-377.2 1305.31,-383.2 1305.31,-389.2 1305.31,-389.2 1305.31,-401.2 1305.31,-401.2 1305.31,-407.2 1299.31,-413.2 1293.31,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1247" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">abs_le_max_add_max</text>
 </a>
@@ -755,7 +755,7 @@
 <!-- n40 -->
 <g id="node34" class="node">
 <title>n40</title>
-<g id="a_node34"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7492" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7492" target="_blank">
+<g id="a_node34"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7492" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7492" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1396.51,-485.2C1396.51,-485.2 1265.49,-485.2 1265.49,-485.2 1259.49,-485.2 1253.49,-479.2 1253.49,-473.2 1253.49,-473.2 1253.49,-461.2 1253.49,-461.2 1253.49,-455.2 1259.49,-449.2 1265.49,-449.2 1265.49,-449.2 1396.51,-449.2 1396.51,-449.2 1402.51,-449.2 1408.51,-455.2 1408.51,-461.2 1408.51,-461.2 1408.51,-473.2 1408.51,-473.2 1408.51,-479.2 1402.51,-485.2 1396.51,-485.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1331" y="-464.2" font-family="Helvetica,sans-Serif" font-size="10.00">abs_sup_le_sup_add_sup_neg</text>
 </a>
@@ -776,7 +776,7 @@
 <!-- n41 -->
 <g id="node35" class="node">
 <title>n41</title>
-<g id="a_node35"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7483" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7483" target="_blank">
+<g id="a_node35"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7483" xlink:title="private lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7483" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1051.31,-485.2C1051.31,-485.2 978.69,-485.2 978.69,-485.2 972.69,-485.2 966.69,-479.2 966.69,-473.2 966.69,-473.2 966.69,-461.2 966.69,-461.2 966.69,-455.2 972.69,-449.2 978.69,-449.2 978.69,-449.2 1051.31,-449.2 1051.31,-449.2 1057.31,-449.2 1063.31,-455.2 1063.31,-461.2 1063.31,-461.2 1063.31,-473.2 1063.31,-473.2 1063.31,-479.2 1057.31,-485.2 1051.31,-485.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1015" y="-464.2" font-family="Helvetica,sans-Serif" font-size="10.00">iSup_abs_nonneg</text>
 </a>
@@ -791,7 +791,7 @@
 <!-- n42 -->
 <g id="node36" class="node">
 <title>n42</title>
-<g id="a_node36"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L38" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:38" target="_blank">
+<g id="a_node36"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/Norms.lean#L38" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:38" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1932.5,-485.2C1932.5,-485.2 1741.5,-485.2 1741.5,-485.2 1735.5,-485.2 1729.5,-479.2 1729.5,-473.2 1729.5,-473.2 1729.5,-461.2 1729.5,-461.2 1729.5,-455.2 1735.5,-449.2 1741.5,-449.2 1741.5,-449.2 1932.5,-449.2 1932.5,-449.2 1938.5,-449.2 1944.5,-455.2 1944.5,-461.2 1944.5,-461.2 1944.5,-473.2 1944.5,-473.2 1944.5,-479.2 1938.5,-485.2 1932.5,-485.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1837" y="-464.2" font-family="Helvetica,sans-Serif" font-size="10.00">abs_sum_mul_le_l1Norm_mul_coord_bound</text>
 </a>
@@ -806,7 +806,7 @@
 <!-- n43 -->
 <g id="node37" class="node">
 <title>n43</title>
-<g id="a_node37"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7564" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7564" target="_blank">
+<g id="a_node37"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L7564" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7564" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1625.24,-557.2C1625.24,-557.2 1344.76,-557.2 1344.76,-557.2 1338.76,-557.2 1332.76,-551.2 1332.76,-545.2 1332.76,-545.2 1332.76,-533.2 1332.76,-533.2 1332.76,-527.2 1338.76,-521.2 1344.76,-521.2 1344.76,-521.2 1625.24,-521.2 1625.24,-521.2 1631.24,-521.2 1637.24,-527.2 1637.24,-533.2 1637.24,-533.2 1637.24,-545.2 1637.24,-545.2 1637.24,-551.2 1631.24,-557.2 1625.24,-557.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1485" y="-536.2" font-family="Helvetica,sans-Serif" font-size="10.00">deterministic_l1_lipschitz_profile_rademacher_complexity_bound</text>
 </a>
@@ -875,7 +875,7 @@
 <!-- n4 -->
 <g id="node44" class="node">
 <title>n4</title>
-<g id="a_node44"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean#L50" xlink:title="def · Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:50" target="_blank">
+<g id="a_node44"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean#L50" xlink:title="def · Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:50" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M374.69,-52C374.69,-52 309.31,-52 309.31,-52 303.31,-52 297.31,-46 297.31,-40 297.31,-40 297.31,-28 297.31,-28 297.31,-22 303.31,-16 309.31,-16 309.31,-16 374.69,-16 374.69,-16 380.69,-16 386.69,-22 386.69,-28 386.69,-28 386.69,-40 386.69,-40 386.69,-46 380.69,-52 374.69,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="342" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">rademacherSign</text>
 </a>
@@ -890,7 +890,7 @@
 <!-- n5 -->
 <g id="node45" class="node">
 <title>n5</title>
-<g id="a_node45"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean#L56" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:56" target="_blank">
+<g id="a_node45"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean#L56" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:56" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M871.36,-124C871.36,-124 732.64,-124 732.64,-124 726.64,-124 720.64,-118 720.64,-112 720.64,-112 720.64,-100 720.64,-100 720.64,-94 726.64,-88 732.64,-88 732.64,-88 871.36,-88 871.36,-88 877.36,-88 883.36,-94 883.36,-100 883.36,-100 883.36,-112 883.36,-112 883.36,-118 877.36,-124 871.36,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="802" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">empiricalRademacherComplexity</text>
 </a>
@@ -905,7 +905,7 @@
 <!-- n31 -->
 <g id="node50" class="node">
 <title>n31</title>
-<g id="a_node50"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/EmpiricalProcess/RademacherContraction.lean#L772" xlink:title="theorem · Statlib/StatFoundation/EmpiricalProcess/RademacherContraction.lean:772" target="_blank">
+<g id="a_node50"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/EmpiricalProcess/RademacherContraction.lean#L772" xlink:title="theorem · Statlib/StatFoundation/EmpiricalProcess/RademacherContraction.lean:772" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M870.92,-196C870.92,-196 771.08,-196 771.08,-196 765.08,-196 759.08,-190 759.08,-184 759.08,-184 759.08,-172 759.08,-172 759.08,-166 765.08,-160 771.08,-160 771.08,-160 870.92,-160 870.92,-160 876.92,-160 882.92,-166 882.92,-172 882.92,-172 882.92,-184 882.92,-184 882.92,-190 876.92,-196 870.92,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="821" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">rademacher_contraction</text>
 </a>
@@ -920,7 +920,7 @@
 <!-- n44 -->
 <g id="node38" class="node">
 <title>n44</title>
-<g id="a_node38"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8029" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8029" target="_blank">
+<g id="a_node38"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8029" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8029" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1935.05,-557.2C1935.05,-557.2 1782.95,-557.2 1782.95,-557.2 1776.95,-557.2 1770.95,-551.2 1770.95,-545.2 1770.95,-545.2 1770.95,-533.2 1770.95,-533.2 1770.95,-527.2 1776.95,-521.2 1782.95,-521.2 1782.95,-521.2 1935.05,-521.2 1935.05,-521.2 1941.05,-521.2 1947.05,-527.2 1947.05,-533.2 1947.05,-533.2 1947.05,-545.2 1947.05,-545.2 1947.05,-551.2 1941.05,-557.2 1935.05,-557.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1859" y="-536.2" font-family="Helvetica,sans-Serif" font-size="10.00">quadratic_residual_clipped_lipschitz</text>
 </a>
@@ -929,7 +929,7 @@
 <!-- n45 -->
 <g id="node39" class="node">
 <title>n45</title>
-<g id="a_node39"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8156" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8156" target="_blank">
+<g id="a_node39"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8156" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8156" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M2024.55,-629.2C2024.55,-629.2 1693.45,-629.2 1693.45,-629.2 1687.45,-629.2 1681.45,-623.2 1681.45,-617.2 1681.45,-617.2 1681.45,-605.2 1681.45,-605.2 1681.45,-599.2 1687.45,-593.2 1693.45,-593.2 1693.45,-593.2 2024.55,-593.2 2024.55,-593.2 2030.55,-593.2 2036.55,-599.2 2036.55,-605.2 2036.55,-605.2 2036.55,-617.2 2036.55,-617.2 2036.55,-623.2 2030.55,-629.2 2024.55,-629.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1859" y="-608.2" font-family="Helvetica,sans-Serif" font-size="10.00">deterministic_l1_clipped_quadratic_residual_rademacher_complexity_bound</text>
 </a>
@@ -962,7 +962,7 @@
 <!-- n46 -->
 <g id="node40" class="node">
 <title>n46</title>
-<g id="a_node40"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8241" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8241" target="_blank">
+<g id="a_node40"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8241" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8241" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M2032,-701.2C2032,-701.2 1712,-701.2 1712,-701.2 1706,-701.2 1700,-695.2 1700,-689.2 1700,-689.2 1700,-677.2 1700,-677.2 1700,-671.2 1706,-665.2 1712,-665.2 1712,-665.2 2032,-665.2 2032,-665.2 2038,-665.2 2044,-671.2 2044,-677.2 2044,-677.2 2044,-689.2 2044,-689.2 2044,-695.2 2038,-701.2 2032,-701.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1872" y="-680.2" font-family="Helvetica,sans-Serif" font-size="10.00">deterministic_l1_square_residual_decomposition_sample_channel_bound</text>
 </a>
@@ -1001,7 +1001,7 @@
 <!-- n47 -->
 <g id="node41" class="node">
 <title>n47</title>
-<g id="a_node41"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8360" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8360" target="_blank">
+<g id="a_node41"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8360" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8360" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M2065.49,-773.2C2065.49,-773.2 1740.51,-773.2 1740.51,-773.2 1734.51,-773.2 1728.51,-767.2 1728.51,-761.2 1728.51,-761.2 1728.51,-749.2 1728.51,-749.2 1728.51,-743.2 1734.51,-737.2 1740.51,-737.2 1740.51,-737.2 2065.49,-737.2 2065.49,-737.2 2071.49,-737.2 2077.49,-743.2 2077.49,-749.2 2077.49,-749.2 2077.49,-761.2 2077.49,-761.2 2077.49,-767.2 2071.49,-773.2 2065.49,-773.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1903" y="-752.2" font-family="Helvetica,sans-Serif" font-size="10.00">deterministic_l1_sample_bounded_square_rademacher_complexity_bound</text>
 </a>
@@ -1034,7 +1034,7 @@
 <!-- n53 -->
 <g id="node42" class="node">
 <title>n53</title>
-<g id="a_node42"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8932" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8932" target="_blank">
+<g id="a_node42"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L8932" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8932" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M2392.98,-845.2C2392.98,-845.2 2143.02,-845.2 2143.02,-845.2 2137.02,-845.2 2131.02,-839.2 2131.02,-833.2 2131.02,-833.2 2131.02,-821.2 2131.02,-821.2 2131.02,-815.2 2137.02,-809.2 2143.02,-809.2 2143.02,-809.2 2392.98,-809.2 2392.98,-809.2 2398.98,-809.2 2404.98,-815.2 2404.98,-821.2 2404.98,-821.2 2404.98,-833.2 2404.98,-833.2 2404.98,-839.2 2398.98,-845.2 2392.98,-845.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2268" y="-824.2" font-family="Helvetica,sans-Serif" font-size="10.00">rademacher_l1_good_event_empirical_square_bound_tail</text>
 </a>
@@ -1085,7 +1085,7 @@
 <!-- n52 -->
 <g id="node55" class="node">
 <title>n52</title>
-<g id="a_node55"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/EmpiricalProcess/FiniteClassRademacherComplexity.lean#L13" xlink:title="theorem · Statlib/StatFoundation/EmpiricalProcess/FiniteClassRademacherComplexity.lean:13" target="_blank">
+<g id="a_node55"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/EmpiricalProcess/FiniteClassRademacherComplexity.lean#L13" xlink:title="theorem · Statlib/StatFoundation/EmpiricalProcess/FiniteClassRademacherComplexity.lean:13" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M321.59,-268C321.59,-268 168.41,-268 168.41,-268 162.41,-268 156.41,-262 156.41,-256 156.41,-256 156.41,-244 156.41,-244 156.41,-238 162.41,-232 168.41,-232 168.41,-232 321.59,-232 321.59,-232 327.59,-232 333.59,-238 333.59,-244 333.59,-244 333.59,-256 333.59,-256 333.59,-262 327.59,-268 321.59,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="245" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">finite_class_rademacher_complexity</text>
 </a>
@@ -1100,7 +1100,7 @@
 <!-- n54 -->
 <g id="node43" class="node">
 <title>n54</title>
-<g id="a_node43"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L9026" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:9026" target="_blank">
+<g id="a_node43"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean#L9026" xlink:title="theorem · Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:9026" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M2909.43,-917.2C2909.43,-917.2 2640.57,-917.2 2640.57,-917.2 2634.57,-917.2 2628.57,-911.2 2628.57,-905.2 2628.57,-905.2 2628.57,-893.2 2628.57,-893.2 2628.57,-887.2 2634.57,-881.2 2640.57,-881.2 2640.57,-881.2 2909.43,-881.2 2909.43,-881.2 2915.43,-881.2 2921.43,-887.2 2921.43,-893.2 2921.43,-893.2 2921.43,-905.2 2921.43,-905.2 2921.43,-911.2 2915.43,-917.2 2909.43,-917.2"/>
 <text xml:space="preserve" text-anchor="middle" x="2775" y="-896.2" font-family="Helvetica,sans-Serif" font-size="10.00">rademacher_l1_good_event_empirical_square_bad_event_tail</text>
 </a>
@@ -1157,7 +1157,7 @@
 <!-- n30 -->
 <g id="node49" class="node">
 <title>n30</title>
-<g id="a_node49"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/EmpiricalProcess/RademacherContraction.lean#L19" xlink:title="lemma · Statlib/StatFoundation/EmpiricalProcess/RademacherContraction.lean:19" target="_blank">
+<g id="a_node49"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/EmpiricalProcess/RademacherContraction.lean#L19" xlink:title="lemma · Statlib/StatFoundation/EmpiricalProcess/RademacherContraction.lean:19" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M670.6,-124C670.6,-124 517.4,-124 517.4,-124 511.4,-124 505.4,-118 505.4,-112 505.4,-112 505.4,-100 505.4,-100 505.4,-94 511.4,-88 517.4,-88 517.4,-88 670.6,-88 670.6,-88 676.6,-88 682.6,-94 682.6,-100 682.6,-100 682.6,-112 682.6,-112 682.6,-118 676.6,-124 670.6,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="594" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">rademacher_contraction_with_offset</text>
 </a>
@@ -1184,7 +1184,7 @@
 <!-- n48 -->
 <g id="node51" class="node">
 <title>n48</title>
-<g id="a_node51"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean#L11" xlink:title="private lemma · Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean:11" target="_blank">
+<g id="a_node51"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean#L11" xlink:title="private lemma · Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean:11" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M475.83,-124C475.83,-124 318.17,-124 318.17,-124 312.17,-124 306.17,-118 306.17,-112 306.17,-112 306.17,-100 306.17,-100 306.17,-94 312.17,-88 318.17,-88 318.17,-88 475.83,-88 475.83,-88 481.83,-88 487.83,-94 487.83,-100 487.83,-100 487.83,-112 487.83,-112 487.83,-118 481.83,-124 475.83,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="397" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">rademacher_sign_sum_exp_eq_prod</text>
 </a>
@@ -1199,7 +1199,7 @@
 <!-- n49 -->
 <g id="node52" class="node">
 <title>n49</title>
-<g id="a_node52"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean#L37" xlink:title="private lemma · Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean:37" target="_blank">
+<g id="a_node52"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean#L37" xlink:title="private lemma · Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean:37" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M255.66,-124C255.66,-124 136.34,-124 136.34,-124 130.34,-124 124.34,-118 124.34,-112 124.34,-112 124.34,-100 124.34,-100 124.34,-94 130.34,-88 136.34,-88 136.34,-88 255.66,-88 255.66,-88 261.66,-88 267.66,-94 267.66,-100 267.66,-100 267.66,-112 267.66,-112 267.66,-118 261.66,-124 255.66,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="196" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">cosh_le_exp_half_sq_bound</text>
 </a>
@@ -1208,7 +1208,7 @@
 <!-- n50 -->
 <g id="node53" class="node">
 <title>n50</title>
-<g id="a_node53"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean#L41" xlink:title="lemma · Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean:41" target="_blank">
+<g id="a_node53"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean#L41" xlink:title="lemma · Statlib/StatFoundation/EmpiricalProcess/RademacherSignMGF.lean:41" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M483.43,-196C483.43,-196 358.57,-196 358.57,-196 352.57,-196 346.57,-190 346.57,-184 346.57,-184 346.57,-172 346.57,-172 346.57,-166 352.57,-160 358.57,-160 358.57,-160 483.43,-160 483.43,-160 489.43,-160 495.43,-166 495.43,-172 495.43,-172 495.43,-184 495.43,-184 495.43,-190 489.43,-196 483.43,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="421" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">rademacher_sign_mgf_bound</text>
 </a>
@@ -1235,7 +1235,7 @@
 <!-- n51 -->
 <g id="node54" class="node">
 <title>n51</title>
-<g id="a_node54"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Concentration/ExponentialType/subgaussian_max_expectation_le.lean#L13" xlink:title="theorem · Statlib/StatFoundation/Concentration/ExponentialType/subgaussian_max_expectation_le.lean:13" target="_blank">
+<g id="a_node54"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Concentration/ExponentialType/subgaussian_max_expectation_le.lean#L13" xlink:title="theorem · Statlib/StatFoundation/Concentration/ExponentialType/subgaussian_max_expectation_le.lean:13" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M316.33,-196C316.33,-196 173.67,-196 173.67,-196 167.67,-196 161.67,-190 161.67,-184 161.67,-184 161.67,-172 161.67,-172 161.67,-166 167.67,-160 173.67,-160 173.67,-160 316.33,-160 316.33,-160 322.33,-160 328.33,-166 328.33,-172 328.33,-172 328.33,-184 328.33,-184 328.33,-190 322.33,-196 316.33,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="245" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">subgaussian_max_expectation_le</text>
 </a>

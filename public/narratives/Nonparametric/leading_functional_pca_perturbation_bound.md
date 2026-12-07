@@ -5,7 +5,7 @@ Closure: 2 declarations across 2 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  ◆ `FunctionalData` — abbrev · `Statlib/Nonparametric/FunctionalData/Vocabulary.lean:15`  _(also used by 4: meanEstimator_pointwise_holder, sampleNormalEquations, tikhonov_strong_minimality, …)_
+  ◆ `FunctionalData` — abbrev · `Statlib/Nonparametric/FunctionalData/Vocabulary.lean:15`  _(also used by 6: hilbert_mean_empirical_bernstein_confidence_ball, meanEstimator_pointwise_holder, bounded_random_design_ridge_population_risk, …)_
 ★ `leading_functional_pca_perturbation_bound` — theorem · `Statlib/Nonparametric/FunctionalData/PCA.lean:578` **← headline**
 
 ## Dependency diagram

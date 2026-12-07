@@ -10,7 +10,7 @@ Reading order (foundations first, headline last):
   ◆ `finiteCoordinateVector` — noncomputable abbrev · `Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:25`  _(also used by 43: tendstoInDistribution_debiasedLasso_scaledCenteredFiniteCoordinate_of_linearScore_and_l1_rowApprox_real, tendstoInDistribution_debiasedLasso_scaledCenteredFiniteCoordinate_of_scoreVector_and_l1_rowApprox_real, tendstoInDistribution_studentizedDebiasedLasso_coordinate_of_scoreVector_l1_rowApprox_and_se_real, …)_
     ◆ `canonicalGaussianVector` — noncomputable def · `Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:408`  _(also used by 14: gaussianMax_lowerTail_of_positiveCorrelation_sum_step_4, stein_standardPi_moments, stein_canonical_covariance_moments, …)_
         ◆ `standardReal` — abbrev · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33`  _(also used by 111: single_square_law, wald_statistic_asymptotic_chisq1, score_statistic_asymptotic_chisq1, …)_
-    ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 103: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, sum_sq_standardPi_chisq_d, …)_
+    ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 104: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, sum_sq_standardPi_chisq_d, …)_
         · `real_isHermitian_of_isSymm` — lemma · `Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:187`  _(also used by 3: sampleCovariance_concentration, subgaussian_rip_tail, pca_eigvec_perturbation)_
       · `centeredGaussianVector_symmetrizedCovariance_posSemidef_aux` — private lemma · `Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:2156`  _(also used by 1: IsCenteredGaussianVector.posSemidef_symmetrizedCovariance)_
           · `star_dot_mulVec_adjoint'` — private lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:412`
@@ -19,7 +19,7 @@ Reading order (foundations first, headline last):
             · `standardReal_const_mul_gaussian` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:389`  _(also used by 6: gaussianMax_deviation_diagonal, gaussianMax_density_anticoncentration_diagonal, steinIdentity_1D_gaussianReal, …)_
           · `standardPi_projection_gaussian_one` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:397`
           · `standardPi_projection_gaussian_step` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:438`
-        ★ `standardPi_projection_gaussian` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513`  _(also used by 3: gaussianVector_max_deviation_le_exp, stein_standardPi_moments, standardPi_projection_law_real)_
+        ★ `standardPi_projection_gaussian` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513`  _(also used by 4: gaussian_krr_empirical_prediction_risk, gaussianVector_max_deviation_le_exp, stein_standardPi_moments, …)_
     · `canonicalGaussianVector_quadratic` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:441`
     · `canonicalGaussianVector_isCenteredGaussianVector` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:466`  _(also used by 9: gaussianMax_lowerTail_of_positiveCorrelation_sum_step_4, stein_standardPi_moments, Statlib.StatFoundation.RandomVariable.Gaussian.gaussian_stein_integration_by_parts, …)_
         · `charFun_map_innerSL` — lemma · `Statlib/StatFoundation/Convergence/AnalysisTools/CramerWold.lean:22`  _(also used by 3: gaussian_whitening_from_projection_laws, isTight_of_charFun_tendsto_inner, cramer_wold_reverse)_
@@ -66,7 +66,7 @@ Reading order (foundations first, headline last):
       · `standardPi_polyhedron_increment_le` — lemma · `Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:3905`
     · `statopia_math_node_655384580_28682dea` — private lemma · `Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:4176`
   · `gaussianVector_rectangle_increment_le` — lemma · `Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:4222`  _(also used by 1: nazarov_interval_bridge)_
-  · `measure_le_ofReal_of_measureReal_le` — lemma · `Statlib/StatFoundation/BasicAnalysis/measure_le_ofReal_of_measureReal_le.lean:10`  _(also used by 6: offDiagCoeffVec_norm_sq_tail_le_frobenius, decoupledOffDiagQuadForm_prod_tail_le_lintegral_spectral, decoupledOffDiagQuadForm_prod_tail_le_lintegral_frobenius, …)_
+  · `measure_le_ofReal_of_measureReal_le` — lemma · `Statlib/StatFoundation/BasicAnalysis/measure_le_ofReal_of_measureReal_le.lean:10`  _(also used by 7: offDiagCoeffVec_norm_sq_tail_le_frobenius, decoupledOffDiagQuadForm_prod_tail_le_lintegral_spectral, decoupledOffDiagQuadForm_prod_tail_le_lintegral_frobenius, …)_
 ★ `gaussianMax_nazarov_anticoncentration` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:4488` **← headline**
 
 > Closure has 63 declarations — diagram omitted (cap 60).

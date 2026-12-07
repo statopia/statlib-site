@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean#L22" xlink:title="noncomputable def · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:22" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean#L22" xlink:title="noncomputable def · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:22" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1373.8,-268C1373.8,-268 1316.2,-268 1316.2,-268 1310.2,-268 1304.2,-262 1304.2,-256 1304.2,-256 1304.2,-244 1304.2,-244 1304.2,-238 1310.2,-232 1316.2,-232 1316.2,-232 1373.8,-232 1373.8,-232 1379.8,-232 1385.8,-238 1385.8,-244 1385.8,-244 1385.8,-256 1385.8,-256 1385.8,-262 1379.8,-268 1373.8,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1345" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SvSoftThreshold.lean#L26" xlink:title="def · Statlib/HighDim/MatrixAnalysis/SvSoftThreshold.lean:26" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SvSoftThreshold.lean#L26" xlink:title="def · Statlib/HighDim/MatrixAnalysis/SvSoftThreshold.lean:26" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1043.79,-484C1043.79,-484 986.21,-484 986.21,-484 980.21,-484 974.21,-478 974.21,-472 974.21,-472 974.21,-460 974.21,-460 974.21,-454 980.21,-448 986.21,-448 986.21,-448 1043.79,-448 1043.79,-448 1049.79,-448 1055.79,-454 1055.79,-460 1055.79,-460 1055.79,-472 1055.79,-472 1055.79,-478 1049.79,-484 1043.79,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1015" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">frobeniusNorm</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L11" xlink:title="private def · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:11" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L11" xlink:title="private def · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:11" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1294,-340C1294,-340 1264,-340 1264,-340 1258,-340 1252,-334 1252,-328 1252,-328 1252,-316 1252,-316 1252,-310 1258,-304 1264,-304 1264,-304 1294,-304 1294,-304 1300,-304 1306,-310 1306,-316 1306,-316 1306,-328 1306,-328 1306,-334 1300,-340 1294,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1279" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">sv</text>
 </a>
@@ -51,7 +51,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/FrobeniusNormSvdRelation.lean#L11" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/FrobeniusNormSvdRelation.lean:11" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/FrobeniusNormSvdRelation.lean#L11" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/FrobeniusNormSvdRelation.lean:11" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1582.48,-484C1582.48,-484 1461.52,-484 1461.52,-484 1455.52,-484 1449.52,-478 1449.52,-472 1449.52,-472 1449.52,-460 1449.52,-460 1449.52,-454 1455.52,-448 1461.52,-448 1461.52,-448 1582.48,-448 1582.48,-448 1588.48,-448 1594.48,-454 1594.48,-460 1594.48,-460 1594.48,-472 1594.48,-472 1594.48,-478 1588.48,-484 1582.48,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1522" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">frobenius_norm_svd_relation</text>
 </a>
@@ -66,7 +66,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/MatrixCompletion.lean#L59" xlink:title="def · Statlib/HighDim/Vocabulary/MatrixCompletion.lean:59" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/MatrixCompletion.lean#L59" xlink:title="def · Statlib/HighDim/Vocabulary/MatrixCompletion.lean:59" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1020,-412C1020,-412 990,-412 990,-412 984,-412 978,-406 978,-400 978,-400 978,-388 978,-388 978,-382 984,-376 990,-376 990,-376 1020,-376 1020,-376 1026,-376 1032,-382 1032,-388 1032,-388 1032,-400 1032,-400 1032,-406 1026,-412 1020,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1005" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">F</text>
 </a>
@@ -75,7 +75,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/SVD.lean#L37" xlink:title="structure · Statlib/HighDim/Vocabulary/SVD.lean:37" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/SVD.lean#L37" xlink:title="structure · Statlib/HighDim/Vocabulary/SVD.lean:37" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M1274,-268C1274,-268 1244,-268 1244,-268 1238,-268 1232,-262 1232,-256 1232,-256 1232,-244 1232,-244 1232,-238 1238,-232 1244,-232 1244,-232 1274,-232 1274,-232 1280,-232 1286,-238 1286,-244 1286,-244 1286,-256 1286,-256 1286,-262 1280,-268 1274,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1259" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">SVD</text>
 </a>
@@ -84,7 +84,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean#L20" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean:20" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean#L20" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean:20" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M704.34,-340C704.34,-340 665.66,-340 665.66,-340 659.66,-340 653.66,-334 653.66,-328 653.66,-328 653.66,-316 653.66,-316 653.66,-310 659.66,-304 665.66,-304 665.66,-304 704.34,-304 704.34,-304 710.34,-304 716.34,-310 716.34,-316 716.34,-316 716.34,-328 716.34,-328 716.34,-334 710.34,-340 704.34,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="685" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">svd_exists</text>
 </a>
@@ -99,7 +99,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean#L39" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:39" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean#L39" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:39" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1222.26,-340C1222.26,-340 1115.74,-340 1115.74,-340 1109.74,-340 1103.74,-334 1103.74,-328 1103.74,-328 1103.74,-316 1103.74,-316 1103.74,-310 1109.74,-304 1115.74,-304 1115.74,-304 1222.26,-304 1222.26,-304 1228.26,-304 1234.26,-310 1234.26,-316 1234.26,-316 1234.26,-328 1234.26,-328 1234.26,-334 1228.26,-340 1222.26,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1169" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">singular_value_properties</text>
 </a>
@@ -114,7 +114,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/SVD.lean#L79" xlink:title="def · Statlib/HighDim/Vocabulary/SVD.lean:79" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/SVD.lean#L79" xlink:title="def · Statlib/HighDim/Vocabulary/SVD.lean:79" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M248.3,-340C248.3,-340 195.7,-340 195.7,-340 189.7,-340 183.7,-334 183.7,-328 183.7,-328 183.7,-316 183.7,-316 183.7,-310 189.7,-304 195.7,-304 195.7,-304 248.3,-304 248.3,-304 254.3,-304 260.3,-310 260.3,-316 260.3,-316 260.3,-328 260.3,-328 260.3,-334 254.3,-340 248.3,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="222" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">singularValue</text>
 </a>
@@ -123,7 +123,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean#L30" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:30" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean#L30" xlink:title="lemma · Statlib/HighDim/MatrixAnalysis/SingularValueProperties.lean:30" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1074.1,-340C1074.1,-340 945.9,-340 945.9,-340 939.9,-340 933.9,-334 933.9,-328 933.9,-328 933.9,-316 933.9,-316 933.9,-310 939.9,-304 945.9,-304 945.9,-304 1074.1,-304 1074.1,-304 1080.1,-304 1086.1,-310 1086.1,-316 1086.1,-316 1086.1,-328 1086.1,-328 1086.1,-334 1080.1,-340 1074.1,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1010" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues_eq_vocabulary</text>
 </a>
@@ -138,7 +138,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean#L663" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean:663" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean#L663" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SVDFoundation.lean:663" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M864.1,-340C864.1,-340 745.9,-340 745.9,-340 739.9,-340 733.9,-334 733.9,-328 733.9,-328 733.9,-316 733.9,-316 733.9,-310 739.9,-304 745.9,-304 745.9,-304 864.1,-304 864.1,-304 870.1,-304 876.1,-310 876.1,-316 876.1,-316 876.1,-328 876.1,-328 876.1,-334 870.1,-340 864.1,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="805" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">svd_singular_values_unique</text>
 </a>
@@ -153,7 +153,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Spectral.lean#L23" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Spectral.lean:23" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/Spectral.lean#L23" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Spectral.lean:23" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M179.75,-196C179.75,-196 108.25,-196 108.25,-196 102.25,-196 96.25,-190 96.25,-184 96.25,-184 96.25,-172 96.25,-172 96.25,-166 102.25,-160 108.25,-160 108.25,-160 179.75,-160 179.75,-160 185.75,-160 191.75,-166 191.75,-172 191.75,-172 191.75,-184 191.75,-184 191.75,-190 185.75,-196 179.75,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="144" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">eigenSubspaceGt</text>
 </a>
@@ -162,7 +162,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Spectral.lean#L16" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Spectral.lean:16" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/Spectral.lean#L16" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Spectral.lean:16" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1079.03,-196C1079.03,-196 1006.97,-196 1006.97,-196 1000.97,-196 994.97,-190 994.97,-184 994.97,-184 994.97,-172 994.97,-172 994.97,-166 1000.97,-160 1006.97,-160 1006.97,-160 1079.03,-160 1079.03,-160 1085.03,-160 1091.03,-166 1091.03,-172 1091.03,-172 1091.03,-184 1091.03,-184 1091.03,-190 1085.03,-196 1079.03,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1043" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">eigenSubspaceLe</text>
 </a>
@@ -171,7 +171,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L201" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:201" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L201" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:201" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M795.66,-52C795.66,-52 656.34,-52 656.34,-52 650.34,-52 644.34,-46 644.34,-40 644.34,-40 644.34,-28 644.34,-28 644.34,-22 650.34,-16 656.34,-16 656.34,-16 795.66,-16 795.66,-16 801.66,-16 807.66,-22 807.66,-28 807.66,-28 807.66,-40 807.66,-40 807.66,-46 801.66,-52 795.66,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="726" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">toEuclideanLin_eigenvectorBasis</text>
 </a>
@@ -180,7 +180,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L208" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:208" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L208" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:208" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M778.7,-124C778.7,-124 673.3,-124 673.3,-124 667.3,-124 661.3,-118 661.3,-112 661.3,-112 661.3,-100 661.3,-100 661.3,-94 667.3,-88 673.3,-88 673.3,-88 778.7,-88 778.7,-88 784.7,-88 790.7,-94 790.7,-100 790.7,-100 790.7,-112 790.7,-112 790.7,-118 784.7,-124 778.7,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="726" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">toEuclideanLin_sum_repr</text>
 </a>
@@ -195,7 +195,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L226" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:226" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L226" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:226" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M798.44,-196C798.44,-196 653.56,-196 653.56,-196 647.56,-196 641.56,-190 641.56,-184 641.56,-184 641.56,-172 641.56,-172 641.56,-166 647.56,-160 653.56,-160 653.56,-160 798.44,-160 798.44,-160 804.44,-160 810.44,-166 810.44,-172 810.44,-172 810.44,-184 810.44,-184 810.44,-190 804.44,-196 798.44,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="726" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">hermitian_rayleigh_eq_sum_eigen</text>
 </a>
@@ -210,7 +210,7 @@
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L259" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:259" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L259" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:259" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M604.44,-196C604.44,-196 409.56,-196 409.56,-196 403.56,-196 397.56,-190 397.56,-184 397.56,-184 397.56,-172 397.56,-172 397.56,-166 403.56,-160 409.56,-160 409.56,-160 604.44,-160 604.44,-160 610.44,-160 616.44,-166 616.44,-172 616.44,-172 616.44,-184 616.44,-184 616.44,-190 610.44,-196 604.44,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="507" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">orthonormalBasis_norm_sq_eq_sum_repr_sq</text>
 </a>
@@ -219,7 +219,7 @@
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L514" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:514" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L514" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:514" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M596.18,-268C596.18,-268 411.82,-268 411.82,-268 405.82,-268 399.82,-262 399.82,-256 399.82,-256 399.82,-244 399.82,-244 399.82,-238 405.82,-232 411.82,-232 411.82,-232 596.18,-232 596.18,-232 602.18,-232 608.18,-238 608.18,-244 608.18,-244 608.18,-256 608.18,-256 608.18,-262 602.18,-268 596.18,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="504" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">hermitian_rayleigh_gt_of_support_eigen_gt</text>
 </a>
@@ -240,7 +240,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L492" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:492" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L492" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:492" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M369.5,-268C369.5,-268 218.5,-268 218.5,-268 212.5,-268 206.5,-262 206.5,-256 206.5,-256 206.5,-244 206.5,-244 206.5,-238 212.5,-232 218.5,-232 218.5,-232 369.5,-232 369.5,-232 375.5,-232 381.5,-238 381.5,-244 381.5,-244 381.5,-256 381.5,-256 381.5,-262 375.5,-268 369.5,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="294" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">eigenSubspaceGt_coeff_zero_of_le</text>
 </a>
@@ -255,7 +255,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L563" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:563" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L563" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:563" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M415.99,-340C415.99,-340 290.01,-340 290.01,-340 284.01,-340 278.01,-334 278.01,-328 278.01,-328 278.01,-316 278.01,-316 278.01,-310 284.01,-304 290.01,-304 290.01,-304 415.99,-304 415.99,-304 421.99,-304 427.99,-310 427.99,-316 427.99,-316 427.99,-328 427.99,-328 427.99,-334 421.99,-340 415.99,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="353" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">eigenSubspaceGt_rayleigh_gt</text>
 </a>
@@ -282,7 +282,7 @@
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L415" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:415" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L415" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:415" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M821.62,-268C821.62,-268 638.38,-268 638.38,-268 632.38,-268 626.38,-262 626.38,-256 626.38,-256 626.38,-244 626.38,-244 626.38,-238 632.38,-232 638.38,-232 638.38,-232 821.62,-232 821.62,-232 827.62,-232 833.62,-238 833.62,-244 833.62,-244 833.62,-256 833.62,-256 833.62,-262 827.62,-268 821.62,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="730" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">hermitian_rayleigh_le_of_support_eigen_le</text>
 </a>
@@ -303,7 +303,7 @@
 <!-- n21 -->
 <g id="node22" class="node">
 <title>n21</title>
-<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L448" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:448" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L448" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:448" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1032.39,-268C1032.39,-268 883.61,-268 883.61,-268 877.61,-268 871.61,-262 871.61,-256 871.61,-256 871.61,-244 871.61,-244 871.61,-238 877.61,-232 883.61,-232 883.61,-232 1032.39,-232 1032.39,-232 1038.39,-232 1044.39,-238 1044.39,-244 1044.39,-244 1044.39,-256 1044.39,-256 1044.39,-262 1038.39,-268 1032.39,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="958" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">eigenSubspaceLe_coeff_zero_of_lt</text>
 </a>
@@ -318,7 +318,7 @@
 <!-- n22 -->
 <g id="node23" class="node">
 <title>n22</title>
-<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L470" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:470" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L470" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:470" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M584,-340C584,-340 458,-340 458,-340 452,-340 446,-334 446,-328 446,-328 446,-316 446,-316 446,-310 452,-304 458,-304 458,-304 584,-304 584,-304 590,-304 596,-310 596,-316 596,-316 596,-328 596,-328 596,-334 590,-340 584,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="521" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">eigenSubspaceLe_rayleigh_le</text>
 </a>
@@ -345,7 +345,7 @@
 <!-- n23 -->
 <g id="node24" class="node">
 <title>n23</title>
-<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L479" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:479" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L479" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:479" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M155.54,-268C155.54,-268 48.46,-268 48.46,-268 42.46,-268 36.46,-262 36.46,-256 36.46,-256 36.46,-244 36.46,-244 36.46,-238 42.46,-232 48.46,-232 48.46,-232 155.54,-232 155.54,-232 161.54,-232 167.54,-238 167.54,-244 167.54,-244 167.54,-256 167.54,-256 167.54,-262 161.54,-268 155.54,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="102" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">finrank_eigenSubspaceGt</text>
 </a>
@@ -360,7 +360,7 @@
 <!-- n24 -->
 <g id="node25" class="node">
 <title>n24</title>
-<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L435" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:435" target="_blank">
+<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean#L435" xlink:title="lemma · Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:435" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1181.82,-268C1181.82,-268 1074.18,-268 1074.18,-268 1068.18,-268 1062.18,-262 1062.18,-256 1062.18,-256 1062.18,-244 1062.18,-244 1062.18,-238 1068.18,-232 1074.18,-232 1074.18,-232 1181.82,-232 1181.82,-232 1187.82,-232 1193.82,-238 1193.82,-244 1193.82,-244 1193.82,-256 1193.82,-256 1193.82,-262 1187.82,-268 1181.82,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1128" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">finrank_eigenSubspaceLe</text>
 </a>
@@ -375,7 +375,7 @@
 <!-- n25 -->
 <g id="node26" class="node">
 <title>n25</title>
-<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/VonNeumann.lean#L20" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/VonNeumann.lean:20" target="_blank">
+<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/VonNeumann.lean#L20" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/VonNeumann.lean:20" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M725.49,-412C725.49,-412 594.51,-412 594.51,-412 588.51,-412 582.51,-406 582.51,-400 582.51,-400 582.51,-388 582.51,-388 582.51,-382 588.51,-376 594.51,-376 594.51,-376 725.49,-376 725.49,-376 731.49,-376 737.49,-382 737.49,-388 737.49,-388 737.49,-400 737.49,-400 737.49,-406 731.49,-412 725.49,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="660" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">von_neumann_trace_inequality</text>
 </a>
@@ -462,7 +462,7 @@
 <!-- n26 -->
 <g id="node27" class="node">
 <title>n26</title>
-<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L18" xlink:title="private theorem · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:18" target="_blank">
+<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L18" xlink:title="private theorem · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:18" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1647.8,-268C1647.8,-268 1416.2,-268 1416.2,-268 1410.2,-268 1404.2,-262 1404.2,-256 1404.2,-256 1404.2,-244 1404.2,-244 1404.2,-238 1410.2,-232 1416.2,-232 1416.2,-232 1647.8,-232 1647.8,-232 1653.8,-232 1659.8,-238 1659.8,-244 1659.8,-244 1659.8,-256 1659.8,-256 1659.8,-262 1653.8,-268 1647.8,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1532" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues_sq_sub_le_frobeniusNorm_sq_step_2</text>
 </a>
@@ -471,7 +471,7 @@
 <!-- n27 -->
 <g id="node28" class="node">
 <title>n27</title>
-<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L100" xlink:title="private theorem · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:100" target="_blank">
+<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L100" xlink:title="private theorem · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:100" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1627.8,-340C1627.8,-340 1396.2,-340 1396.2,-340 1390.2,-340 1384.2,-334 1384.2,-328 1384.2,-328 1384.2,-316 1384.2,-316 1384.2,-310 1390.2,-304 1396.2,-304 1396.2,-304 1627.8,-304 1627.8,-304 1633.8,-304 1639.8,-310 1639.8,-316 1639.8,-316 1639.8,-328 1639.8,-328 1639.8,-334 1633.8,-340 1627.8,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1512" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues_sq_sub_le_frobeniusNorm_sq_step_3</text>
 </a>
@@ -486,7 +486,7 @@
 <!-- n28 -->
 <g id="node29" class="node">
 <title>n28</title>
-<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L220" xlink:title="private theorem · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:220" target="_blank">
+<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L220" xlink:title="private theorem · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:220" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1313.8,-412C1313.8,-412 1082.2,-412 1082.2,-412 1076.2,-412 1070.2,-406 1070.2,-400 1070.2,-400 1070.2,-388 1070.2,-388 1070.2,-382 1076.2,-376 1082.2,-376 1082.2,-376 1313.8,-376 1313.8,-376 1319.8,-376 1325.8,-382 1325.8,-388 1325.8,-388 1325.8,-400 1325.8,-400 1325.8,-406 1319.8,-412 1313.8,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1198" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues_sq_sub_le_frobeniusNorm_sq_step_4</text>
 </a>
@@ -525,7 +525,7 @@
 <!-- n29 -->
 <g id="node30" class="node">
 <title>n29</title>
-<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L405" xlink:title="private theorem · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:405" target="_blank">
+<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L405" xlink:title="private theorem · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:405" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1317.8,-484C1317.8,-484 1086.2,-484 1086.2,-484 1080.2,-484 1074.2,-478 1074.2,-472 1074.2,-472 1074.2,-460 1074.2,-460 1074.2,-454 1080.2,-448 1086.2,-448 1086.2,-448 1317.8,-448 1317.8,-448 1323.8,-448 1329.8,-454 1329.8,-460 1329.8,-460 1329.8,-472 1329.8,-472 1329.8,-478 1323.8,-484 1317.8,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1202" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues_sq_sub_le_frobeniusNorm_sq_step_5</text>
 </a>
@@ -564,7 +564,7 @@
 <!-- n30 -->
 <g id="node31" class="node">
 <title>n30</title>
-<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L483" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:483" target="_blank">
+<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean#L483" xlink:title="theorem · Statlib/HighDim/MatrixAnalysis/SingularValuePerturbation.lean:483" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M1300.01,-556C1300.01,-556 1103.99,-556 1103.99,-556 1097.99,-556 1091.99,-550 1091.99,-544 1091.99,-544 1091.99,-532 1091.99,-532 1091.99,-526 1097.99,-520 1103.99,-520 1103.99,-520 1300.01,-520 1300.01,-520 1306.01,-520 1312.01,-526 1312.01,-532 1312.01,-532 1312.01,-544 1312.01,-544 1312.01,-550 1306.01,-556 1300.01,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="1202" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">singularValues_sq_sub_le_frobeniusNorm_sq</text>
 </a>

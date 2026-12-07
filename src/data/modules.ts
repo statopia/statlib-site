@@ -82,21 +82,31 @@ export const modules: LibraryModule[] = [
       "Approximation and risk vocabulary for nonparametric statistics: finite " +
       "sieves, Holder classes, high-order tensor-product B-spline and wavelet " +
       "approximation, RKHS and neural-network rates, oracle interfaces, " +
-      "kernel and orthogonal-series density estimation, and L² risk correction.",
+      "kernel and orthogonal-series density estimation, L² risk correction, " +
+      "matching Hölder minimax rates, RKHS/KRR learning, Hilbert-valued " +
+      "confidence balls, and kernel two-sample testing.",
     roadmap:
       "Fill in the remaining nonparametric approximation chains while keeping " +
-      "the sieve and risk interfaces reusable across estimators; " +
-      "extend conformal-prediction results to broader nonparametric settings.",
+      "the sieve and risk interfaces reusable across estimators; extend " +
+      "adaptive estimation, kernel learning, minimax theory, and inference.",
     topicIds: [
       "nonparametric-approximation",
       "nonparametric-vocabulary",
       "nonparametric-oracle",
       "nonparametric-estimation",
+      "nonparametric-minimax",
+      "kernel-learning",
+      "functional-data",
+      "kernel-testing",
     ],
     homeTopicIds: [
       "nonparametric-approximation",
       "nonparametric-oracle",
       "nonparametric-estimation",
+      "nonparametric-minimax",
+      "kernel-learning",
+      "functional-data",
+      "kernel-testing",
     ],
   },
 ];

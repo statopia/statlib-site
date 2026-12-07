@@ -72,7 +72,7 @@ Reading order (foundations first, headline last):
       ★ `reluApproxVectorBoxScanCenteredLowerArg_exact` — theorem · `Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:5061`
       ★ `reluApproxVectorBoxScanCenteredUpperArg_exact` — theorem · `Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:5080`
           ▣ `DenseLayer` — structure · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23`  _(also used by 37: exists_fullyConnectedReLUNet_finite_linear_combination_approx, exists_fullyConnectedReLUNet_product_of_depth_one_approximants_on_box, exists_fullyConnectedReLUNet_finite_centered_monomial_polynomial_approx_on_box, …)_
-        ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 224: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, mixedCenteredDifference_le_of_memCubeHolder_step_13, …)_
+        ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 242: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, mixedCenteredDifference_le_of_memCubeHolder_step_13, …)_
       ★ `reluApproxVectorBoxScanAccumulatorPayloadArg_exact` — theorem · `Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:5099`
       ★ `reluApproxFineSelectionPayloadFin_exact` — private theorem · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:5541`
             · `reluApproxSignedEncode` — private noncomputable def · `Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:834`  _(also used by 14: reluApprox_sum_signedEncode, reluApproxSignedAffineInputLayer_reluApply, reluApproxSignedAffineTransitionLayer_reluApply, …)_

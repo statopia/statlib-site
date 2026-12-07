@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L36" xlink:title="abbrev · Statlib/Causal/SCM/Vocabulary.lean:36" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L36" xlink:title="abbrev · Statlib/Causal/SCM/Vocabulary.lean:36" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1552.46,-196C1552.46,-196 1511.54,-196 1511.54,-196 1505.54,-196 1499.54,-190 1499.54,-184 1499.54,-184 1499.54,-172 1499.54,-172 1499.54,-166 1505.54,-160 1511.54,-160 1511.54,-160 1552.46,-160 1552.46,-160 1558.46,-160 1564.46,-166 1564.46,-172 1564.46,-172 1564.46,-184 1564.46,-184 1564.46,-190 1558.46,-196 1552.46,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1532" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">ParentMap</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L42" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:42" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L42" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:42" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1881.45,-268C1881.45,-268 1850.55,-268 1850.55,-268 1844.55,-268 1838.55,-262 1838.55,-256 1838.55,-256 1838.55,-244 1838.55,-244 1838.55,-238 1844.55,-232 1850.55,-232 1850.55,-232 1881.45,-232 1881.45,-232 1887.45,-232 1893.45,-238 1893.45,-244 1893.45,-244 1893.45,-256 1893.45,-256 1893.45,-262 1887.45,-268 1881.45,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1866" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">IsAcyclic</text>
 </a>
@@ -42,7 +42,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L76" xlink:title="structure · Statlib/Causal/SCM/Vocabulary.lean:76" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L76" xlink:title="structure · Statlib/Causal/SCM/Vocabulary.lean:76" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M1858.18,-340C1858.18,-340 1807.82,-340 1807.82,-340 1801.82,-340 1795.82,-334 1795.82,-328 1795.82,-328 1795.82,-316 1795.82,-316 1795.82,-310 1801.82,-304 1807.82,-304 1807.82,-304 1858.18,-304 1858.18,-304 1864.18,-304 1870.18,-310 1870.18,-316 1870.18,-316 1870.18,-328 1870.18,-328 1870.18,-334 1864.18,-340 1858.18,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1833" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">CausalModel</text>
 </a>
@@ -63,7 +63,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/GFormulaGraph.lean#L202" xlink:title="structure · Statlib/Causal/SCM/GFormulaGraph.lean:202" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/GFormulaGraph.lean#L202" xlink:title="structure · Statlib/Causal/SCM/GFormulaGraph.lean:202" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M1765.92,-340C1765.92,-340 1666.08,-340 1666.08,-340 1660.08,-340 1654.08,-334 1654.08,-328 1654.08,-328 1654.08,-316 1654.08,-316 1654.08,-310 1660.08,-304 1666.08,-304 1666.08,-304 1765.92,-304 1765.92,-304 1771.92,-304 1777.92,-310 1777.92,-316 1777.92,-316 1777.92,-328 1777.92,-328 1777.92,-334 1771.92,-340 1765.92,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1716" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">TopologicalEnumeration</text>
 </a>
@@ -78,7 +78,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L99" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:99" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L99" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:99" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1207.05,-268C1207.05,-268 1158.95,-268 1158.95,-268 1152.95,-268 1146.95,-262 1146.95,-256 1146.95,-256 1146.95,-244 1146.95,-244 1146.95,-238 1152.95,-232 1158.95,-232 1158.95,-232 1207.05,-232 1207.05,-232 1213.05,-232 1219.05,-238 1219.05,-244 1219.05,-244 1219.05,-256 1219.05,-256 1219.05,-262 1213.05,-268 1207.05,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1183" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">IsMarkovWrt</text>
 </a>
@@ -93,7 +93,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L73" xlink:title="noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:73" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L73" xlink:title="noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:73" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1812.46,-412C1812.46,-412 1761.54,-412 1761.54,-412 1755.54,-412 1749.54,-406 1749.54,-400 1749.54,-400 1749.54,-388 1749.54,-388 1749.54,-382 1755.54,-376 1761.54,-376 1761.54,-376 1812.46,-376 1812.46,-376 1818.46,-376 1824.46,-382 1824.46,-388 1824.46,-388 1824.46,-400 1824.46,-400 1824.46,-406 1818.46,-412 1812.46,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1787" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">obsDAGJoint</text>
 </a>
@@ -108,7 +108,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/GraphSurgery.lean#L41" xlink:title="def · Statlib/Causal/SCM/GraphSurgery.lean:41" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/GraphSurgery.lean#L41" xlink:title="def · Statlib/Causal/SCM/GraphSurgery.lean:41" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1700.96,-268C1700.96,-268 1655.04,-268 1655.04,-268 1649.04,-268 1643.04,-262 1643.04,-256 1643.04,-256 1643.04,-244 1643.04,-244 1643.04,-238 1649.04,-232 1655.04,-232 1655.04,-232 1700.96,-232 1700.96,-232 1706.96,-232 1712.96,-238 1712.96,-244 1712.96,-244 1712.96,-256 1712.96,-256 1712.96,-262 1706.96,-268 1700.96,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1678" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">cutOutgoing</text>
 </a>
@@ -123,7 +123,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/GraphSurgery.lean#L36" xlink:title="def · Statlib/Causal/SCM/GraphSurgery.lean:36" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/GraphSurgery.lean#L36" xlink:title="def · Statlib/Causal/SCM/GraphSurgery.lean:36" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1788.96,-268C1788.96,-268 1743.04,-268 1743.04,-268 1737.04,-268 1731.04,-262 1731.04,-256 1731.04,-256 1731.04,-244 1731.04,-244 1731.04,-238 1737.04,-232 1743.04,-232 1743.04,-232 1788.96,-232 1788.96,-232 1794.96,-232 1800.96,-238 1800.96,-244 1800.96,-244 1800.96,-256 1800.96,-256 1800.96,-262 1794.96,-268 1788.96,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1766" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">cutIncoming</text>
 </a>
@@ -138,7 +138,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/GraphSurgery.lean#L47" xlink:title="def · Statlib/Causal/SCM/GraphSurgery.lean:47" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/GraphSurgery.lean#L47" xlink:title="def · Statlib/Causal/SCM/GraphSurgery.lean:47" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1930,-340C1930,-340 1900,-340 1900,-340 1894,-340 1888,-334 1888,-328 1888,-328 1888,-316 1888,-316 1888,-310 1894,-304 1900,-304 1900,-304 1930,-304 1930,-304 1936,-304 1942,-310 1942,-316 1942,-316 1942,-328 1942,-328 1942,-334 1936,-340 1930,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1915" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">mutilate</text>
 </a>
@@ -165,7 +165,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L47" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:47" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L47" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:47" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2000.24,-268C2000.24,-268 1923.76,-268 1923.76,-268 1917.76,-268 1911.76,-262 1911.76,-256 1911.76,-256 1911.76,-244 1911.76,-244 1911.76,-238 1917.76,-232 1923.76,-232 1923.76,-232 2000.24,-232 2000.24,-232 2006.24,-232 2012.24,-238 2012.24,-244 2012.24,-244 2012.24,-256 2012.24,-256 2012.24,-262 2006.24,-268 2000.24,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1962" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">IsTopologicalOrder</text>
 </a>
@@ -180,7 +180,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L39" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:39" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L39" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:39" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2092,-268C2092,-268 2062,-268 2062,-268 2056,-268 2050,-262 2050,-256 2050,-256 2050,-244 2050,-244 2050,-238 2056,-232 2062,-232 2062,-232 2092,-232 2092,-232 2098,-232 2104,-238 2104,-244 2104,-244 2104,-256 2104,-256 2104,-262 2098,-268 2092,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="2077" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">pathEnd</text>
 </a>
@@ -189,7 +189,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Theorems.lean#L47" xlink:title="theorem · Statlib/Causal/SCM/Theorems.lean:47" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Theorems.lean#L47" xlink:title="theorem · Statlib/Causal/SCM/Theorems.lean:47" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M2090.09,-340C2090.09,-340 1971.91,-340 1971.91,-340 1965.91,-340 1959.91,-334 1959.91,-328 1959.91,-328 1959.91,-316 1959.91,-316 1959.91,-310 1965.91,-304 1971.91,-304 1971.91,-304 2090.09,-304 2090.09,-304 2096.09,-304 2102.09,-310 2102.09,-316 2102.09,-316 2102.09,-328 2102.09,-328 2102.09,-334 2096.09,-340 2090.09,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="2031" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">acyclic_of_topological_order</text>
 </a>
@@ -222,7 +222,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L64" xlink:title="noncomputable def · Statlib/Causal/SCM/Vocabulary.lean:64" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L64" xlink:title="noncomputable def · Statlib/Causal/SCM/Vocabulary.lean:64" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2164.01,-340C2164.01,-340 2131.99,-340 2131.99,-340 2125.99,-340 2119.99,-334 2119.99,-328 2119.99,-328 2119.99,-316 2119.99,-316 2119.99,-310 2125.99,-304 2131.99,-304 2131.99,-304 2164.01,-304 2164.01,-304 2170.01,-304 2176.01,-310 2176.01,-316 2176.01,-316 2176.01,-328 2176.01,-328 2176.01,-334 2170.01,-340 2164.01,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="2148" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">doKernel</text>
 </a>
@@ -231,7 +231,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/InterventionalSoundness.lean#L57" xlink:title="noncomputable def · Statlib/Causal/SCM/InterventionalSoundness.lean:57" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/InterventionalSoundness.lean#L57" xlink:title="noncomputable def · Statlib/Causal/SCM/InterventionalSoundness.lean:57" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2116.18,-412C2116.18,-412 2085.82,-412 2085.82,-412 2079.82,-412 2073.82,-406 2073.82,-400 2073.82,-400 2073.82,-388 2073.82,-388 2073.82,-382 2079.82,-376 2085.82,-376 2085.82,-376 2116.18,-376 2116.18,-376 2122.18,-376 2128.18,-382 2128.18,-388 2128.18,-388 2128.18,-400 2128.18,-400 2128.18,-406 2122.18,-412 2116.18,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="2101" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">doModel</text>
 </a>
@@ -270,7 +270,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/InterventionalSoundness.lean#L124" xlink:title="noncomputable def · Statlib/Causal/SCM/InterventionalSoundness.lean:124" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/InterventionalSoundness.lean#L124" xlink:title="noncomputable def · Statlib/Causal/SCM/InterventionalSoundness.lean:124" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1823.96,-484C1823.96,-484 1778.04,-484 1778.04,-484 1772.04,-484 1766.04,-478 1766.04,-472 1766.04,-472 1766.04,-460 1766.04,-460 1766.04,-454 1772.04,-448 1778.04,-448 1778.04,-448 1823.96,-448 1823.96,-448 1829.96,-448 1835.96,-454 1835.96,-460 1835.96,-460 1835.96,-472 1835.96,-472 1835.96,-478 1829.96,-484 1823.96,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1801" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">doDAGJoint</text>
 </a>
@@ -303,7 +303,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L85" xlink:title="noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:85" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L85" xlink:title="noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:85" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1700.4,-412C1700.4,-412 1625.6,-412 1625.6,-412 1619.6,-412 1613.6,-406 1613.6,-400 1613.6,-400 1613.6,-388 1613.6,-388 1613.6,-382 1619.6,-376 1625.6,-376 1625.6,-376 1700.4,-376 1700.4,-376 1706.4,-376 1712.4,-382 1712.4,-388 1712.4,-388 1712.4,-400 1712.4,-400 1712.4,-406 1706.4,-412 1700.4,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1663" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">obsDAGJointMass</text>
 </a>
@@ -318,7 +318,7 @@
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L94" xlink:title="theorem · Statlib/Causal/SCM/ObservationalSoundness.lean:94" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L94" xlink:title="theorem · Statlib/Causal/SCM/ObservationalSoundness.lean:94" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1676.18,-484C1676.18,-484 1595.82,-484 1595.82,-484 1589.82,-484 1583.82,-478 1583.82,-472 1583.82,-472 1583.82,-460 1583.82,-460 1583.82,-454 1589.82,-448 1595.82,-448 1595.82,-448 1676.18,-448 1676.18,-448 1682.18,-448 1688.18,-454 1688.18,-460 1688.18,-460 1688.18,-472 1688.18,-472 1688.18,-478 1682.18,-484 1676.18,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1636" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">obsDAGJoint_mass</text>
 </a>
@@ -345,7 +345,7 @@
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L439" xlink:title="private def · Statlib/Causal/SCM/ObservationalSoundness.lean:439" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L439" xlink:title="private def · Statlib/Causal/SCM/ObservationalSoundness.lean:439" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M127.41,-124C127.41,-124 72.59,-124 72.59,-124 66.59,-124 60.59,-118 60.59,-112 60.59,-112 60.59,-100 60.59,-100 60.59,-94 66.59,-88 72.59,-88 72.59,-88 127.41,-88 127.41,-88 133.41,-88 139.41,-94 139.41,-100 139.41,-100 139.41,-112 139.41,-112 139.41,-118 133.41,-124 127.41,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="100" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">reindexAssign</text>
 </a>
@@ -354,7 +354,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L444" xlink:title="private theorem · Statlib/Causal/SCM/ObservationalSoundness.lean:444" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L444" xlink:title="private theorem · Statlib/Causal/SCM/ObservationalSoundness.lean:444" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M243.31,-196C243.31,-196 130.69,-196 130.69,-196 124.69,-196 118.69,-190 118.69,-184 118.69,-184 118.69,-172 118.69,-172 118.69,-166 124.69,-160 130.69,-160 130.69,-160 243.31,-160 243.31,-160 249.31,-160 255.31,-166 255.31,-172 255.31,-172 255.31,-184 255.31,-184 255.31,-190 249.31,-196 243.31,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="187" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">measurable_reindexAssign</text>
 </a>
@@ -369,7 +369,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L469" xlink:title="private noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:469" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L469" xlink:title="private noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:469" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M121.85,-268C121.85,-268 68.15,-268 68.15,-268 62.15,-268 56.15,-262 56.15,-256 56.15,-256 56.15,-244 56.15,-244 56.15,-238 62.15,-232 68.15,-232 68.15,-232 121.85,-232 121.85,-232 127.85,-232 133.85,-238 133.85,-244 133.85,-244 133.85,-256 133.85,-256 133.85,-262 127.85,-268 121.85,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="95" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">reindexKernel</text>
 </a>
@@ -390,7 +390,7 @@
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L476" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:476" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L476" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:476" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M231.59,-340C231.59,-340 148.41,-340 148.41,-340 142.41,-340 136.41,-334 136.41,-328 136.41,-328 136.41,-316 136.41,-316 136.41,-310 142.41,-304 148.41,-304 148.41,-304 231.59,-304 231.59,-304 237.59,-304 243.59,-310 243.59,-316 243.59,-316 243.59,-328 243.59,-328 243.59,-334 237.59,-340 231.59,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="190" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reindexKernel_apply</text>
 </a>
@@ -411,7 +411,7 @@
 <!-- n21 -->
 <g id="node22" class="node">
 <title>n21</title>
-<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L510" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:510" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L510" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:510" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M178.48,-412C178.48,-412 87.52,-412 87.52,-412 81.52,-412 75.52,-406 75.52,-400 75.52,-400 75.52,-388 75.52,-388 75.52,-382 81.52,-376 87.52,-376 87.52,-376 178.48,-376 178.48,-376 184.48,-376 190.48,-382 190.48,-388 190.48,-388 190.48,-400 190.48,-400 190.48,-406 184.48,-412 178.48,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="133" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reindex_single_weight</text>
 </a>
@@ -438,7 +438,7 @@
 <!-- n22 -->
 <g id="node23" class="node">
 <title>n22</title>
-<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L527" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:527" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L527" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:527" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M250.86,-484C250.86,-484 167.14,-484 167.14,-484 161.14,-484 155.14,-478 155.14,-472 155.14,-472 155.14,-460 155.14,-460 155.14,-454 161.14,-448 167.14,-448 167.14,-448 250.86,-448 250.86,-448 256.86,-448 262.86,-454 262.86,-460 262.86,-460 262.86,-472 262.86,-472 262.86,-478 256.86,-484 250.86,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="209" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">reindex_weight_sum</text>
 </a>
@@ -471,7 +471,7 @@
 <!-- n23 -->
 <g id="node24" class="node">
 <title>n23</title>
-<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L212" xlink:title="private def · Statlib/Causal/SCM/ObservationalSoundness.lean:212" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L212" xlink:title="private def · Statlib/Causal/SCM/ObservationalSoundness.lean:212" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1338.9,-268C1338.9,-268 1269.1,-268 1269.1,-268 1263.1,-268 1257.1,-262 1257.1,-256 1257.1,-256 1257.1,-244 1257.1,-244 1257.1,-238 1263.1,-232 1269.1,-232 1269.1,-232 1338.9,-232 1338.9,-232 1344.9,-232 1350.9,-238 1350.9,-244 1350.9,-244 1350.9,-256 1350.9,-256 1350.9,-262 1344.9,-268 1338.9,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1304" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">StrictOrderParent</text>
 </a>
@@ -486,7 +486,7 @@
 <!-- n24 -->
 <g id="node25" class="node">
 <title>n24</title>
-<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L127" xlink:title="private noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:127" target="_blank">
+<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L127" xlink:title="private noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:127" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M666.62,-52C666.62,-52 627.38,-52 627.38,-52 621.38,-52 615.38,-46 615.38,-40 615.38,-40 615.38,-28 615.38,-28 615.38,-22 621.38,-16 627.38,-16 627.38,-16 666.62,-16 666.62,-16 672.62,-16 678.62,-22 678.62,-28 678.62,-28 678.62,-40 678.62,-40 678.62,-46 672.62,-52 666.62,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="647" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">snocConst</text>
 </a>
@@ -495,7 +495,7 @@
 <!-- n25 -->
 <g id="node26" class="node">
 <title>n25</title>
-<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L170" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:170" target="_blank">
+<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L170" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:170" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M757.9,-124C757.9,-124 708.1,-124 708.1,-124 702.1,-124 696.1,-118 696.1,-112 696.1,-112 696.1,-100 696.1,-100 696.1,-94 702.1,-88 708.1,-88 708.1,-88 757.9,-88 757.9,-88 763.9,-88 769.9,-94 769.9,-100 769.9,-100 769.9,-112 769.9,-112 769.9,-118 763.9,-124 757.9,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="733" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">snocConst_lt</text>
 </a>
@@ -510,7 +510,7 @@
 <!-- n26 -->
 <g id="node27" class="node">
 <title>n26</title>
-<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L187" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:187" target="_blank">
+<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L187" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:187" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M605.53,-196C605.53,-196 508.47,-196 508.47,-196 502.47,-196 496.47,-190 496.47,-184 496.47,-184 496.47,-172 496.47,-172 496.47,-166 502.47,-160 508.47,-160 508.47,-160 605.53,-160 605.53,-160 611.53,-160 617.53,-166 617.53,-172 617.53,-172 617.53,-184 617.53,-184 617.53,-190 611.53,-196 605.53,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="557" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">measurable_snocConst</text>
 </a>
@@ -531,7 +531,7 @@
 <!-- n27 -->
 <g id="node28" class="node">
 <title>n27</title>
-<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L218" xlink:title="private noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:218" target="_blank">
+<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L218" xlink:title="private noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:218" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M576.91,-268C576.91,-268 537.09,-268 537.09,-268 531.09,-268 525.09,-262 525.09,-256 525.09,-256 525.09,-244 525.09,-244 525.09,-238 531.09,-232 537.09,-232 537.09,-232 576.91,-232 576.91,-232 582.91,-232 588.91,-238 588.91,-244 588.91,-244 588.91,-256 588.91,-256 588.91,-262 582.91,-268 576.91,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="557" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">peelKernel</text>
 </a>
@@ -552,7 +552,7 @@
 <!-- n28 -->
 <g id="node29" class="node">
 <title>n28</title>
-<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L179" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:179" target="_blank">
+<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L179" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:179" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M852.2,-196C852.2,-196 761.8,-196 761.8,-196 755.8,-196 749.8,-190 749.8,-184 749.8,-184 749.8,-172 749.8,-172 749.8,-166 755.8,-160 761.8,-160 761.8,-160 852.2,-160 852.2,-160 858.2,-160 864.2,-166 864.2,-172 864.2,-172 864.2,-184 864.2,-184 864.2,-190 858.2,-196 852.2,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="807" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">snocConst_indep_last</text>
 </a>
@@ -573,7 +573,7 @@
 <!-- n29 -->
 <g id="node30" class="node">
 <title>n29</title>
-<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L265" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:265" target="_blank">
+<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L265" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:265" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1096.19,-340C1096.19,-340 1025.81,-340 1025.81,-340 1019.81,-340 1013.81,-334 1013.81,-328 1013.81,-328 1013.81,-316 1013.81,-316 1013.81,-310 1019.81,-304 1025.81,-304 1025.81,-304 1096.19,-304 1096.19,-304 1102.19,-304 1108.19,-310 1108.19,-316 1108.19,-316 1108.19,-328 1108.19,-328 1108.19,-334 1102.19,-340 1096.19,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1061" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">last_kernel_indep</text>
 </a>
@@ -612,7 +612,7 @@
 <!-- n30 -->
 <g id="node31" class="node">
 <title>n30</title>
-<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/DoConditionalLaws.lean#L561" xlink:title="lemma · Statlib/Causal/SCM/DoConditionalLaws.lean:561" target="_blank">
+<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/DoConditionalLaws.lean#L561" xlink:title="lemma · Statlib/Causal/SCM/DoConditionalLaws.lean:561" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M862.32,-340C862.32,-340 739.68,-340 739.68,-340 733.68,-340 727.68,-334 727.68,-328 727.68,-328 727.68,-316 727.68,-316 727.68,-310 733.68,-304 739.68,-304 739.68,-304 862.32,-304 862.32,-304 868.32,-304 874.32,-310 874.32,-316 874.32,-316 874.32,-328 874.32,-328 874.32,-334 868.32,-340 862.32,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="801" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">measure_eq_sum_singletons</text>
 </a>
@@ -621,7 +621,7 @@
 <!-- n31 -->
 <g id="node32" class="node">
 <title>n31</title>
-<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L276" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:276" target="_blank">
+<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L276" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:276" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M983.64,-340C983.64,-340 904.36,-340 904.36,-340 898.36,-340 892.36,-334 892.36,-328 892.36,-328 892.36,-316 892.36,-316 892.36,-310 898.36,-304 904.36,-304 904.36,-304 983.64,-304 983.64,-304 989.64,-304 995.64,-310 995.64,-316 995.64,-316 995.64,-328 995.64,-328 995.64,-334 989.64,-340 983.64,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="944" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">prefix_kernel_indep</text>
 </a>
@@ -660,7 +660,7 @@
 <!-- n32 -->
 <g id="node33" class="node">
 <title>n32</title>
-<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L130" xlink:title="private noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:130" target="_blank">
+<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L130" xlink:title="private noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:130" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M342.45,-52C342.45,-52 311.55,-52 311.55,-52 305.55,-52 299.55,-46 299.55,-40 299.55,-40 299.55,-28 299.55,-28 299.55,-22 305.55,-16 311.55,-16 311.55,-16 342.45,-16 342.45,-16 348.45,-16 354.45,-22 354.45,-28 354.45,-28 354.45,-40 354.45,-40 354.45,-46 348.45,-52 342.45,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="327" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">initConst</text>
 </a>
@@ -669,7 +669,7 @@
 <!-- n33 -->
 <g id="node34" class="node">
 <title>n33</title>
-<g id="a_node34"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L142" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:142" target="_blank">
+<g id="a_node34"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L142" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:142" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M405.86,-124C405.86,-124 322.14,-124 322.14,-124 316.14,-124 310.14,-118 310.14,-112 310.14,-112 310.14,-100 310.14,-100 310.14,-94 316.14,-88 322.14,-88 322.14,-88 405.86,-88 405.86,-88 411.86,-88 417.86,-94 417.86,-100 417.86,-100 417.86,-112 417.86,-112 417.86,-118 411.86,-124 405.86,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="364" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">snocConst_initConst</text>
 </a>
@@ -690,7 +690,7 @@
 <!-- n34 -->
 <g id="node35" class="node">
 <title>n34</title>
-<g id="a_node35"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L290" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:290" target="_blank">
+<g id="a_node35"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L290" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:290" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M425.68,-196C425.68,-196 370.32,-196 370.32,-196 364.32,-196 358.32,-190 358.32,-184 358.32,-184 358.32,-172 358.32,-172 358.32,-166 364.32,-160 370.32,-160 370.32,-160 425.68,-160 425.68,-160 431.68,-160 437.68,-166 437.68,-172 437.68,-172 437.68,-184 437.68,-184 437.68,-190 431.68,-196 425.68,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="398" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">sum_split_last</text>
 </a>
@@ -717,7 +717,7 @@
 <!-- n35 -->
 <g id="node36" class="node">
 <title>n35</title>
-<g id="a_node36"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L318" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:318" target="_blank">
+<g id="a_node36"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L318" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:318" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M850.18,-412C850.18,-412 809.82,-412 809.82,-412 803.82,-412 797.82,-406 797.82,-400 797.82,-400 797.82,-388 797.82,-388 797.82,-382 803.82,-376 809.82,-376 809.82,-376 850.18,-376 850.18,-376 856.18,-376 862.18,-382 862.18,-388 862.18,-388 862.18,-400 862.18,-400 862.18,-406 856.18,-412 850.18,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="830" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">peel_mass</text>
 </a>
@@ -780,7 +780,7 @@
 <!-- n36 -->
 <g id="node37" class="node">
 <title>n36</title>
-<g id="a_node37"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L215" xlink:title="private def · Statlib/Causal/SCM/ObservationalSoundness.lean:215" target="_blank">
+<g id="a_node37"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L215" xlink:title="private def · Statlib/Causal/SCM/ObservationalSoundness.lean:215" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1463.96,-340C1463.96,-340 1418.04,-340 1418.04,-340 1412.04,-340 1406.04,-334 1406.04,-328 1406.04,-328 1406.04,-316 1406.04,-316 1406.04,-310 1412.04,-304 1418.04,-304 1418.04,-304 1463.96,-304 1463.96,-304 1469.96,-304 1475.96,-310 1475.96,-316 1475.96,-316 1475.96,-328 1475.96,-328 1475.96,-334 1469.96,-340 1463.96,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1441" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">paCastSucc</text>
 </a>
@@ -795,7 +795,7 @@
 <!-- n37 -->
 <g id="node38" class="node">
 <title>n37</title>
-<g id="a_node38"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L229" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:229" target="_blank">
+<g id="a_node38"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L229" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:229" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1332.13,-412C1332.13,-412 1217.87,-412 1217.87,-412 1211.87,-412 1205.87,-406 1205.87,-400 1205.87,-400 1205.87,-388 1205.87,-388 1205.87,-382 1211.87,-376 1217.87,-376 1217.87,-376 1332.13,-376 1332.13,-376 1338.13,-376 1344.13,-382 1344.13,-388 1344.13,-388 1344.13,-400 1344.13,-400 1344.13,-406 1338.13,-412 1332.13,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1275" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">strictOrderParent_castSucc</text>
 </a>
@@ -822,7 +822,7 @@
 <!-- n38 -->
 <g id="node39" class="node">
 <title>n38</title>
-<g id="a_node39"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L236" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:236" target="_blank">
+<g id="a_node39"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L236" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:236" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M386.24,-268C386.24,-268 289.76,-268 289.76,-268 283.76,-268 277.76,-262 277.76,-256 277.76,-256 277.76,-244 277.76,-244 277.76,-238 283.76,-232 289.76,-232 289.76,-232 386.24,-232 386.24,-232 392.24,-232 398.24,-238 398.24,-244 398.24,-244 398.24,-256 398.24,-256 398.24,-262 392.24,-268 386.24,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="338" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">isMarkovKernel_comap</text>
 </a>
@@ -831,7 +831,7 @@
 <!-- n39 -->
 <g id="node40" class="node">
 <title>n39</title>
-<g id="a_node40"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L224" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:224" target="_blank">
+<g id="a_node40"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L224" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:224" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M657.64,-340C657.64,-340 588.36,-340 588.36,-340 582.36,-340 576.36,-334 576.36,-328 576.36,-328 576.36,-316 576.36,-316 576.36,-310 582.36,-304 588.36,-304 588.36,-304 657.64,-304 657.64,-304 663.64,-304 669.64,-310 669.64,-316 669.64,-316 669.64,-328 669.64,-328 669.64,-334 663.64,-340 657.64,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="623" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">peelKernel_apply</text>
 </a>
@@ -852,7 +852,7 @@
 <!-- n40 -->
 <g id="node41" class="node">
 <title>n40</title>
-<g id="a_node41"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L244" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:244" target="_blank">
+<g id="a_node41"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L244" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:244" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1075.84,-412C1075.84,-412 982.16,-412 982.16,-412 976.16,-412 970.16,-406 970.16,-400 970.16,-400 970.16,-388 970.16,-388 970.16,-382 976.16,-376 982.16,-376 982.16,-376 1075.84,-376 1075.84,-376 1081.84,-376 1087.84,-382 1087.84,-388 1087.84,-388 1087.84,-400 1087.84,-400 1087.84,-406 1081.84,-412 1075.84,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1029" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">isMarkovWrt_castSucc</text>
 </a>
@@ -903,7 +903,7 @@
 <!-- n41 -->
 <g id="node42" class="node">
 <title>n41</title>
-<g id="a_node42"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L402" xlink:title="private theorem · Statlib/Causal/SCM/ObservationalSoundness.lean:402" target="_blank">
+<g id="a_node42"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L402" xlink:title="private theorem · Statlib/Causal/SCM/ObservationalSoundness.lean:402" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1047.92,-484C1047.92,-484 978.08,-484 978.08,-484 972.08,-484 966.08,-478 966.08,-472 966.08,-472 966.08,-460 966.08,-460 966.08,-454 972.08,-448 978.08,-448 978.08,-448 1047.92,-448 1047.92,-448 1053.92,-448 1059.92,-454 1059.92,-460 1059.92,-460 1059.92,-472 1059.92,-472 1059.92,-478 1053.92,-484 1047.92,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1013" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">engine_joint_univ</text>
 </a>
@@ -978,7 +978,7 @@
 <!-- n42 -->
 <g id="node43" class="node">
 <title>n42</title>
-<g id="a_node43"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L453" xlink:title="private def · Statlib/Causal/SCM/ObservationalSoundness.lean:453" target="_blank">
+<g id="a_node43"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L453" xlink:title="private def · Statlib/Causal/SCM/ObservationalSoundness.lean:453" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1583.51,-340C1583.51,-340 1546.49,-340 1546.49,-340 1540.49,-340 1534.49,-334 1534.49,-328 1534.49,-328 1534.49,-316 1534.49,-316 1534.49,-310 1540.49,-304 1546.49,-304 1546.49,-304 1583.51,-304 1583.51,-304 1589.51,-304 1595.51,-310 1595.51,-316 1595.51,-316 1595.51,-328 1595.51,-328 1595.51,-334 1589.51,-340 1583.51,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1565" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reindexPa</text>
 </a>
@@ -993,7 +993,7 @@
 <!-- n43 -->
 <g id="node44" class="node">
 <title>n43</title>
-<g id="a_node44"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L459" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:459" target="_blank">
+<g id="a_node44"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L459" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:459" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1483.63,-412C1483.63,-412 1394.37,-412 1394.37,-412 1388.37,-412 1382.37,-406 1382.37,-400 1382.37,-400 1382.37,-388 1382.37,-388 1382.37,-382 1388.37,-376 1394.37,-376 1394.37,-376 1483.63,-376 1483.63,-376 1489.63,-376 1495.63,-382 1495.63,-388 1495.63,-388 1495.63,-400 1495.63,-400 1495.63,-406 1489.63,-412 1483.63,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1439" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reindexPa_strictOrder</text>
 </a>
@@ -1026,7 +1026,7 @@
 <!-- n44 -->
 <g id="node45" class="node">
 <title>n44</title>
-<g id="a_node45"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L484" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:484" target="_blank">
+<g id="a_node45"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L484" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:484" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M366.02,-340C366.02,-340 273.98,-340 273.98,-340 267.98,-340 261.98,-334 261.98,-328 261.98,-328 261.98,-316 261.98,-316 261.98,-310 267.98,-304 273.98,-304 273.98,-304 366.02,-304 366.02,-304 372.02,-304 378.02,-310 378.02,-316 378.02,-316 378.02,-328 378.02,-328 378.02,-334 372.02,-340 366.02,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="320" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reindexKernel_markov</text>
 </a>
@@ -1059,7 +1059,7 @@
 <!-- n45 -->
 <g id="node46" class="node">
 <title>n45</title>
-<g id="a_node46"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L494" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:494" target="_blank">
+<g id="a_node46"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L494" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalSoundness.lean:494" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M470.8,-412C470.8,-412 363.2,-412 363.2,-412 357.2,-412 351.2,-406 351.2,-400 351.2,-400 351.2,-388 351.2,-388 351.2,-382 357.2,-376 363.2,-376 363.2,-376 470.8,-376 470.8,-376 476.8,-376 482.8,-382 482.8,-388 482.8,-388 482.8,-400 482.8,-400 482.8,-406 476.8,-412 470.8,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="417" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reindexKernel_markovWrt</text>
 </a>
@@ -1104,7 +1104,7 @@
 <!-- n46 -->
 <g id="node47" class="node">
 <title>n46</title>
-<g id="a_node47"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L560" xlink:title="theorem · Statlib/Causal/SCM/ObservationalSoundness.lean:560" target="_blank">
+<g id="a_node47"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L560" xlink:title="theorem · Statlib/Causal/SCM/ObservationalSoundness.lean:560" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1424.41,-556C1424.41,-556 1349.59,-556 1349.59,-556 1343.59,-556 1337.59,-550 1337.59,-544 1337.59,-544 1337.59,-532 1337.59,-532 1337.59,-526 1343.59,-520 1349.59,-520 1349.59,-520 1424.41,-520 1424.41,-520 1430.41,-520 1436.41,-526 1436.41,-532 1436.41,-532 1436.41,-544 1436.41,-544 1436.41,-550 1430.41,-556 1424.41,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="1387" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">obsDAGJoint_univ</text>
 </a>
@@ -1191,7 +1191,7 @@
 <!-- n47 -->
 <g id="node48" class="node">
 <title>n47</title>
-<g id="a_node48"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L586" xlink:title="theorem · Statlib/Causal/SCM/ObservationalSoundness.lean:586" target="_blank">
+<g id="a_node48"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L586" xlink:title="theorem · Statlib/Causal/SCM/ObservationalSoundness.lean:586" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1657.65,-628C1657.65,-628 1508.35,-628 1508.35,-628 1502.35,-628 1496.35,-622 1496.35,-616 1496.35,-616 1496.35,-604 1496.35,-604 1496.35,-598 1502.35,-592 1508.35,-592 1508.35,-592 1657.65,-592 1657.65,-592 1663.65,-592 1669.65,-598 1669.65,-604 1669.65,-604 1669.65,-616 1669.65,-616 1669.65,-622 1663.65,-628 1657.65,-628"/>
 <text xml:space="preserve" text-anchor="middle" x="1583" y="-607" font-family="Helvetica,sans-Serif" font-size="10.00">isProbabilityMeasure_obsDAGJoint</text>
 </a>
@@ -1230,7 +1230,7 @@
 <!-- n48 -->
 <g id="node49" class="node">
 <title>n48</title>
-<g id="a_node49"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/InterventionalSoundness.lean#L70" xlink:title="def · Statlib/Causal/SCM/InterventionalSoundness.lean:70" target="_blank">
+<g id="a_node49"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/InterventionalSoundness.lean#L70" xlink:title="def · Statlib/Causal/SCM/InterventionalSoundness.lean:70" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2024,-412C2024,-412 1994,-412 1994,-412 1988,-412 1982,-406 1982,-400 1982,-400 1982,-388 1982,-388 1982,-382 1988,-376 1994,-376 1994,-376 2024,-376 2024,-376 2030,-376 2036,-382 2036,-388 2036,-388 2036,-400 2036,-400 2036,-406 2030,-412 2024,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="2009" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">doTopo</text>
 </a>
@@ -1257,7 +1257,7 @@
 <!-- n49 -->
 <g id="node50" class="node">
 <title>n49</title>
-<g id="a_node50"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/InterventionalSoundness.lean#L104" xlink:title="theorem · Statlib/Causal/SCM/InterventionalSoundness.lean:104" target="_blank">
+<g id="a_node50"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/InterventionalSoundness.lean#L104" xlink:title="theorem · Statlib/Causal/SCM/InterventionalSoundness.lean:104" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M2144.42,-484C2144.42,-484 2039.58,-484 2039.58,-484 2033.58,-484 2027.58,-478 2027.58,-472 2027.58,-472 2027.58,-460 2027.58,-460 2027.58,-454 2033.58,-448 2039.58,-448 2039.58,-448 2144.42,-448 2144.42,-448 2150.42,-448 2156.42,-454 2156.42,-460 2156.42,-460 2156.42,-472 2156.42,-472 2156.42,-478 2150.42,-484 2144.42,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="2092" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">isMarkovKernel_doModel</text>
 </a>
@@ -1290,7 +1290,7 @@
 <!-- n50 -->
 <g id="node51" class="node">
 <title>n50</title>
-<g id="a_node51"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/InterventionalSoundness.lean#L82" xlink:title="theorem · Statlib/Causal/SCM/InterventionalSoundness.lean:82" target="_blank">
+<g id="a_node51"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/InterventionalSoundness.lean#L82" xlink:title="theorem · Statlib/Causal/SCM/InterventionalSoundness.lean:82" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1977.74,-484C1977.74,-484 1886.26,-484 1886.26,-484 1880.26,-484 1874.26,-478 1874.26,-472 1874.26,-472 1874.26,-460 1874.26,-460 1874.26,-454 1880.26,-448 1886.26,-448 1886.26,-448 1977.74,-448 1977.74,-448 1983.74,-448 1989.74,-454 1989.74,-460 1989.74,-460 1989.74,-472 1989.74,-472 1989.74,-478 1983.74,-484 1977.74,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1932" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">isMarkovWrt_doModel</text>
 </a>
@@ -1329,7 +1329,7 @@
 <!-- n51 -->
 <g id="node52" class="node">
 <title>n51</title>
-<g id="a_node52"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/InterventionalSoundness.lean#L154" xlink:title="theorem · Statlib/Causal/SCM/InterventionalSoundness.lean:154" target="_blank">
+<g id="a_node52"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/InterventionalSoundness.lean#L154" xlink:title="theorem · Statlib/Causal/SCM/InterventionalSoundness.lean:154" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M1916.03,-700C1916.03,-700 1793.97,-700 1793.97,-700 1787.97,-700 1781.97,-694 1781.97,-688 1781.97,-688 1781.97,-676 1781.97,-676 1781.97,-670 1787.97,-664 1793.97,-664 1793.97,-664 1916.03,-664 1916.03,-664 1922.03,-664 1928.03,-670 1928.03,-676 1928.03,-676 1928.03,-688 1928.03,-688 1928.03,-694 1922.03,-700 1916.03,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="1855" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">isFiniteMeasure_doDAGJoint</text>
 </a>

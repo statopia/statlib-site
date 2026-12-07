@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1072" xlink:title="structure · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1072" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1072" xlink:title="structure · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1072" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M1527.94,-268C1527.94,-268 1358.06,-268 1358.06,-268 1352.06,-268 1346.06,-262 1346.06,-256 1346.06,-256 1346.06,-244 1346.06,-244 1346.06,-238 1352.06,-232 1358.06,-232 1358.06,-232 1527.94,-232 1527.94,-232 1533.94,-232 1539.94,-238 1539.94,-244 1539.94,-244 1539.94,-256 1539.94,-256 1539.94,-262 1533.94,-268 1527.94,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1443" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">CompactSelfAdjointEigendecomposition</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L675" xlink:title="def · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:675" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L675" xlink:title="def · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:675" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M915.47,-52C915.47,-52 844.53,-52 844.53,-52 838.53,-52 832.53,-46 832.53,-40 832.53,-40 832.53,-28 832.53,-28 832.53,-22 838.53,-16 844.53,-16 844.53,-16 915.47,-16 915.47,-16 921.47,-16 927.47,-22 927.47,-28 927.47,-28 927.47,-40 927.47,-40 927.47,-46 921.47,-52 915.47,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="880" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">nonzeroSpectrum</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L703" xlink:title="noncomputable def · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:703" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L703" xlink:title="noncomputable def · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:703" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M918.25,-124C918.25,-124 841.75,-124 841.75,-124 835.75,-124 829.75,-118 829.75,-112 829.75,-112 829.75,-100 829.75,-100 829.75,-94 835.75,-88 841.75,-88 841.75,-88 918.25,-88 918.25,-88 924.25,-88 930.25,-94 930.25,-100 930.25,-100 930.25,-112 930.25,-112 930.25,-118 924.25,-124 918.25,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="880" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">eigendecompIndex</text>
 </a>
@@ -51,7 +51,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L569" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:569" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L569" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:569" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1193.6,-196C1193.6,-196 1070.4,-196 1070.4,-196 1064.4,-196 1058.4,-190 1058.4,-184 1058.4,-184 1058.4,-172 1058.4,-172 1058.4,-166 1064.4,-160 1070.4,-160 1070.4,-160 1193.6,-160 1193.6,-160 1199.6,-160 1205.6,-166 1205.6,-172 1205.6,-172 1205.6,-184 1205.6,-184 1205.6,-190 1199.6,-196 1193.6,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1132" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">finite_nonzero_spectrum_eps</text>
 </a>
@@ -60,7 +60,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L680" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:680" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L680" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:680" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1133.93,-268C1133.93,-268 1014.07,-268 1014.07,-268 1008.07,-268 1002.07,-262 1002.07,-256 1002.07,-256 1002.07,-244 1002.07,-244 1002.07,-238 1008.07,-232 1014.07,-232 1014.07,-232 1133.93,-232 1133.93,-232 1139.93,-232 1145.93,-238 1145.93,-244 1145.93,-244 1145.93,-256 1145.93,-256 1145.93,-262 1139.93,-268 1133.93,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1074" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">countable_nonzeroSpectrum</text>
 </a>
@@ -81,7 +81,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L709" xlink:title="noncomputable def · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:709" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L709" xlink:title="noncomputable def · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:709" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1001.76,-196C1001.76,-196 900.24,-196 900.24,-196 894.24,-196 888.24,-190 888.24,-184 888.24,-184 888.24,-172 888.24,-172 888.24,-166 894.24,-160 900.24,-160 900.24,-160 1001.76,-160 1001.76,-160 1007.76,-160 1013.76,-166 1013.76,-172 1013.76,-172 1013.76,-184 1013.76,-184 1013.76,-190 1007.76,-196 1001.76,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="951" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">eigendecompEigenvalue</text>
 </a>
@@ -96,7 +96,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L509" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:509" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L509" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:509" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M799.78,-124C799.78,-124 608.22,-124 608.22,-124 602.22,-124 596.22,-118 596.22,-112 596.22,-112 596.22,-100 596.22,-100 596.22,-94 602.22,-88 608.22,-88 608.22,-88 799.78,-88 799.78,-88 805.78,-88 811.78,-94 811.78,-100 811.78,-100 811.78,-112 811.78,-112 811.78,-118 805.78,-124 799.78,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="704" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">eigenspace_finiteDimensional_of_isCompact</text>
 </a>
@@ -105,7 +105,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L714" xlink:title="noncomputable def · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:714" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L714" xlink:title="noncomputable def · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:714" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M660.47,-196C660.47,-196 579.53,-196 579.53,-196 573.53,-196 567.53,-190 567.53,-184 567.53,-184 567.53,-172 567.53,-172 567.53,-166 573.53,-160 579.53,-160 579.53,-160 660.47,-160 660.47,-160 666.47,-160 672.47,-166 672.47,-172 672.47,-172 672.47,-184 672.47,-184 672.47,-190 666.47,-196 660.47,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="620" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">eigendecompVector</text>
 </a>
@@ -126,7 +126,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L723" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:723" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L723" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:723" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M746.49,-268C746.49,-268 635.51,-268 635.51,-268 629.51,-268 623.51,-262 623.51,-256 623.51,-256 623.51,-244 623.51,-244 623.51,-238 629.51,-232 635.51,-232 635.51,-232 746.49,-232 746.49,-232 752.49,-232 758.49,-238 758.49,-244 758.49,-244 758.49,-256 758.49,-256 758.49,-262 752.49,-268 746.49,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="691" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">eigendecompVector_eigen</text>
 </a>
@@ -159,7 +159,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L739" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:739" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L739" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:739" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M931.61,-268C931.61,-268 788.39,-268 788.39,-268 782.39,-268 776.39,-262 776.39,-256 776.39,-256 776.39,-244 776.39,-244 776.39,-238 782.39,-232 788.39,-232 788.39,-232 931.61,-232 931.61,-232 937.61,-232 943.61,-238 943.61,-244 943.61,-244 943.61,-256 943.61,-256 943.61,-262 937.61,-268 931.61,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="860" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">eigendecompEigenvalue_ne_zero</text>
 </a>
@@ -180,7 +180,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L745" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:745" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L745" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:745" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M554.48,-268C554.48,-268 443.52,-268 443.52,-268 437.52,-268 431.52,-262 431.52,-256 431.52,-256 431.52,-244 431.52,-244 431.52,-238 437.52,-232 443.52,-232 443.52,-232 554.48,-232 554.48,-232 560.48,-232 566.48,-238 566.48,-244 566.48,-244 566.48,-256 566.48,-256 566.48,-262 560.48,-268 554.48,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="499" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">eigendecomp_orthonormal</text>
 </a>
@@ -207,7 +207,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L121" xlink:title="def · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:121" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L121" xlink:title="def · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:121" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M526.01,-124C526.01,-124 483.99,-124 483.99,-124 477.99,-124 471.99,-118 471.99,-112 471.99,-112 471.99,-100 471.99,-100 471.99,-94 477.99,-88 483.99,-88 483.99,-88 526.01,-88 526.01,-88 532.01,-88 538.01,-94 538.01,-100 538.01,-100 538.01,-112 538.01,-112 538.01,-118 532.01,-124 526.01,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="505" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">rayleighSet</text>
 </a>
@@ -216,7 +216,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L51" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:51" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L51" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:51" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M112.35,-52C112.35,-52 33.65,-52 33.65,-52 27.65,-52 21.65,-46 21.65,-40 21.65,-40 21.65,-28 21.65,-28 21.65,-22 27.65,-16 33.65,-16 33.65,-16 112.35,-16 112.35,-16 118.35,-16 124.35,-22 124.35,-28 124.35,-28 124.35,-40 124.35,-40 124.35,-46 118.35,-52 112.35,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="73" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">clm_norm_apply_le</text>
 </a>
@@ -225,7 +225,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L69" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:69" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L69" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:69" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M146.37,-124C146.37,-124 47.63,-124 47.63,-124 41.63,-124 35.63,-118 35.63,-112 35.63,-112 35.63,-100 35.63,-100 35.63,-94 41.63,-88 47.63,-88 47.63,-88 146.37,-88 146.37,-88 152.37,-88 158.37,-94 158.37,-100 158.37,-100 158.37,-112 158.37,-112 158.37,-118 152.37,-124 146.37,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="97" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">inner_self_abs_le_norm</text>
 </a>
@@ -240,7 +240,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L106" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:106" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L106" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:106" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M331.57,-52C331.57,-52 268.43,-52 268.43,-52 262.43,-52 256.43,-46 256.43,-40 256.43,-40 256.43,-28 256.43,-28 256.43,-22 262.43,-16 268.43,-16 268.43,-16 331.57,-16 331.57,-16 337.57,-16 343.57,-22 343.57,-28 343.57,-28 343.57,-40 343.57,-40 343.57,-46 337.57,-52 331.57,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="300" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">norm_unit_smul</text>
 </a>
@@ -249,7 +249,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L78" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:78" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L78" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:78" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M226.79,-52C226.79,-52 159.21,-52 159.21,-52 153.21,-52 147.21,-46 147.21,-40 147.21,-40 147.21,-28 147.21,-28 147.21,-22 153.21,-16 159.21,-16 159.21,-16 226.79,-16 226.79,-16 232.79,-16 238.79,-22 238.79,-28 238.79,-28 238.79,-40 238.79,-40 238.79,-46 232.79,-52 226.79,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="193" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">inner_smul_smul</text>
 </a>
@@ -258,7 +258,7 @@
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L125" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:125" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L125" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:125" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M280.04,-124C280.04,-124 187.96,-124 187.96,-124 181.96,-124 175.96,-118 175.96,-112 175.96,-112 175.96,-100 175.96,-100 175.96,-94 181.96,-88 187.96,-88 187.96,-88 280.04,-88 280.04,-88 286.04,-88 292.04,-94 292.04,-100 292.04,-100 292.04,-112 292.04,-112 292.04,-118 286.04,-124 280.04,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="234" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">inner_self_abs_le_sup</text>
 </a>
@@ -279,7 +279,7 @@
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L99" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:99" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L99" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:99" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M564.86,-52C564.86,-52 481.14,-52 481.14,-52 475.14,-52 469.14,-46 469.14,-40 469.14,-40 469.14,-28 469.14,-28 469.14,-22 475.14,-16 481.14,-16 481.14,-16 564.86,-16 564.86,-16 570.86,-16 576.86,-22 576.86,-28 576.86,-28 576.86,-40 576.86,-40 576.86,-46 570.86,-52 564.86,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="523" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">inner_smul_unit_self</text>
 </a>
@@ -288,7 +288,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L86" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:86" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L86" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:86" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M438.69,-52C438.69,-52 373.31,-52 373.31,-52 367.31,-52 361.31,-46 361.31,-40 361.31,-40 361.31,-28 361.31,-28 361.31,-22 367.31,-16 373.31,-16 373.31,-16 438.69,-16 438.69,-16 444.69,-16 450.69,-22 450.69,-28 450.69,-28 450.69,-40 450.69,-40 450.69,-46 444.69,-52 438.69,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="406" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">polarization_real</text>
 </a>
@@ -297,7 +297,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L162" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:162" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L162" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:162" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M442.48,-124C442.48,-124 341.52,-124 341.52,-124 335.52,-124 329.52,-118 329.52,-112 329.52,-112 329.52,-100 329.52,-100 329.52,-94 335.52,-88 341.52,-88 341.52,-88 442.48,-88 442.48,-88 448.48,-88 454.48,-94 454.48,-100 454.48,-100 454.48,-112 454.48,-112 454.48,-118 448.48,-124 442.48,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="392" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">unit_norm_apply_le_sup</text>
 </a>
@@ -324,7 +324,7 @@
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L208" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:208" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L208" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:208" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M307.37,-196C307.37,-196 198.63,-196 198.63,-196 192.63,-196 186.63,-190 186.63,-184 186.63,-184 186.63,-172 186.63,-172 186.63,-166 192.63,-160 198.63,-160 198.63,-160 307.37,-160 307.37,-160 313.37,-160 319.37,-166 319.37,-172 319.37,-172 319.37,-184 319.37,-184 319.37,-190 313.37,-196 307.37,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="253" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">norm_eq_sSup_inner_self</text>
 </a>
@@ -363,7 +363,7 @@
 <!-- n21 -->
 <g id="node22" class="node">
 <title>n21</title>
-<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L290" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:290" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L290" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:290" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M213.73,-268C213.73,-268 28.27,-268 28.27,-268 22.27,-268 16.27,-262 16.27,-256 16.27,-256 16.27,-244 16.27,-244 16.27,-238 22.27,-232 28.27,-232 28.27,-232 213.73,-232 213.73,-232 219.73,-232 225.73,-238 225.73,-244 225.73,-244 225.73,-256 225.73,-256 225.73,-262 219.73,-268 213.73,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="121" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">compact_selfadj_has_nontrivial_eigenvalue</text>
 </a>
@@ -396,7 +396,7 @@
 <!-- n22 -->
 <g id="node23" class="node">
 <title>n22</title>
-<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L866" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:866" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L866" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:866" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M381.71,-268C381.71,-268 276.29,-268 276.29,-268 270.29,-268 264.29,-262 264.29,-256 264.29,-256 264.29,-244 264.29,-244 264.29,-238 270.29,-232 276.29,-232 276.29,-232 381.71,-232 381.71,-232 387.71,-232 393.71,-238 393.71,-244 393.71,-244 393.71,-256 393.71,-256 393.71,-262 387.71,-268 381.71,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="329" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">eigenspace_subset_span</text>
 </a>
@@ -423,7 +423,7 @@
 <!-- n23 -->
 <g id="node24" class="node">
 <title>n23</title>
-<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L905" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:905" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L905" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:905" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M727.85,-340C727.85,-340 530.15,-340 530.15,-340 524.15,-340 518.15,-334 518.15,-328 518.15,-328 518.15,-316 518.15,-316 518.15,-310 524.15,-304 530.15,-304 530.15,-304 727.85,-304 727.85,-304 733.85,-304 739.85,-310 739.85,-316 739.85,-316 739.85,-328 739.85,-328 739.85,-334 733.85,-340 727.85,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="629" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">eigenvector_closure_span_eq_ker_orthogonal</text>
 </a>
@@ -480,7 +480,7 @@
 <!-- n24 -->
 <g id="node25" class="node">
 <title>n24</title>
-<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L797" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:797" target="_blank">
+<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L797" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:797" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1276.21,-268C1276.21,-268 1175.79,-268 1175.79,-268 1169.79,-268 1163.79,-262 1163.79,-256 1163.79,-256 1163.79,-244 1163.79,-244 1163.79,-238 1169.79,-232 1175.79,-232 1175.79,-232 1276.21,-232 1276.21,-232 1282.21,-232 1288.21,-238 1288.21,-244 1288.21,-244 1288.21,-256 1288.21,-256 1288.21,-262 1282.21,-268 1276.21,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1226" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">eigendecomp_finite_eps</text>
 </a>
@@ -507,7 +507,7 @@
 <!-- n25 -->
 <g id="node26" class="node">
 <title>n25</title>
-<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1088" xlink:title="theorem · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1088" target="_blank">
+<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1088" xlink:title="theorem · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1088" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1113.62,-412C1113.62,-412 910.38,-412 910.38,-412 904.38,-412 898.38,-406 898.38,-400 898.38,-400 898.38,-388 898.38,-388 898.38,-382 904.38,-376 910.38,-376 910.38,-376 1113.62,-376 1113.62,-376 1119.62,-376 1125.62,-382 1125.62,-388 1125.62,-388 1125.62,-400 1125.62,-400 1125.62,-406 1119.62,-412 1113.62,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1012" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">compactSelfAdjoint_exists_eigendecomposition</text>
 </a>
@@ -582,7 +582,7 @@
 <!-- n26 -->
 <g id="node27" class="node">
 <title>n26</title>
-<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1175" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1175" target="_blank">
+<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1175" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1175" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1411.89,-340C1411.89,-340 1248.11,-340 1248.11,-340 1242.11,-340 1236.11,-334 1236.11,-328 1236.11,-328 1236.11,-316 1236.11,-316 1236.11,-310 1242.11,-304 1248.11,-304 1248.11,-304 1411.89,-304 1411.89,-304 1417.89,-304 1423.89,-310 1423.89,-316 1423.89,-316 1423.89,-328 1423.89,-328 1423.89,-334 1417.89,-340 1411.89,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1330" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">compactSelfAdjoint_span_orth_eq_ker</text>
 </a>
@@ -597,7 +597,7 @@
 <!-- n27 -->
 <g id="node28" class="node">
 <title>n27</title>
-<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1203" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1203" target="_blank">
+<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1203" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1203" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1324.21,-412C1324.21,-412 1183.79,-412 1183.79,-412 1177.79,-412 1171.79,-406 1171.79,-400 1171.79,-400 1171.79,-388 1171.79,-388 1171.79,-382 1177.79,-376 1183.79,-376 1183.79,-376 1324.21,-376 1324.21,-376 1330.21,-376 1336.21,-382 1336.21,-388 1336.21,-388 1336.21,-400 1336.21,-400 1336.21,-406 1330.21,-412 1324.21,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1254" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">compactSelfAdjoint_eW_orth_bot</text>
 </a>
@@ -618,7 +618,7 @@
 <!-- n28 -->
 <g id="node29" class="node">
 <title>n28</title>
-<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1191" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1191" target="_blank">
+<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1191" xlink:title="lemma · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1191" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1528.32,-412C1528.32,-412 1385.68,-412 1385.68,-412 1379.68,-412 1373.68,-406 1373.68,-400 1373.68,-400 1373.68,-388 1373.68,-388 1373.68,-382 1379.68,-376 1385.68,-376 1385.68,-376 1528.32,-376 1528.32,-376 1534.32,-376 1540.32,-382 1540.32,-388 1540.32,-388 1540.32,-400 1540.32,-400 1540.32,-406 1534.32,-412 1528.32,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1457" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">compactSelfAdjoint_ker_orth_orth</text>
 </a>
@@ -627,7 +627,7 @@
 <!-- n29 -->
 <g id="node30" class="node">
 <title>n29</title>
-<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1250" xlink:title="theorem · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1250" target="_blank">
+<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean#L1250" xlink:title="theorem · Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1250" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M1381.99,-484C1381.99,-484 1226.01,-484 1226.01,-484 1220.01,-484 1214.01,-478 1214.01,-472 1214.01,-472 1214.01,-460 1214.01,-460 1214.01,-454 1220.01,-448 1226.01,-448 1226.01,-448 1381.99,-448 1381.99,-448 1387.99,-448 1393.99,-454 1393.99,-460 1393.99,-460 1393.99,-472 1393.99,-472 1393.99,-478 1387.99,-484 1381.99,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1304" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">compactSelfAdjoint_tsum_expansion</text>
 </a>

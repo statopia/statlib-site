@@ -5,11 +5,11 @@ Closure: 7 declarations across 1 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-    ▣ `CompactPositiveSpectralAxis` — structure · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1123`  _(also used by 99: rkhsEmbedding_eigenvector_inner, rkhsSingularVector, rkhsEmbedding_eigenvector_norm_sq, …)_
+    ▣ `CompactPositiveSpectralAxis` — structure · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1123`  _(also used by 100: rkhsEmbedding_eigenvector_inner, rkhsSingularVector, rkhsEmbedding_eigenvector_norm_sq, …)_
   ◆ `spectralRegularizedSolution` — noncomputable def · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2080`  _(also used by 2: spectralRegularizedSolution_T_eq_damping, spectralRegularizedSolution_normalEquation)_
       · `orthonormal_orthogonalFamily` — lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1986`  _(also used by 1: norm_sq_tsum_orthonormal)_
-    · `summable_smul_orthonormal` — lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2000`  _(also used by 3: norm_sq_tsum_orthonormal, spectralDamping_summable, spectralBiasSeries_summable)_
-    · `bessel_summable` — lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2075`  _(also used by 2: spectralDamping_summable, spectralBiasSeries_sq_summable)_
+    · `summable_smul_orthonormal` — lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2000`  _(also used by 4: norm_sq_tsum_orthonormal, spectralDamping_summable, spectralBiasSeries_summable, …)_
+    · `bessel_summable` — lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2075`  _(also used by 3: spectralDamping_summable, spectralBiasSeries_sq_summable, compact_positive_tikhonov_source_condition_bound)_
   · `spectralRegularizedSolution_summable` — lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2084`  _(also used by 2: spectralRegularizedSolution_T_eq_damping, spectralRegularizedSolution_normalEquation)_
 · `spectralRegularizedSolution_hasSum` — lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2098` **← headline**
 

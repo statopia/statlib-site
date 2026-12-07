@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L16" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L16" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M123.68,-484C123.68,-484 68.32,-484 68.32,-484 62.32,-484 56.32,-478 56.32,-472 56.32,-472 56.32,-460 56.32,-460 56.32,-454 62.32,-448 68.32,-448 68.32,-448 123.68,-448 123.68,-448 129.68,-448 135.68,-454 135.68,-460 135.68,-460 135.68,-472 135.68,-472 135.68,-478 129.68,-484 123.68,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="96" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">FunctionClass</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L44" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:44" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L44" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:44" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M232.8,-484C232.8,-484 165.2,-484 165.2,-484 159.2,-484 153.2,-478 153.2,-472 153.2,-472 153.2,-460 153.2,-460 153.2,-454 159.2,-448 165.2,-448 165.2,-448 232.8,-448 232.8,-448 238.8,-448 244.8,-454 244.8,-460 244.8,-460 244.8,-472 244.8,-472 244.8,-478 238.8,-484 232.8,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="199" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">IsHolderFunction</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L64" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:64" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L64" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:64" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M225.24,-556C225.24,-556 188.76,-556 188.76,-556 182.76,-556 176.76,-550 176.76,-544 176.76,-544 176.76,-532 176.76,-532 176.76,-526 182.76,-520 188.76,-520 188.76,-520 225.24,-520 225.24,-520 231.24,-520 237.24,-526 237.24,-532 237.24,-532 237.24,-544 237.24,-544 237.24,-550 231.24,-556 225.24,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="207" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">holderBall</text>
 </a>
@@ -57,7 +57,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Risk.lean#L60" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Risk.lean:60" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Risk.lean#L60" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Risk.lean:60" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1059.25,-196C1059.25,-196 962.75,-196 962.75,-196 956.75,-196 950.75,-190 950.75,-184 950.75,-184 950.75,-172 950.75,-172 950.75,-166 956.75,-160 962.75,-160 962.75,-160 1059.25,-160 1059.25,-160 1065.25,-160 1071.25,-166 1071.25,-172 1071.25,-172 1071.25,-184 1071.25,-184 1071.25,-190 1065.25,-196 1059.25,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1011" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">integratedSquaredError</text>
 </a>
@@ -66,7 +66,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Sieve.lean#L27" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Sieve.lean:27" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Sieve.lean#L27" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Sieve.lean:27" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M620.51,-196C620.51,-196 563.49,-196 563.49,-196 557.49,-196 551.49,-190 551.49,-184 551.49,-184 551.49,-172 551.49,-172 551.49,-166 557.49,-160 563.49,-160 563.49,-160 620.51,-160 620.51,-160 626.51,-160 632.51,-166 632.51,-172 632.51,-172 632.51,-184 632.51,-184 632.51,-190 626.51,-196 620.51,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="592" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">seriesFunction</text>
 </a>
@@ -75,7 +75,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Sieve.lean#L42" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Sieve.lean:42" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Sieve.lean#L42" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Sieve.lean:42" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1252.74,-268C1252.74,-268 1151.26,-268 1151.26,-268 1145.26,-268 1139.26,-262 1139.26,-256 1139.26,-256 1139.26,-244 1139.26,-244 1139.26,-238 1145.26,-232 1151.26,-232 1151.26,-232 1252.74,-232 1252.74,-232 1258.74,-232 1264.74,-238 1264.74,-244 1264.74,-244 1264.74,-256 1264.74,-256 1264.74,-262 1258.74,-268 1252.74,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1202" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">sieveApproximationError</text>
 </a>
@@ -96,7 +96,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L459" xlink:title="def · Statlib/Nonparametric/Approximation/Sieve.lean:459" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Sieve.lean#L459" xlink:title="def · Statlib/Nonparametric/Approximation/Sieve.lean:459" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M319.19,-412C319.19,-412 228.81,-412 228.81,-412 222.81,-412 216.81,-406 216.81,-400 216.81,-400 216.81,-388 216.81,-388 216.81,-382 222.81,-376 228.81,-376 228.81,-376 319.19,-376 319.19,-376 325.19,-376 331.19,-382 331.19,-388 331.19,-388 331.19,-400 331.19,-400 331.19,-406 325.19,-412 319.19,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="274" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">selectorIndicatorSieve</text>
 </a>
@@ -105,7 +105,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Metric.lean#L10" xlink:title="theorem · Statlib/Nonparametric/Approximation/Metric.lean:10" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Metric.lean#L10" xlink:title="theorem · Statlib/Nonparametric/Approximation/Metric.lean:10" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1113.19,-340C1113.19,-340 908.81,-340 908.81,-340 902.81,-340 896.81,-334 896.81,-328 896.81,-328 896.81,-316 896.81,-316 896.81,-310 902.81,-304 908.81,-304 908.81,-304 1113.19,-304 1113.19,-304 1119.19,-304 1125.19,-310 1125.19,-316 1125.19,-316 1125.19,-328 1125.19,-328 1125.19,-334 1119.19,-340 1113.19,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1011" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">integratedSquaredError_le_of_pointwise_bound</text>
 </a>
@@ -120,7 +120,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L165" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:165" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Sieve.lean#L165" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:165" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M866.61,-340C866.61,-340 673.39,-340 673.39,-340 667.39,-340 661.39,-334 661.39,-328 661.39,-328 661.39,-316 661.39,-316 661.39,-310 667.39,-304 673.39,-304 673.39,-304 866.61,-304 866.61,-304 872.61,-304 878.61,-310 878.61,-316 878.61,-316 878.61,-328 878.61,-328 878.61,-334 872.61,-340 866.61,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="770" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">sieve_approximation_error_le_of_coefficients</text>
 </a>
@@ -147,7 +147,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L306" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:306" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Sieve.lean#L306" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:306" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1152.75,-412C1152.75,-412 867.25,-412 867.25,-412 861.25,-412 855.25,-406 855.25,-400 855.25,-400 855.25,-388 855.25,-388 855.25,-382 861.25,-376 867.25,-376 867.25,-376 1152.75,-376 1152.75,-376 1158.75,-376 1164.75,-382 1164.75,-388 1164.75,-388 1164.75,-400 1164.75,-400 1164.75,-406 1158.75,-412 1152.75,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1010" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">sieve_approximation_error_le_of_pointwise_series_approximation</text>
 </a>
@@ -186,7 +186,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Estimator.lean#L28" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Estimator.lean:28" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Estimator.lean#L28" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Estimator.lean:28" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M461,-52C461,-52 431,-52 431,-52 425,-52 419,-46 419,-40 419,-40 419,-28 419,-28 419,-22 425,-16 431,-16 431,-16 461,-16 461,-16 467,-16 473,-22 473,-28 473,-28 473,-40 473,-40 473,-46 467,-52 461,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="446" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">bias</text>
 </a>
@@ -195,7 +195,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L23" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L23" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M495.96,-124C495.96,-124 450.04,-124 450.04,-124 444.04,-124 438.04,-118 438.04,-112 438.04,-112 438.04,-100 438.04,-100 438.04,-94 444.04,-88 450.04,-88 450.04,-88 495.96,-88 495.96,-88 501.96,-88 507.96,-94 507.96,-100 507.96,-100 507.96,-112 507.96,-112 507.96,-118 501.96,-124 495.96,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="473" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">DenseLayer</text>
 </a>
@@ -210,7 +210,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L30" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L30" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M461,-196C461,-196 431,-196 431,-196 425,-196 419,-190 419,-184 419,-184 419,-172 419,-172 419,-166 425,-160 431,-160 431,-160 461,-160 461,-160 467,-160 473,-166 473,-172 473,-172 473,-184 473,-184 473,-190 467,-196 461,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="446" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">apply</text>
 </a>
@@ -231,7 +231,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L179" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:179" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Sieve.lean#L179" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:179" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M824.51,-268C824.51,-268 633.49,-268 633.49,-268 627.49,-268 621.49,-262 621.49,-256 621.49,-256 621.49,-244 621.49,-244 621.49,-238 627.49,-232 633.49,-232 633.49,-232 824.51,-232 824.51,-232 830.51,-232 836.51,-238 836.51,-244 836.51,-244 836.51,-256 836.51,-256 836.51,-262 830.51,-268 824.51,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="729" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">sieve_approximation_error_range_bddBelow</text>
 </a>
@@ -258,7 +258,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L327" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:327" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Sieve.lean#L327" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:327" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1173.31,-484C1173.31,-484 856.69,-484 856.69,-484 850.69,-484 844.69,-478 844.69,-472 844.69,-472 844.69,-460 844.69,-460 844.69,-454 850.69,-448 856.69,-448 856.69,-448 1173.31,-448 1173.31,-448 1179.31,-448 1185.31,-454 1185.31,-460 1185.31,-460 1185.31,-472 1185.31,-472 1185.31,-478 1179.31,-484 1173.31,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1015" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">sieve_approximation_error_le_of_exists_pointwise_series_approximation</text>
 </a>
@@ -291,7 +291,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L343" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:343" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Sieve.lean#L343" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:343" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1099.22,-556C1099.22,-556 754.78,-556 754.78,-556 748.78,-556 742.78,-550 742.78,-544 742.78,-544 742.78,-532 742.78,-532 742.78,-526 748.78,-520 754.78,-520 754.78,-520 1099.22,-520 1099.22,-520 1105.22,-520 1111.22,-526 1111.22,-532 1111.22,-532 1111.22,-544 1111.22,-544 1111.22,-550 1105.22,-556 1099.22,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="927" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">uniform_sieve_approximation_error_bound_of_pointwise_series_approximation</text>
 </a>
@@ -318,7 +318,7 @@
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L463" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:463" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Sieve.lean#L463" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:463" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M490.96,-268C490.96,-268 261.04,-268 261.04,-268 255.04,-268 249.04,-262 249.04,-256 249.04,-256 249.04,-244 249.04,-244 249.04,-238 255.04,-232 261.04,-232 261.04,-232 490.96,-232 490.96,-232 496.96,-232 502.96,-238 502.96,-244 502.96,-244 502.96,-256 502.96,-256 502.96,-262 496.96,-268 490.96,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="376" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">selector_indicator_basis_series_function_measurable</text>
 </a>
@@ -339,7 +339,7 @@
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L480" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:480" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Sieve.lean#L480" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:480" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M774.96,-484C774.96,-484 545.04,-484 545.04,-484 539.04,-484 533.04,-478 533.04,-472 533.04,-472 533.04,-460 533.04,-460 533.04,-454 539.04,-448 545.04,-448 545.04,-448 774.96,-448 774.96,-448 780.96,-448 786.96,-454 786.96,-460 786.96,-460 786.96,-472 786.96,-472 786.96,-478 780.96,-484 774.96,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="660" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">selector_indicator_sieve_series_function_measurable</text>
 </a>
@@ -366,7 +366,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Sieve.lean#L486" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:486" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Sieve.lean#L486" xlink:title="theorem · Statlib/Nonparametric/Approximation/Sieve.lean:486" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M503.39,-484C503.39,-484 314.61,-484 314.61,-484 308.61,-484 302.61,-478 302.61,-472 302.61,-472 302.61,-460 302.61,-460 302.61,-454 308.61,-448 314.61,-448 314.61,-448 503.39,-448 503.39,-448 509.39,-448 515.39,-454 515.39,-460 515.39,-460 515.39,-472 515.39,-472 515.39,-478 509.39,-484 503.39,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="409" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">selector_indicator_sieve_series_function_eq</text>
 </a>
@@ -387,7 +387,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Holder.lean#L116" xlink:title="theorem · Statlib/Nonparametric/Approximation/Holder.lean:116" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Holder.lean#L116" xlink:title="theorem · Statlib/Nonparametric/Approximation/Holder.lean:116" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M579.48,-556C579.48,-556 294.52,-556 294.52,-556 288.52,-556 282.52,-550 282.52,-544 282.52,-544 282.52,-532 282.52,-532 282.52,-526 288.52,-520 294.52,-520 294.52,-520 579.48,-520 579.48,-520 585.48,-520 591.48,-526 591.48,-532 591.48,-532 591.48,-544 591.48,-544 591.48,-550 585.48,-556 579.48,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="437" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">selector_indicator_holder_series_pointwise_approximation_bound</text>
 </a>
@@ -420,7 +420,7 @@
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Holder.lean#L271" xlink:title="theorem · Statlib/Nonparametric/Approximation/Holder.lean:271" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Holder.lean#L271" xlink:title="theorem · Statlib/Nonparametric/Approximation/Holder.lean:271" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M573.64,-628C573.64,-628 300.36,-628 300.36,-628 294.36,-628 288.36,-622 288.36,-616 288.36,-616 288.36,-604 288.36,-604 288.36,-598 294.36,-592 300.36,-592 300.36,-592 573.64,-592 573.64,-592 579.64,-592 585.64,-598 585.64,-604 585.64,-604 585.64,-616 585.64,-616 585.64,-622 579.64,-628 573.64,-628"/>
 <text xml:space="preserve" text-anchor="middle" x="437" y="-607" font-family="Helvetica,sans-Serif" font-size="10.00">selector_indicator_uniform_sieve_holder_approximation_bound</text>
 </a>
@@ -465,7 +465,7 @@
 <!-- n21 -->
 <g id="node22" class="node">
 <title>n21</title>
-<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Holder.lean#L299" xlink:title="theorem · Statlib/Nonparametric/Approximation/Holder.lean:299" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Holder.lean#L299" xlink:title="theorem · Statlib/Nonparametric/Approximation/Holder.lean:299" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M563.78,-700C563.78,-700 238.22,-700 238.22,-700 232.22,-700 226.22,-694 226.22,-688 226.22,-688 226.22,-676 226.22,-676 226.22,-670 232.22,-664 238.22,-664 238.22,-664 563.78,-664 563.78,-664 569.78,-664 575.78,-670 575.78,-676 575.78,-676 575.78,-688 575.78,-688 575.78,-694 569.78,-700 563.78,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="401" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">exists_selector_indicator_sieve_holder_approximation_bound_of_finite_net</text>
 </a>
@@ -498,7 +498,7 @@
 <!-- n22 -->
 <g id="node23" class="node">
 <title>n22</title>
-<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/Holder.lean#L352" xlink:title="theorem · Statlib/Nonparametric/Approximation/Holder.lean:352" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/Holder.lean#L352" xlink:title="theorem · Statlib/Nonparametric/Approximation/Holder.lean:352" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M436.75,-772C436.75,-772 171.25,-772 171.25,-772 165.25,-772 159.25,-766 159.25,-760 159.25,-760 159.25,-748 159.25,-748 159.25,-742 165.25,-736 171.25,-736 171.25,-736 436.75,-736 436.75,-736 442.75,-736 448.75,-742 448.75,-748 448.75,-748 448.75,-760 448.75,-760 448.75,-766 442.75,-772 436.75,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="304" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">exists_selector_indicator_sieve_holder_approximation_bound</text>
 </a>

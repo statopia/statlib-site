@@ -5,7 +5,7 @@ Closure: 13 declarations across 1 files. Generated from `proof_graph.json` — n
 
 Reading order (foundations first, headline last):
 
-  ▣ `CompactPositiveSpectralAxis` — structure · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1123`  _(also used by 89: rkhsEmbedding_eigenvector_inner, rkhsSingularVector, rkhsEmbedding_eigenvector_norm_sq, …)_
+  ▣ `CompactPositiveSpectralAxis` — structure · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1123`  _(also used by 90: rkhsEmbedding_eigenvector_inner, rkhsSingularVector, rkhsEmbedding_eigenvector_norm_sq, …)_
     ◆ `spectralEigenvalueAxis` — def · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1341`  _(also used by 3: finite_setOf_lt_eigenvalue_of_axis_le, spectralAxis_sq_eq_of_head, spectralEllipsoid_logEntropy_le_of_polynomial_decay_general)_
   ◆ `spectralAxis` — def · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1345`  _(also used by 9: rkhsBall_L2_logEntropy_le_of_polynomial_decay, rkhsBall_L2_entropyIntegral_le_of_polynomial_decay, spectralAxis_sq_eq_of_head, …)_
           · `clm_norm_apply_le` — lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:51`  _(also used by 2: inner_self_abs_le_norm, compact_selfadj_has_nontrivial_eigenvalue)_

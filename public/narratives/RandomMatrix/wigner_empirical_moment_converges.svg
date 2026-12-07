@@ -23,7 +23,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/RandomMatrix.lean#L62" xlink:title="structure · Statlib/HighDim/Vocabulary/RandomMatrix.lean:62" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/RandomMatrix.lean#L62" xlink:title="structure · Statlib/HighDim/Vocabulary/RandomMatrix.lean:62" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M1772.68,-844C1772.68,-844 1717.32,-844 1717.32,-844 1711.32,-844 1705.32,-838 1705.32,-832 1705.32,-832 1705.32,-820 1705.32,-820 1705.32,-814 1711.32,-808 1717.32,-808 1717.32,-808 1772.68,-808 1772.68,-808 1778.68,-808 1784.68,-814 1784.68,-820 1784.68,-820 1784.68,-832 1784.68,-832 1784.68,-838 1778.68,-844 1772.68,-844"/>
 <text xml:space="preserve" text-anchor="middle" x="1745" y="-823" font-family="Helvetica,sans-Serif" font-size="10.00">HasZeroMean</text>
 </a>
@@ -32,7 +32,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/Ensemble.lean#L52" xlink:title="structure · Statlib/RandomMatrix/Vocabulary/Ensemble.lean:52" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/Ensemble.lean#L52" xlink:title="structure · Statlib/RandomMatrix/Vocabulary/Ensemble.lean:52" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M1558.45,-917.2C1558.45,-917.2 1487.55,-917.2 1487.55,-917.2 1481.55,-917.2 1475.55,-911.2 1475.55,-905.2 1475.55,-905.2 1475.55,-893.2 1475.55,-893.2 1475.55,-887.2 1481.55,-881.2 1487.55,-881.2 1487.55,-881.2 1558.45,-881.2 1558.45,-881.2 1564.45,-881.2 1570.45,-887.2 1570.45,-893.2 1570.45,-893.2 1570.45,-905.2 1570.45,-905.2 1570.45,-911.2 1564.45,-917.2 1558.45,-917.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1523" y="-896.2" font-family="Helvetica,sans-Serif" font-size="10.00">WignerSymmetric</text>
 </a>
@@ -47,7 +47,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/GUE.lean#L17" xlink:title="private def · Statlib/RandomMatrix/Vocabulary/GUE.lean:17" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/GUE.lean#L17" xlink:title="private def · Statlib/RandomMatrix/Vocabulary/GUE.lean:17" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1518.75,-412C1518.75,-412 1447.25,-412 1447.25,-412 1441.25,-412 1435.25,-406 1435.25,-400 1435.25,-400 1435.25,-388 1435.25,-388 1435.25,-382 1441.25,-376 1447.25,-376 1447.25,-376 1518.75,-376 1518.75,-376 1524.75,-376 1530.75,-382 1530.75,-388 1530.75,-388 1530.75,-400 1530.75,-400 1530.75,-406 1524.75,-412 1518.75,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1483" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">upperCoordinates</text>
 </a>
@@ -56,7 +56,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/GUE.lean#L24" xlink:title="def · Statlib/RandomMatrix/Vocabulary/GUE.lean:24" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/GUE.lean#L24" xlink:title="def · Statlib/RandomMatrix/Vocabulary/GUE.lean:24" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1498,-484C1498,-484 1468,-484 1468,-484 1462,-484 1456,-478 1456,-472 1456,-472 1456,-460 1456,-460 1456,-454 1462,-448 1468,-448 1468,-448 1498,-448 1498,-448 1504,-448 1510,-454 1510,-460 1510,-460 1510,-472 1510,-472 1510,-478 1504,-484 1498,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1483" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">matrix</text>
 </a>
@@ -71,7 +71,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/GUE.lean#L28" xlink:title="theorem · Statlib/RandomMatrix/Vocabulary/GUE.lean:28" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/GUE.lean#L28" xlink:title="theorem · Statlib/RandomMatrix/Vocabulary/GUE.lean:28" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1520.4,-556C1520.4,-556 1445.6,-556 1445.6,-556 1439.6,-556 1433.6,-550 1433.6,-544 1433.6,-544 1433.6,-532 1433.6,-532 1433.6,-526 1439.6,-520 1445.6,-520 1445.6,-520 1520.4,-520 1520.4,-520 1526.4,-520 1532.4,-526 1532.4,-532 1532.4,-532 1532.4,-544 1532.4,-544 1532.4,-550 1526.4,-556 1520.4,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="1483" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">matrix_isHermitian</text>
 </a>
@@ -86,7 +86,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/GUE.lean#L32" xlink:title="def · Statlib/RandomMatrix/Vocabulary/GUE.lean:32" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/GUE.lean#L32" xlink:title="def · Statlib/RandomMatrix/Vocabulary/GUE.lean:32" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1505.69,-628C1505.69,-628 1460.31,-628 1460.31,-628 1454.31,-628 1448.31,-622 1448.31,-616 1448.31,-616 1448.31,-604 1448.31,-604 1448.31,-598 1454.31,-592 1460.31,-592 1460.31,-592 1505.69,-592 1505.69,-592 1511.69,-592 1517.69,-598 1517.69,-604 1517.69,-604 1517.69,-616 1517.69,-616 1517.69,-622 1511.69,-628 1505.69,-628"/>
 <text xml:space="preserve" text-anchor="middle" x="1483" y="-607" font-family="Helvetica,sans-Serif" font-size="10.00">eigenvalues</text>
 </a>
@@ -101,7 +101,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/SpectralMeasure.lean#L43" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/SpectralMeasure.lean:43" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/SpectralMeasure.lean#L43" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/SpectralMeasure.lean:43" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1420.8,-700C1420.8,-700 1313.2,-700 1313.2,-700 1307.2,-700 1301.2,-694 1301.2,-688 1301.2,-688 1301.2,-676 1301.2,-676 1301.2,-670 1307.2,-664 1313.2,-664 1313.2,-664 1420.8,-664 1420.8,-664 1426.8,-664 1432.8,-670 1432.8,-676 1432.8,-676 1432.8,-688 1432.8,-688 1432.8,-694 1426.8,-700 1420.8,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="1367" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">empiricalSpectralMeasure</text>
 </a>
@@ -116,7 +116,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/Wigner.lean#L15" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/Wigner.lean:15" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/Wigner.lean#L15" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/Wigner.lean:15" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1194.07,-628C1194.07,-628 1125.93,-628 1125.93,-628 1119.93,-628 1113.93,-622 1113.93,-616 1113.93,-616 1113.93,-604 1113.93,-604 1113.93,-598 1119.93,-592 1125.93,-592 1125.93,-592 1194.07,-592 1194.07,-592 1200.07,-592 1206.07,-598 1206.07,-604 1206.07,-604 1206.07,-616 1206.07,-616 1206.07,-622 1200.07,-628 1194.07,-628"/>
 <text xml:space="preserve" text-anchor="middle" x="1160" y="-607" font-family="Helvetica,sans-Serif" font-size="10.00">normalizedMatrix</text>
 </a>
@@ -125,7 +125,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/Wigner.lean#L19" xlink:title="theorem · Statlib/RandomMatrix/Vocabulary/Wigner.lean:19" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/Wigner.lean#L19" xlink:title="theorem · Statlib/RandomMatrix/Vocabulary/Wigner.lean:19" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1221.85,-700C1221.85,-700 1098.15,-700 1098.15,-700 1092.15,-700 1086.15,-694 1086.15,-688 1086.15,-688 1086.15,-676 1086.15,-676 1086.15,-670 1092.15,-664 1098.15,-664 1098.15,-664 1221.85,-664 1221.85,-664 1227.85,-664 1233.85,-670 1233.85,-676 1233.85,-676 1233.85,-688 1233.85,-688 1233.85,-694 1227.85,-700 1221.85,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="1160" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">normalizedMatrix_isHermitian</text>
 </a>
@@ -140,7 +140,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/Wigner.lean#L26" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/Wigner.lean:26" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/Wigner.lean#L26" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/Wigner.lean:26" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1281.46,-772C1281.46,-772 1210.54,-772 1210.54,-772 1204.54,-772 1198.54,-766 1198.54,-760 1198.54,-760 1198.54,-748 1198.54,-748 1198.54,-742 1204.54,-736 1210.54,-736 1210.54,-736 1281.46,-736 1281.46,-736 1287.46,-736 1293.46,-742 1293.46,-748 1293.46,-748 1293.46,-760 1293.46,-760 1293.46,-766 1287.46,-772 1281.46,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="1246" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">empiricalMeasure</text>
 </a>
@@ -167,7 +167,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/Distributions.lean#L35" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/Distributions.lean:35" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/Distributions.lean#L35" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/Distributions.lean:35" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M363.9,-556C363.9,-556 294.1,-556 294.1,-556 288.1,-556 282.1,-550 282.1,-544 282.1,-544 282.1,-532 282.1,-532 282.1,-526 288.1,-520 294.1,-520 294.1,-520 363.9,-520 363.9,-520 369.9,-520 375.9,-526 375.9,-532 375.9,-532 375.9,-544 375.9,-544 375.9,-550 369.9,-556 363.9,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="329" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">semicircleDensity</text>
 </a>
@@ -176,7 +176,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/Distributions.lean#L44" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/Distributions.lean:44" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/Distributions.lean#L44" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/Distributions.lean:44" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M366.68,-628C366.68,-628 291.32,-628 291.32,-628 285.32,-628 279.32,-622 279.32,-616 279.32,-616 279.32,-604 279.32,-604 279.32,-598 285.32,-592 291.32,-592 291.32,-592 366.68,-592 366.68,-592 372.68,-592 378.68,-598 378.68,-604 378.68,-604 378.68,-616 378.68,-616 378.68,-622 372.68,-628 366.68,-628"/>
 <text xml:space="preserve" text-anchor="middle" x="329" y="-607" font-family="Helvetica,sans-Serif" font-size="10.00">semicircleMeasure</text>
 </a>
@@ -191,7 +191,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean#L69" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean:69" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean#L69" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean:69" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1546.57,-700C1546.57,-700 1483.43,-700 1483.43,-700 1477.43,-700 1471.43,-694 1471.43,-688 1471.43,-688 1471.43,-676 1471.43,-676 1471.43,-670 1477.43,-664 1483.43,-664 1483.43,-664 1546.57,-664 1546.57,-664 1552.57,-664 1558.57,-670 1558.57,-676 1558.57,-676 1558.57,-688 1558.57,-688 1558.57,-694 1552.57,-700 1546.57,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="1515" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">spectralMoment</text>
 </a>
@@ -206,7 +206,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SpectralMoment.lean#L126" xlink:title="theorem · Statlib/RandomMatrix/SpectralMoment.lean:126" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SpectralMoment.lean#L126" xlink:title="theorem · Statlib/RandomMatrix/SpectralMoment.lean:126" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1488.98,-772C1488.98,-772 1323.02,-772 1323.02,-772 1317.02,-772 1311.02,-766 1311.02,-760 1311.02,-760 1311.02,-748 1311.02,-748 1311.02,-742 1317.02,-736 1323.02,-736 1323.02,-736 1488.98,-736 1488.98,-736 1494.98,-736 1500.98,-742 1500.98,-748 1500.98,-748 1500.98,-760 1500.98,-760 1500.98,-766 1494.98,-772 1488.98,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="1406" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">empiricalSpectralMeasure_moment_eq</text>
 </a>
@@ -233,7 +233,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SpectralMoment.lean#L22" xlink:title="theorem · Statlib/RandomMatrix/SpectralMoment.lean:22" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SpectralMoment.lean#L22" xlink:title="theorem · Statlib/RandomMatrix/SpectralMoment.lean:22" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1668.54,-772C1668.54,-772 1531.46,-772 1531.46,-772 1525.46,-772 1519.46,-766 1519.46,-760 1519.46,-760 1519.46,-748 1519.46,-748 1519.46,-742 1525.46,-736 1531.46,-736 1531.46,-736 1668.54,-736 1668.54,-736 1674.54,-736 1680.54,-742 1680.54,-748 1680.54,-748 1680.54,-760 1680.54,-760 1680.54,-766 1674.54,-772 1668.54,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="1600" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">spectralMoment_eq_trace_div_n</text>
 </a>
@@ -254,7 +254,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L61" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:61" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L61" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:61" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M975.65,-772C975.65,-772 836.35,-772 836.35,-772 830.35,-772 824.35,-766 824.35,-760 824.35,-760 824.35,-748 824.35,-748 824.35,-742 830.35,-736 836.35,-736 836.35,-736 975.65,-736 975.65,-736 981.65,-736 987.65,-742 987.65,-748 987.65,-748 987.65,-760 987.65,-760 987.65,-766 981.65,-772 975.65,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="906" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">trace_pow_eq_closed_walk_sum</text>
 </a>
@@ -263,7 +263,7 @@
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L358" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:358" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L358" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:358" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1148.77,-772C1148.77,-772 1017.23,-772 1017.23,-772 1011.23,-772 1005.23,-766 1005.23,-760 1005.23,-760 1005.23,-748 1005.23,-748 1005.23,-742 1011.23,-736 1017.23,-736 1017.23,-736 1148.77,-736 1148.77,-736 1154.77,-736 1160.77,-742 1160.77,-748 1160.77,-748 1160.77,-760 1160.77,-760 1160.77,-766 1154.77,-772 1148.77,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="1083" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">integrable_abs_walk_sum_pow</text>
 </a>
@@ -272,7 +272,7 @@
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L502" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:502" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L502" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:502" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1296.37,-844C1296.37,-844 1137.63,-844 1137.63,-844 1131.63,-844 1125.63,-838 1125.63,-832 1125.63,-832 1125.63,-820 1125.63,-820 1125.63,-814 1131.63,-808 1137.63,-808 1137.63,-808 1296.37,-808 1296.37,-808 1302.37,-808 1308.37,-814 1308.37,-820 1308.37,-820 1308.37,-832 1308.37,-832 1308.37,-838 1302.37,-844 1296.37,-844"/>
 <text xml:space="preserve" text-anchor="middle" x="1217" y="-823" font-family="Helvetica,sans-Serif" font-size="10.00">wigner_empirical_moment_properties</text>
 </a>
@@ -323,7 +323,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SemicircleMoments.lean#L16" xlink:title="private def · Statlib/RandomMatrix/SemicircleMoments.lean:16" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SemicircleMoments.lean#L16" xlink:title="private def · Statlib/RandomMatrix/SemicircleMoments.lean:16" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M145.23,-700C145.23,-700 108.77,-700 108.77,-700 102.77,-700 96.77,-694 96.77,-688 96.77,-688 96.77,-676 96.77,-676 96.77,-670 102.77,-664 108.77,-664 108.77,-664 145.23,-664 145.23,-664 151.23,-664 157.23,-670 157.23,-676 157.23,-676 157.23,-688 157.23,-688 157.23,-694 151.23,-700 145.23,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="127" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">catalanCk</text>
 </a>
@@ -332,7 +332,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SemicircleMoments.lean#L1036" xlink:title="private theorem · Statlib/RandomMatrix/SemicircleMoments.lean:1036" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SemicircleMoments.lean#L1036" xlink:title="private theorem · Statlib/RandomMatrix/SemicircleMoments.lean:1036" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M161.59,-772C161.59,-772 68.41,-772 68.41,-772 62.41,-772 56.41,-766 56.41,-760 56.41,-760 56.41,-748 56.41,-748 56.41,-742 62.41,-736 68.41,-736 68.41,-736 161.59,-736 161.59,-736 167.59,-736 173.59,-742 173.59,-748 173.59,-748 173.59,-760 173.59,-760 173.59,-766 167.59,-772 161.59,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="115" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">catalanCk_eq_natCast</text>
 </a>
@@ -347,7 +347,7 @@
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean#L48" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean:48" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean#L48" xlink:title="noncomputable def · Statlib/RandomMatrix/Vocabulary/StieltjesTransform.lean:48" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M288.45,-700C288.45,-700 217.55,-700 217.55,-700 211.55,-700 205.55,-694 205.55,-688 205.55,-688 205.55,-676 205.55,-676 205.55,-670 211.55,-664 217.55,-664 217.55,-664 288.45,-664 288.45,-664 294.45,-664 300.45,-670 300.45,-676 300.45,-676 300.45,-688 300.45,-688 300.45,-694 294.45,-700 288.45,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="253" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">stieltjesTransform</text>
 </a>
@@ -356,7 +356,7 @@
 <!-- n21 -->
 <g id="node22" class="node">
 <title>n21</title>
-<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/MeasuresAreProbability.lean#L20" xlink:title="theorem · Statlib/RandomMatrix/MeasuresAreProbability.lean:20" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/MeasuresAreProbability.lean#L20" xlink:title="theorem · Statlib/RandomMatrix/MeasuresAreProbability.lean:20" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M563.87,-700C563.87,-700 390.13,-700 390.13,-700 384.13,-700 378.13,-694 378.13,-688 378.13,-688 378.13,-676 378.13,-676 378.13,-670 384.13,-664 390.13,-664 390.13,-664 563.87,-664 563.87,-664 569.87,-664 575.87,-670 575.87,-676 575.87,-676 575.87,-688 575.87,-688 575.87,-694 569.87,-700 563.87,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="477" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">semicircleMeasure_isProbabilityMeasure</text>
 </a>
@@ -377,7 +377,7 @@
 <!-- n22 -->
 <g id="node23" class="node">
 <title>n22</title>
-<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SemicircleMoments.lean#L23" xlink:title="private theorem · Statlib/RandomMatrix/SemicircleMoments.lean:23" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SemicircleMoments.lean#L23" xlink:title="private theorem · Statlib/RandomMatrix/SemicircleMoments.lean:23" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M308.41,-772C308.41,-772 203.59,-772 203.59,-772 197.59,-772 191.59,-766 191.59,-760 191.59,-760 191.59,-748 191.59,-748 191.59,-742 197.59,-736 203.59,-736 203.59,-736 308.41,-736 308.41,-736 314.41,-736 320.41,-742 320.41,-748 320.41,-748 320.41,-760 320.41,-760 320.41,-766 314.41,-772 308.41,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="256" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">semicircle_moments_aux</text>
 </a>
@@ -416,7 +416,7 @@
 <!-- n23 -->
 <g id="node24" class="node">
 <title>n23</title>
-<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SemicircleMoments.lean#L1046" xlink:title="theorem · Statlib/RandomMatrix/SemicircleMoments.lean:1046" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SemicircleMoments.lean#L1046" xlink:title="theorem · Statlib/RandomMatrix/SemicircleMoments.lean:1046" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M212.43,-844C212.43,-844 47.57,-844 47.57,-844 41.57,-844 35.57,-838 35.57,-832 35.57,-832 35.57,-820 35.57,-820 35.57,-814 41.57,-808 47.57,-808 47.57,-808 212.43,-808 212.43,-808 218.43,-808 224.43,-814 224.43,-820 224.43,-820 224.43,-832 224.43,-832 224.43,-838 218.43,-844 212.43,-844"/>
 <text xml:space="preserve" text-anchor="middle" x="130" y="-823" font-family="Helvetica,sans-Serif" font-size="10.00">integral_pow_even_semicircleMeasure</text>
 </a>
@@ -443,7 +443,7 @@
 <!-- n24 -->
 <g id="node25" class="node">
 <title>n24</title>
-<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SemicircleMoments.lean#L1051" xlink:title="theorem · Statlib/RandomMatrix/SemicircleMoments.lean:1051" target="_blank">
+<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SemicircleMoments.lean#L1051" xlink:title="theorem · Statlib/RandomMatrix/SemicircleMoments.lean:1051" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M413.93,-844C413.93,-844 254.07,-844 254.07,-844 248.07,-844 242.07,-838 242.07,-832 242.07,-832 242.07,-820 242.07,-820 242.07,-814 248.07,-808 254.07,-808 254.07,-808 413.93,-808 413.93,-808 419.93,-808 425.93,-814 425.93,-820 425.93,-820 425.93,-832 425.93,-832 425.93,-838 419.93,-844 413.93,-844"/>
 <text xml:space="preserve" text-anchor="middle" x="334" y="-823" font-family="Helvetica,sans-Serif" font-size="10.00">integral_pow_odd_semicircleMeasure</text>
 </a>
@@ -464,7 +464,7 @@
 <!-- n25 -->
 <g id="node26" class="node">
 <title>n25</title>
-<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L658" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:658" target="_blank">
+<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L658" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:658" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M566,-772C566,-772 390,-772 390,-772 384,-772 378,-766 378,-760 378,-760 378,-748 378,-748 378,-742 384,-736 390,-736 390,-736 566,-736 566,-736 572,-736 578,-742 578,-748 578,-748 578,-760 578,-760 578,-766 572,-772 566,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="478" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">closed_walk_vertices_le_of_no_singleton</text>
 </a>
@@ -473,7 +473,7 @@
 <!-- n26 -->
 <g id="node27" class="node">
 <title>n26</title>
-<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L804" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:804" target="_blank">
+<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L804" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:804" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M613.82,-844C613.82,-844 496.18,-844 496.18,-844 490.18,-844 484.18,-838 484.18,-832 484.18,-832 484.18,-820 484.18,-820 484.18,-814 490.18,-808 496.18,-808 496.18,-808 613.82,-808 613.82,-808 619.82,-808 625.82,-814 625.82,-820 625.82,-820 625.82,-832 625.82,-832 625.82,-838 619.82,-844 613.82,-844"/>
 <text xml:space="preserve" text-anchor="middle" x="555" y="-823" font-family="Helvetica,sans-Serif" font-size="10.00">no_singleton_walk_count_le</text>
 </a>
@@ -488,7 +488,7 @@
 <!-- n27 -->
 <g id="node28" class="node">
 <title>n27</title>
-<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L979" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:979" target="_blank">
+<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L979" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:979" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M769.87,-844C769.87,-844 656.13,-844 656.13,-844 650.13,-844 644.13,-838 644.13,-832 644.13,-832 644.13,-820 644.13,-820 644.13,-814 650.13,-808 656.13,-808 656.13,-808 769.87,-808 769.87,-808 775.87,-808 781.87,-814 781.87,-820 781.87,-820 781.87,-832 781.87,-832 781.87,-838 775.87,-844 769.87,-844"/>
 <text xml:space="preserve" text-anchor="middle" x="713" y="-823" font-family="Helvetica,sans-Serif" font-size="10.00">lower_order_walk_count_le</text>
 </a>
@@ -497,7 +497,7 @@
 <!-- n28 -->
 <g id="node29" class="node">
 <title>n28</title>
-<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L1075" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:1075" target="_blank">
+<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L1075" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:1075" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M936.43,-844C936.43,-844 811.57,-844 811.57,-844 805.57,-844 799.57,-838 799.57,-832 799.57,-832 799.57,-820 799.57,-820 799.57,-814 805.57,-808 811.57,-808 811.57,-808 936.43,-808 936.43,-808 942.43,-808 948.43,-814 948.43,-820 948.43,-820 948.43,-832 948.43,-832 948.43,-838 942.43,-844 936.43,-844"/>
 <text xml:space="preserve" text-anchor="middle" x="874" y="-823" font-family="Helvetica,sans-Serif" font-size="10.00">paired_tree_walk_expectation</text>
 </a>
@@ -506,7 +506,7 @@
 <!-- n29 -->
 <g id="node30" class="node">
 <title>n29</title>
-<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L1394" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:1394" target="_blank">
+<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L1394" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:1394" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M849.45,-484C849.45,-484 694.55,-484 694.55,-484 688.55,-484 682.55,-478 682.55,-472 682.55,-472 682.55,-460 682.55,-460 682.55,-454 688.55,-448 694.55,-448 694.55,-448 849.45,-448 849.45,-448 855.45,-448 861.45,-454 861.45,-460 861.45,-460 861.45,-472 861.45,-472 861.45,-478 855.45,-484 849.45,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="772" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">plane_tree_degree_sequences_card</text>
 </a>
@@ -515,7 +515,7 @@
 <!-- n30 -->
 <g id="node31" class="node">
 <title>n30</title>
-<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L2052" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:2052" target="_blank">
+<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L2052" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:2052" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M635.28,-52C635.28,-52 468.72,-52 468.72,-52 462.72,-52 456.72,-46 456.72,-40 456.72,-40 456.72,-28 456.72,-28 456.72,-22 462.72,-16 468.72,-16 468.72,-16 635.28,-16 635.28,-16 641.28,-16 647.28,-22 647.28,-28 647.28,-28 647.28,-40 647.28,-40 647.28,-46 641.28,-52 635.28,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="552" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_tree_walk_parent_properties</text>
 </a>
@@ -524,7 +524,7 @@
 <!-- n31 -->
 <g id="node32" class="node">
 <title>n31</title>
-<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L2227" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:2227" target="_blank">
+<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L2227" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:2227" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M667.04,-124C667.04,-124 534.96,-124 534.96,-124 528.96,-124 522.96,-118 522.96,-112 522.96,-112 522.96,-100 522.96,-100 522.96,-94 528.96,-88 534.96,-88 534.96,-88 667.04,-88 667.04,-88 673.04,-88 679.04,-94 679.04,-100 679.04,-100 679.04,-112 679.04,-112 679.04,-118 673.04,-124 667.04,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="601" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_tree_walk_first_entry</text>
 </a>
@@ -539,7 +539,7 @@
 <!-- n32 -->
 <g id="node33" class="node">
 <title>n32</title>
-<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L2514" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:2514" target="_blank">
+<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L2514" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:2514" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M638.5,-196C638.5,-196 467.5,-196 467.5,-196 461.5,-196 455.5,-190 455.5,-184 455.5,-184 455.5,-172 455.5,-172 455.5,-166 461.5,-160 467.5,-160 467.5,-160 638.5,-160 638.5,-160 644.5,-160 650.5,-166 650.5,-172 650.5,-172 650.5,-184 650.5,-184 650.5,-190 644.5,-196 638.5,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="553" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_tree_walk_entry_predecessor</text>
 </a>
@@ -560,7 +560,7 @@
 <!-- n33 -->
 <g id="node34" class="node">
 <title>n33</title>
-<g id="a_node34"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L2636" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:2636" target="_blank">
+<g id="a_node34"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L2636" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:2636" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M843.06,-196C843.06,-196 680.94,-196 680.94,-196 674.94,-196 668.94,-190 668.94,-184 668.94,-184 668.94,-172 668.94,-172 668.94,-166 674.94,-160 680.94,-160 680.94,-160 843.06,-160 843.06,-160 849.06,-160 855.06,-166 855.06,-172 855.06,-172 855.06,-184 855.06,-184 855.06,-190 849.06,-196 843.06,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="762" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_tree_walk_return_to_parent</text>
 </a>
@@ -569,7 +569,7 @@
 <!-- n34 -->
 <g id="node35" class="node">
 <title>n34</title>
-<g id="a_node35"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L3236" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:3236" target="_blank">
+<g id="a_node35"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L3236" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:3236" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M728.49,-268C728.49,-268 587.51,-268 587.51,-268 581.51,-268 575.51,-262 575.51,-256 575.51,-256 575.51,-244 575.51,-244 575.51,-238 581.51,-232 587.51,-232 587.51,-232 728.49,-232 728.49,-232 734.49,-232 740.49,-238 740.49,-244 740.49,-244 740.49,-256 740.49,-256 740.49,-262 734.49,-268 728.49,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="658" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_tree_walk_parent_step</text>
 </a>
@@ -590,7 +590,7 @@
 <!-- n35 -->
 <g id="node36" class="node">
 <title>n35</title>
-<g id="a_node36"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L3463" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:3463" target="_blank">
+<g id="a_node36"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L3463" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:3463" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M735.45,-340C735.45,-340 580.55,-340 580.55,-340 574.55,-340 568.55,-334 568.55,-328 568.55,-328 568.55,-316 568.55,-316 568.55,-310 574.55,-304 580.55,-304 580.55,-304 735.45,-304 735.45,-304 741.45,-304 747.45,-310 747.45,-316 747.45,-316 747.45,-328 747.45,-328 747.45,-334 741.45,-340 735.45,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="658" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_tree_walk_eq_of_degrees</text>
 </a>
@@ -605,7 +605,7 @@
 <!-- n36 -->
 <g id="node37" class="node">
 <title>n36</title>
-<g id="a_node37"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L3884" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:3884" target="_blank">
+<g id="a_node37"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L3884" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:3884" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M738.78,-412C738.78,-412 577.22,-412 577.22,-412 571.22,-412 565.22,-406 565.22,-400 565.22,-400 565.22,-388 565.22,-388 565.22,-382 571.22,-376 577.22,-376 577.22,-376 738.78,-376 738.78,-376 744.78,-376 750.78,-382 750.78,-388 750.78,-388 750.78,-400 750.78,-400 750.78,-406 744.78,-412 738.78,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="658" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_tree_walk_degree_injection</text>
 </a>
@@ -620,7 +620,7 @@
 <!-- n37 -->
 <g id="node38" class="node">
 <title>n37</title>
-<g id="a_node38"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L4145" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:4145" target="_blank">
+<g id="a_node38"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L4145" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:4145" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M535.83,-268C535.83,-268 368.17,-268 368.17,-268 362.17,-268 356.17,-262 356.17,-256 356.17,-256 356.17,-244 356.17,-244 356.17,-238 362.17,-232 368.17,-232 368.17,-232 535.83,-232 535.83,-232 541.83,-232 547.83,-238 547.83,-244 547.83,-244 547.83,-256 547.83,-256 547.83,-262 541.83,-268 535.83,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="452" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">ordered_tree_contour_edge_multiplicity</text>
 </a>
@@ -629,7 +629,7 @@
 <!-- n38 -->
 <g id="node39" class="node">
 <title>n38</title>
-<g id="a_node39"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L4442" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:4442" target="_blank">
+<g id="a_node39"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L4442" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:4442" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M515.54,-340C515.54,-340 388.46,-340 388.46,-340 382.46,-340 376.46,-334 376.46,-328 376.46,-328 376.46,-316 376.46,-316 376.46,-310 382.46,-304 388.46,-304 388.46,-304 515.54,-304 515.54,-304 521.54,-304 527.54,-310 527.54,-316 527.54,-316 527.54,-328 527.54,-328 527.54,-334 521.54,-340 515.54,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="452" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">exists_canonical_tree_contour</text>
 </a>
@@ -644,7 +644,7 @@
 <!-- n39 -->
 <g id="node40" class="node">
 <title>n39</title>
-<g id="a_node40"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L5087" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:5087" target="_blank">
+<g id="a_node40"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L5087" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:5087" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M534.73,-412C534.73,-412 369.27,-412 369.27,-412 363.27,-412 357.27,-406 357.27,-400 357.27,-400 357.27,-388 357.27,-388 357.27,-382 363.27,-376 369.27,-376 369.27,-376 534.73,-376 534.73,-376 540.73,-376 546.73,-382 546.73,-388 546.73,-388 546.73,-400 546.73,-400 546.73,-406 540.73,-412 534.73,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="452" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">exists_tree_walk_of_degree_sequence</text>
 </a>
@@ -659,7 +659,7 @@
 <!-- n40 -->
 <g id="node41" class="node">
 <title>n40</title>
-<g id="a_node41"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L5523" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:5523" target="_blank">
+<g id="a_node41"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L5523" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:5523" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M653.02,-484C653.02,-484 456.98,-484 456.98,-484 450.98,-484 444.98,-478 444.98,-472 444.98,-472 444.98,-460 444.98,-460 444.98,-454 450.98,-448 456.98,-448 456.98,-448 653.02,-448 653.02,-448 659.02,-448 665.02,-454 665.02,-460 665.02,-460 665.02,-472 665.02,-472 665.02,-478 659.02,-484 653.02,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="555" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_tree_walk_count_eq_degree_count</text>
 </a>
@@ -680,7 +680,7 @@
 <!-- n41 -->
 <g id="node42" class="node">
 <title>n41</title>
-<g id="a_node42"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L5936" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:5936" target="_blank">
+<g id="a_node42"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L5936" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:5936" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M730.28,-556C730.28,-556 553.72,-556 553.72,-556 547.72,-556 541.72,-550 541.72,-544 541.72,-544 541.72,-532 541.72,-532 541.72,-526 547.72,-520 553.72,-520 553.72,-520 730.28,-520 730.28,-520 736.28,-520 742.28,-526 742.28,-532 742.28,-532 742.28,-544 742.28,-544 742.28,-550 736.28,-556 730.28,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="642" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_tree_walk_count_centralBinom</text>
 </a>
@@ -701,7 +701,7 @@
 <!-- n42 -->
 <g id="node43" class="node">
 <title>n42</title>
-<g id="a_node43"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L6228" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:6228" target="_blank">
+<g id="a_node43"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L6228" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:6228" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M750.86,-628C750.86,-628 533.14,-628 533.14,-628 527.14,-628 521.14,-622 521.14,-616 521.14,-616 521.14,-604 521.14,-604 521.14,-598 527.14,-592 533.14,-592 533.14,-592 750.86,-592 750.86,-592 756.86,-592 762.86,-598 762.86,-604 762.86,-604 762.86,-616 762.86,-616 762.86,-622 756.86,-628 750.86,-628"/>
 <text xml:space="preserve" text-anchor="middle" x="642" y="-607" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_tree_walk_count_eq_degree_count_aux</text>
 </a>
@@ -722,7 +722,7 @@
 <!-- n43 -->
 <g id="node44" class="node">
 <title>n43</title>
-<g id="a_node44"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L6268" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:6268" target="_blank">
+<g id="a_node44"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L6268" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:6268" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M757.32,-700C757.32,-700 644.68,-700 644.68,-700 638.68,-700 632.68,-694 632.68,-688 632.68,-688 632.68,-676 632.68,-676 632.68,-670 638.68,-664 644.68,-664 644.68,-664 757.32,-664 757.32,-664 763.32,-664 769.32,-670 769.32,-676 769.32,-676 769.32,-688 769.32,-688 769.32,-694 763.32,-700 757.32,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="701" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_tree_walk_count</text>
 </a>
@@ -743,7 +743,7 @@
 <!-- n44 -->
 <g id="node45" class="node">
 <title>n44</title>
-<g id="a_node45"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L6434" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:6434" target="_blank">
+<g id="a_node45"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L6434" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:6434" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M774,-772C774,-772 628,-772 628,-772 622,-772 616,-766 616,-760 616,-760 616,-748 616,-748 616,-742 622,-736 628,-736 628,-736 774,-736 774,-736 780,-736 786,-742 786,-748 786,-748 786,-760 786,-760 786,-766 780,-772 774,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="701" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">paired_tree_walk_count_on_range</text>
 </a>
@@ -758,7 +758,7 @@
 <!-- n45 -->
 <g id="node46" class="node">
 <title>n45</title>
-<g id="a_node46"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L6832" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:6832" target="_blank">
+<g id="a_node46"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L6832" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:6832" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1096.09,-844C1096.09,-844 997.91,-844 997.91,-844 991.91,-844 985.91,-838 985.91,-832 985.91,-832 985.91,-820 985.91,-820 985.91,-814 991.91,-808 997.91,-808 997.91,-808 1096.09,-808 1096.09,-808 1102.09,-808 1108.09,-814 1108.09,-820 1108.09,-820 1108.09,-832 1108.09,-832 1108.09,-838 1102.09,-844 1096.09,-844"/>
 <text xml:space="preserve" text-anchor="middle" x="1047" y="-823" font-family="Helvetica,sans-Serif" font-size="10.00">paired_tree_walk_count</text>
 </a>
@@ -773,7 +773,7 @@
 <!-- n46 -->
 <g id="node47" class="node">
 <title>n46</title>
-<g id="a_node47"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L7189" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:7189" target="_blank">
+<g id="a_node47"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L7189" xlink:title="private theorem · Statlib/RandomMatrix/Wigner.lean:7189" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M880.17,-917.2C880.17,-917.2 705.83,-917.2 705.83,-917.2 699.83,-917.2 693.83,-911.2 693.83,-905.2 693.83,-905.2 693.83,-893.2 693.83,-893.2 693.83,-887.2 699.83,-881.2 705.83,-881.2 705.83,-881.2 880.17,-881.2 880.17,-881.2 886.17,-881.2 892.17,-887.2 892.17,-893.2 892.17,-893.2 892.17,-905.2 892.17,-905.2 892.17,-911.2 886.17,-917.2 880.17,-917.2"/>
 <text xml:space="preserve" text-anchor="middle" x="793" y="-896.2" font-family="Helvetica,sans-Serif" font-size="10.00">expected_wigner_moments_tendsto_aux</text>
 </a>
@@ -848,7 +848,7 @@
 <!-- n47 -->
 <g id="node48" class="node">
 <title>n47</title>
-<g id="a_node48"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner.lean#L12068" xlink:title="theorem · Statlib/RandomMatrix/Wigner.lean:12068" target="_blank">
+<g id="a_node48"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner.lean#L12068" xlink:title="theorem · Statlib/RandomMatrix/Wigner.lean:12068" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M1190.21,-989.2C1190.21,-989.2 1029.79,-989.2 1029.79,-989.2 1023.79,-989.2 1017.79,-983.2 1017.79,-977.2 1017.79,-977.2 1017.79,-965.2 1017.79,-965.2 1017.79,-959.2 1023.79,-953.2 1029.79,-953.2 1029.79,-953.2 1190.21,-953.2 1190.21,-953.2 1196.21,-953.2 1202.21,-959.2 1202.21,-965.2 1202.21,-965.2 1202.21,-977.2 1202.21,-977.2 1202.21,-983.2 1196.21,-989.2 1190.21,-989.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1110" y="-968.2" font-family="Helvetica,sans-Serif" font-size="10.00">wigner_empirical_moment_converges</text>
 </a>

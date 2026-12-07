@@ -12,9 +12,9 @@ Reading order (foundations first, headline last):
   ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/WignerSpiked.lean:16`
     ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/WignerSpiked.lean:21`
           ◆ `upperCoordinates` — private def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:17`  _(also used by 3: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, block_diagonalized_charpoly)_
-        ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:24`  _(also used by 8: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
-      ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/GUE.lean:28`  _(also used by 5: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
-  ◆ `eigenvalues` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:32`  _(also used by 81: trace_pow_eq_sum_of_charpoly_factorization, realification_charpoly, realification_eigenvalues_double, …)_
+        ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:24`  _(also used by 15: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
+      ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/GUE.lean:28`  _(also used by 7: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
+  ◆ `eigenvalues` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:32`  _(also used by 94: trace_pow_eq_sum_of_charpoly_factorization, realification_charpoly, realification_eigenvalues_double, …)_
   ◆ `topEigenvalue` — def · `Statlib/RandomMatrix/Vocabulary/WignerSpiked.lean:31`
   ◆ `overlapLimit` — def · `Statlib/RandomMatrix/Vocabulary/WignerSpiked.lean:38`
     ◆ `eigenvalueLimit` — def · `Statlib/RandomMatrix/Vocabulary/WignerSpiked.lean:35`
@@ -69,11 +69,11 @@ Reading order (foundations first, headline last):
             ★ `shared_edge_walk_pair_count_le` — private theorem · `Statlib/RandomMatrix/Wigner.lean:10208`
           ★ `wigner_moment_variance_bound_high_order` — private theorem · `Statlib/RandomMatrix/Wigner.lean:10392`
         ★ `wigner_moment_variance_uniform_aux` — private theorem · `Statlib/RandomMatrix/Wigner.lean:10767`  _(also used by 1: wigner_empirical_moment_variance_le)_
-          · `meas_ge_le_ofReal_integral_div` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:26`
+          · `meas_ge_le_ofReal_integral_div` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:26`  _(also used by 1: independent_hilbert_exponential_tail)_
         ★ `ae_moments_tendsto_of_variance_bound` — private theorem · `Statlib/RandomMatrix/Wigner.lean:11091`
         ★ `integrable_pow_wigner_empiricalMeasure` — private theorem · `Statlib/RandomMatrix/Wigner.lean:11245`
           · `measReal_ge_le_integral_div` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:10`
-          · `integral_eq_lintegral_toReal_of_nonneg` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:56`  _(also used by 4: kernel_density_l1_error_concentration, integratedSquaredError_eq_norm_toLp_sub_sq, klDiv_conditional_pi_chain_step_3, …)_
+          · `integral_eq_lintegral_toReal_of_nonneg` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:56`  _(also used by 5: kernel_density_l1_error_concentration, integratedSquaredError_eq_norm_toLp_sub_sq, klDiv_conditional_pi_chain_step_3, …)_
           ★ `semicircle_eq_of_moments` — theorem · `Statlib/RandomMatrix/Wigner.lean:11280`
         ★ `tendsto_semicircle_of_moments` — theorem · `Statlib/RandomMatrix/Wigner.lean:11562`
       ★ `wigner_semicircle_convergence` — theorem · `Statlib/RandomMatrix/Wigner.lean:12120`  _(also used by 1: furedi_komlos_bound_manual)_
@@ -95,19 +95,19 @@ Reading order (foundations first, headline last):
             · `hermitian_norm_eq_sup_abs_eigenvalues` — lemma · `Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:72`  _(also used by 9: hermitian_norm_le_two_net_sup, matrix_norm_le_of_spectrum_eq, k3_cordes_one_third_posdef_product, …)_
             ★ `gaussian_product_map_orthonormalBasis` — private theorem · `Statlib/RandomMatrix/Wigner/Spiked.lean:630`
             ◆ `standardReal` — abbrev · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33`  _(also used by 110: single_square_law, wald_statistic_asymptotic_chisq1, score_statistic_asymptotic_chisq1, …)_
-            ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 125: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, sum_sq_standardPi_chisq_d, …)_
+            ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 126: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, sum_sq_standardPi_chisq_d, …)_
             ◆ `finiteCoordinateVector` — noncomputable abbrev · `Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:25`  _(also used by 45: tendstoInDistribution_debiasedLasso_scaledCenteredFiniteCoordinate_of_linearScore_and_l1_rowApprox_real, tendstoInDistribution_debiasedLasso_scaledCenteredFiniteCoordinate_of_scoreVector_and_l1_rowApprox_real, tendstoInDistribution_studentizedDebiasedLasso_coordinate_of_scoreVector_l1_rowApprox_and_se_real, …)_
             · `standardPi_piFinSuccAbove` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:379`  _(also used by 9: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, stein_product_coordinate_mul_integrable, …)_
             · `standardReal_const_mul_gaussian` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:389`  _(also used by 7: gaussianMax_deviation_diagonal, gaussianMax_density_anticoncentration_diagonal, steinIdentity_1D_gaussianReal, …)_
             · `standardPi_projection_gaussian_one` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:397`
             · `standardPi_projection_gaussian_step` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:438`
-            ★ `standardPi_projection_gaussian` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513`  _(also used by 9: gaussianVector_max_deviation_le_exp, stein_standardPi_moments, statopia_math_node_1856637669_501c2fcb, …)_
+            ★ `standardPi_projection_gaussian` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513`  _(also used by 10: gaussian_krr_empirical_prediction_risk, gaussianVector_max_deviation_le_exp, stein_standardPi_moments, …)_
             · `probMeasure_eq_of_charFun_eq_inner` — lemma · `Statlib/StatFoundation/Convergence/AnalysisTools/CramerWold.lean:114`  _(also used by 2: cramer_wold_charFun, cramer_wold_reverse)_
             · `charFun_map_innerSL` — lemma · `Statlib/StatFoundation/Convergence/AnalysisTools/CramerWold.lean:22`  _(also used by 4: gaussian_whitening_from_projection_laws, isTight_of_charFun_tendsto_inner, cramer_wold_reverse, …)_
             · `standardPi_map_mulVec_of_orthogonal` — lemma · `Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:1541`  _(also used by 2: map_unitary_gaussian_column_normSq, statopia_math_node_3204550981_ea69a423)_
             ★ `resolvent_trace_eq_integral_empirical` — private theorem · `Statlib/RandomMatrix/Wigner/Spiked.lean:2649`
             · `memLp_pow_id_gaussianReal_aux` — private lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:116`
-            · `memLp_pow_id_gaussianReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141`  _(also used by 16: mills_ratio_gaussian, stein_standardPi_moments, gaussianMax_cube_root_comparison_diagonal_oneSided, …)_
+            · `memLp_pow_id_gaussianReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141`  _(also used by 17: gaussian_krr_empirical_prediction_risk, mills_ratio_gaussian, stein_standardPi_moments, …)_
             · `hasDerivAt_standardGaussianPDFReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:180`  _(also used by 11: max_density_independent_gaussian, mills_ratio_gaussian, steinIdentity_1D_gaussianReal, …)_
             · `integrable_id_mul_mul_pdf_of_memLp_standard` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:98`
             · `integrable_mul_pdf_of_memLp_standard` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:86`  _(also used by 1: mills_ratio_gaussian)_

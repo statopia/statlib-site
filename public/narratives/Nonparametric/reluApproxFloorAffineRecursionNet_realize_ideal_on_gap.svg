@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Estimator.lean#L28" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Estimator.lean:28" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Estimator.lean#L28" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Estimator.lean:28" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2112,-52C2112,-52 2082,-52 2082,-52 2076,-52 2070,-46 2070,-40 2070,-40 2070,-28 2070,-28 2070,-22 2076,-16 2082,-16 2082,-16 2112,-16 2112,-16 2118,-16 2124,-22 2124,-28 2124,-28 2124,-40 2124,-40 2124,-46 2118,-52 2112,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="2097" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">bias</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L876" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:876" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L876" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:876" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1561.92,-268C1561.92,-268 1452.08,-268 1452.08,-268 1446.08,-268 1440.08,-262 1440.08,-256 1440.08,-256 1440.08,-244 1440.08,-244 1440.08,-238 1446.08,-232 1452.08,-232 1452.08,-232 1561.92,-232 1561.92,-232 1567.92,-232 1573.92,-238 1573.92,-244 1573.92,-244 1573.92,-256 1573.92,-256 1573.92,-262 1567.92,-268 1561.92,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1507" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFiniteAffineMap</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L15" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:15" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L15" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:15" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1407,-124C1407,-124 1377,-124 1377,-124 1371,-124 1365,-118 1365,-112 1365,-112 1365,-100 1365,-100 1365,-94 1371,-88 1377,-88 1377,-88 1407,-88 1407,-88 1413,-88 1419,-94 1419,-100 1419,-100 1419,-112 1419,-112 1419,-118 1413,-124 1407,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1392" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">relu</text>
 </a>
@@ -45,7 +45,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L239" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:239" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L239" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:239" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2227.64,-196C2227.64,-196 2128.36,-196 2128.36,-196 2122.36,-196 2116.36,-190 2116.36,-184 2116.36,-184 2116.36,-172 2116.36,-172 2116.36,-166 2122.36,-160 2128.36,-160 2128.36,-160 2227.64,-160 2227.64,-160 2233.64,-160 2239.64,-166 2239.64,-172 2239.64,-172 2239.64,-184 2239.64,-184 2239.64,-190 2233.64,-196 2227.64,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="2178" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">reluStepFunctionApprox</text>
 </a>
@@ -60,7 +60,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L244" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:244" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L244" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:244" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2430.2,-268C2430.2,-268 2309.8,-268 2309.8,-268 2303.8,-268 2297.8,-262 2297.8,-256 2297.8,-256 2297.8,-244 2297.8,-244 2297.8,-238 2303.8,-232 2309.8,-232 2309.8,-232 2430.2,-232 2430.2,-232 2436.2,-232 2442.2,-238 2442.2,-244 2442.2,-244 2442.2,-256 2442.2,-256 2442.2,-262 2436.2,-268 2430.2,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="2370" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">truncatedFloorReLUFunction</text>
 </a>
@@ -75,7 +75,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3798" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3798" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3798" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3798" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2402.03,-340C2402.03,-340 2289.97,-340 2289.97,-340 2283.97,-340 2277.97,-334 2277.97,-328 2277.97,-328 2277.97,-316 2277.97,-316 2277.97,-310 2283.97,-304 2289.97,-304 2289.97,-304 2402.03,-304 2402.03,-304 2408.03,-304 2414.03,-310 2414.03,-316 2414.03,-316 2414.03,-328 2414.03,-328 2414.03,-334 2408.03,-340 2402.03,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="2346" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineState</text>
 </a>
@@ -102,7 +102,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3937" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3937" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3937" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3937" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M1587.87,-412C1587.87,-412 1454.13,-412 1454.13,-412 1448.13,-412 1442.13,-406 1442.13,-400 1442.13,-400 1442.13,-388 1442.13,-388 1442.13,-382 1448.13,-376 1454.13,-376 1454.13,-376 1587.87,-376 1587.87,-376 1593.87,-376 1599.87,-382 1599.87,-388 1599.87,-388 1599.87,-400 1599.87,-400 1599.87,-406 1593.87,-412 1587.87,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1521" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineRecursion</text>
 </a>
@@ -129,7 +129,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L249" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:249" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L249" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:249" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M3169.58,-340C3169.58,-340 3056.42,-340 3056.42,-340 3050.42,-340 3044.42,-334 3044.42,-328 3044.42,-328 3044.42,-316 3044.42,-316 3044.42,-310 3050.42,-304 3056.42,-304 3056.42,-304 3169.58,-304 3169.58,-304 3175.58,-304 3181.58,-310 3181.58,-316 3181.58,-316 3181.58,-328 3181.58,-328 3181.58,-334 3175.58,-340 3169.58,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="3113" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">awayFromFiniteIntegerGrid</text>
 </a>
@@ -138,7 +138,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L23" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L23" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M1210.96,-124C1210.96,-124 1165.04,-124 1165.04,-124 1159.04,-124 1153.04,-118 1153.04,-112 1153.04,-112 1153.04,-100 1153.04,-100 1153.04,-94 1159.04,-88 1165.04,-88 1165.04,-88 1210.96,-88 1210.96,-88 1216.96,-88 1222.96,-94 1222.96,-100 1222.96,-100 1222.96,-112 1222.96,-112 1222.96,-118 1216.96,-124 1210.96,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1188" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">DenseLayer</text>
 </a>
@@ -153,7 +153,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L167" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:167" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L167" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:167" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M2074.31,-268C2074.31,-268 1971.69,-268 1971.69,-268 1965.69,-268 1959.69,-262 1959.69,-256 1959.69,-256 1959.69,-244 1959.69,-244 1959.69,-238 1965.69,-232 1971.69,-232 1971.69,-232 2074.31,-232 2074.31,-232 2080.31,-232 2086.31,-238 2086.31,-244 2086.31,-244 2086.31,-256 2086.31,-256 2086.31,-262 2080.31,-268 2074.31,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="2023" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">FullyConnectedReLUNet</text>
 </a>
@@ -168,7 +168,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L963" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:963" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L963" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:963" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M860.16,-196C860.16,-196 715.84,-196 715.84,-196 709.84,-196 703.84,-190 703.84,-184 703.84,-184 703.84,-172 703.84,-172 703.84,-166 709.84,-160 715.84,-160 715.84,-160 860.16,-160 860.16,-160 866.16,-160 872.16,-166 872.16,-172 872.16,-172 872.16,-184 872.16,-184 872.16,-190 866.16,-196 860.16,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="788" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedAffineInputLayer</text>
 </a>
@@ -189,7 +189,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1570" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1570" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1570" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1570" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M174.27,-340C174.27,-340 27.73,-340 27.73,-340 21.73,-340 15.73,-334 15.73,-328 15.73,-328 15.73,-316 15.73,-316 15.73,-310 21.73,-304 27.73,-304 27.73,-304 174.27,-304 174.27,-304 180.27,-304 186.27,-310 186.27,-316 186.27,-316 186.27,-328 186.27,-328 186.27,-334 180.27,-340 174.27,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="101" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroInputLayer</text>
 </a>
@@ -216,7 +216,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1316" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1316" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1316" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1316" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M375.38,-340C375.38,-340 216.62,-340 216.62,-340 210.62,-340 204.62,-334 204.62,-328 204.62,-328 204.62,-316 204.62,-316 204.62,-310 210.62,-304 216.62,-304 216.62,-304 375.38,-304 375.38,-304 381.38,-304 387.38,-310 387.38,-316 387.38,-316 387.38,-328 387.38,-328 387.38,-334 381.38,-340 375.38,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="296" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroFeatureLayer</text>
 </a>
@@ -237,7 +237,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1362" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1362" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1362" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1362" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M422.38,-196C422.38,-196 253.62,-196 253.62,-196 247.62,-196 241.62,-190 241.62,-184 241.62,-184 241.62,-172 241.62,-172 241.62,-166 247.62,-160 253.62,-160 253.62,-160 422.38,-160 422.38,-160 428.38,-160 434.38,-166 434.38,-172 434.38,-172 434.38,-184 434.38,-184 434.38,-190 428.38,-196 422.38,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="338" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroUpdatePosRow</text>
 </a>
@@ -246,7 +246,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1367" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1367" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1367" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1367" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M633.94,-196C633.94,-196 464.06,-196 464.06,-196 458.06,-196 452.06,-190 452.06,-184 452.06,-184 452.06,-172 452.06,-172 452.06,-166 458.06,-160 464.06,-160 464.06,-160 633.94,-160 633.94,-160 639.94,-160 645.94,-166 645.94,-172 645.94,-172 645.94,-184 645.94,-184 645.94,-190 639.94,-196 633.94,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="549" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroUpdateNegRow</text>
 </a>
@@ -255,7 +255,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1372" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1372" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1372" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1372" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M548.94,-268C548.94,-268 369.06,-268 369.06,-268 363.06,-268 357.06,-262 357.06,-256 357.06,-256 357.06,-244 357.06,-244 357.06,-238 363.06,-232 369.06,-232 369.06,-232 548.94,-232 548.94,-232 554.94,-232 560.94,-238 560.94,-244 560.94,-244 560.94,-256 560.94,-256 560.94,-262 554.94,-268 548.94,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="459" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroUpdateStateRows</text>
 </a>
@@ -276,7 +276,7 @@
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1378" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1378" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1378" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1378" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M574.27,-340C574.27,-340 417.73,-340 417.73,-340 411.73,-340 405.73,-334 405.73,-328 405.73,-328 405.73,-316 405.73,-316 405.73,-310 411.73,-304 417.73,-304 417.73,-304 574.27,-304 574.27,-304 580.27,-304 586.27,-310 586.27,-316 586.27,-316 586.27,-328 586.27,-328 586.27,-334 580.27,-340 574.27,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="496" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroUpdateLayer</text>
 </a>
@@ -315,7 +315,7 @@
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1614" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1614" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1614" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1614" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M235.93,-412C235.93,-412 76.07,-412 76.07,-412 70.07,-412 64.07,-406 64.07,-400 64.07,-400 64.07,-388 64.07,-388 64.07,-382 70.07,-376 76.07,-376 76.07,-376 235.93,-376 235.93,-376 241.93,-376 247.93,-382 247.93,-388 247.93,-388 247.93,-400 247.93,-400 247.93,-406 241.93,-412 235.93,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="156" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroRecursionNet</text>
 </a>
@@ -348,7 +348,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3769" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3769" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3769" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3769" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1820.2,-412C1820.2,-412 1669.8,-412 1669.8,-412 1663.8,-412 1657.8,-406 1657.8,-400 1657.8,-400 1657.8,-388 1657.8,-388 1657.8,-382 1663.8,-376 1669.8,-376 1669.8,-376 1820.2,-376 1820.2,-376 1826.2,-376 1832.2,-382 1832.2,-388 1832.2,-388 1832.2,-400 1832.2,-400 1832.2,-406 1826.2,-412 1820.2,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1745" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineFeatureMatrix</text>
 </a>
@@ -357,7 +357,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3134" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3134" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3134" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3134" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2207.86,-340C2207.86,-340 2084.14,-340 2084.14,-340 2078.14,-340 2072.14,-334 2072.14,-328 2072.14,-328 2072.14,-316 2072.14,-316 2072.14,-310 2078.14,-304 2084.14,-304 2084.14,-304 2207.86,-304 2207.86,-304 2213.86,-304 2219.86,-310 2219.86,-316 2219.86,-316 2219.86,-328 2219.86,-328 2219.86,-334 2213.86,-340 2207.86,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="2146" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxTruncatedFloorNet</text>
 </a>
@@ -378,7 +378,7 @@
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3780" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3780" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3780" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3780" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2594.31,-412C2594.31,-412 2451.69,-412 2451.69,-412 2445.69,-412 2439.69,-406 2439.69,-400 2439.69,-400 2439.69,-388 2439.69,-388 2439.69,-382 2445.69,-376 2451.69,-376 2451.69,-376 2594.31,-376 2594.31,-376 2600.31,-376 2606.31,-382 2606.31,-388 2606.31,-388 2606.31,-400 2606.31,-400 2606.31,-406 2600.31,-412 2594.31,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="2523" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineFeatureBias</text>
 </a>
@@ -399,7 +399,7 @@
 <!-- n21 -->
 <g id="node22" class="node">
 <title>n21</title>
-<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3787" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3787" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3787" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3787" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2390.09,-412C2390.09,-412 2241.91,-412 2241.91,-412 2235.91,-412 2229.91,-406 2229.91,-400 2229.91,-400 2229.91,-388 2229.91,-388 2229.91,-382 2235.91,-376 2241.91,-376 2241.91,-376 2390.09,-376 2390.09,-376 2396.09,-376 2402.09,-382 2402.09,-388 2402.09,-388 2402.09,-400 2402.09,-400 2402.09,-406 2396.09,-412 2390.09,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="2316" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineUpdateMatrix</text>
 </a>
@@ -414,7 +414,7 @@
 <!-- n22 -->
 <g id="node23" class="node">
 <title>n22</title>
-<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3957" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3957" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3957" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3957" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M1819.65,-484C1819.65,-484 1670.35,-484 1670.35,-484 1664.35,-484 1658.35,-478 1658.35,-472 1658.35,-472 1658.35,-460 1658.35,-460 1658.35,-454 1664.35,-448 1670.35,-448 1670.35,-448 1819.65,-448 1819.65,-448 1825.65,-448 1831.65,-454 1831.65,-460 1831.65,-460 1831.65,-472 1831.65,-472 1831.65,-478 1825.65,-484 1819.65,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="1745" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineRecursionNet</text>
 </a>
@@ -459,7 +459,7 @@
 <!-- n23 -->
 <g id="node24" class="node">
 <title>n23</title>
-<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L47" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:47" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L47" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:47" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M1607.86,-196C1607.86,-196 1524.14,-196 1524.14,-196 1518.14,-196 1512.14,-190 1512.14,-184 1512.14,-184 1512.14,-172 1512.14,-172 1512.14,-166 1518.14,-160 1524.14,-160 1524.14,-160 1607.86,-160 1607.86,-160 1613.86,-160 1619.86,-166 1619.86,-172 1619.86,-172 1619.86,-184 1619.86,-184 1619.86,-190 1613.86,-196 1607.86,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1566" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">OneHiddenReLUNet</text>
 </a>
@@ -474,7 +474,7 @@
 <!-- n24 -->
 <g id="node25" class="node">
 <title>n24</title>
-<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L30" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30" target="_blank">
+<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L30" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1482,-196C1482,-196 1452,-196 1452,-196 1446,-196 1440,-190 1440,-184 1440,-184 1440,-172 1440,-172 1440,-166 1446,-160 1452,-160 1452,-160 1482,-160 1482,-160 1488,-160 1494,-166 1494,-172 1494,-172 1494,-184 1494,-184 1494,-190 1488,-196 1482,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1467" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">apply</text>
 </a>
@@ -495,7 +495,7 @@
 <!-- n25 -->
 <g id="node26" class="node">
 <title>n25</title>
-<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L55" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:55" target="_blank">
+<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L55" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:55" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1870,-268C1870,-268 1840,-268 1840,-268 1834,-268 1828,-262 1828,-256 1828,-256 1828,-244 1828,-244 1828,-238 1834,-232 1840,-232 1840,-232 1870,-232 1870,-232 1876,-232 1882,-238 1882,-244 1882,-244 1882,-256 1882,-256 1882,-262 1876,-268 1870,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1855" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">realize</text>
 </a>
@@ -522,7 +522,7 @@
 <!-- n26 -->
 <g id="node27" class="node">
 <title>n26</title>
-<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L4152" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:4152" target="_blank">
+<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L4152" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:4152" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M3385.87,-340C3385.87,-340 3252.13,-340 3252.13,-340 3246.13,-340 3240.13,-334 3240.13,-328 3240.13,-328 3240.13,-316 3240.13,-316 3240.13,-310 3246.13,-304 3252.13,-304 3252.13,-304 3385.87,-304 3385.87,-304 3391.87,-304 3397.87,-310 3397.87,-316 3397.87,-316 3397.87,-328 3397.87,-328 3397.87,-334 3391.87,-340 3385.87,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="3319" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineIdealState</text>
 </a>
@@ -543,7 +543,7 @@
 <!-- n27 -->
 <g id="node28" class="node">
 <title>n27</title>
-<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L4230" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:4230" target="_blank">
+<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L4230" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:4230" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M3425.71,-412C3425.71,-412 3270.29,-412 3270.29,-412 3264.29,-412 3258.29,-406 3258.29,-400 3258.29,-400 3258.29,-388 3258.29,-388 3258.29,-382 3264.29,-376 3270.29,-376 3270.29,-376 3425.71,-376 3425.71,-376 3431.71,-376 3437.71,-382 3437.71,-388 3437.71,-388 3437.71,-400 3437.71,-400 3437.71,-406 3431.71,-412 3425.71,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="3348" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineIdealRecursion</text>
 </a>
@@ -570,7 +570,7 @@
 <!-- n28 -->
 <g id="node29" class="node">
 <title>n28</title>
-<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1598" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1598" target="_blank">
+<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1598" xlink:title="noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1598" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1292.15,-412C1292.15,-412 1147.85,-412 1147.85,-412 1141.85,-412 1135.85,-406 1135.85,-400 1135.85,-400 1135.85,-388 1135.85,-388 1135.85,-382 1141.85,-376 1147.85,-376 1147.85,-376 1292.15,-376 1292.15,-376 1298.15,-376 1304.15,-382 1304.15,-388 1304.15,-388 1304.15,-400 1304.15,-400 1304.15,-406 1298.15,-412 1292.15,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1220" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroRecursion</text>
 </a>
@@ -591,7 +591,7 @@
 <!-- n29 -->
 <g id="node30" class="node">
 <title>n29</title>
-<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L19" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:19" target="_blank">
+<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L19" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:19" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1379,-196C1379,-196 1349,-196 1349,-196 1343,-196 1337,-190 1337,-184 1337,-184 1337,-172 1337,-172 1337,-166 1343,-160 1349,-160 1349,-160 1379,-160 1379,-160 1385,-160 1391,-166 1391,-172 1391,-172 1391,-184 1391,-184 1391,-190 1385,-196 1379,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1364" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">reluVec</text>
 </a>
@@ -606,7 +606,7 @@
 <!-- n30 -->
 <g id="node31" class="node">
 <title>n30</title>
-<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L34" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:34" target="_blank">
+<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L34" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:34" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1369.84,-268C1369.84,-268 1336.16,-268 1336.16,-268 1330.16,-268 1324.16,-262 1324.16,-256 1324.16,-256 1324.16,-244 1324.16,-244 1324.16,-238 1330.16,-232 1336.16,-232 1336.16,-232 1369.84,-232 1369.84,-232 1375.84,-232 1381.84,-238 1381.84,-244 1381.84,-244 1381.84,-256 1381.84,-256 1381.84,-262 1375.84,-268 1369.84,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1353" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">reluApply</text>
 </a>
@@ -633,7 +633,7 @@
 <!-- n31 -->
 <g id="node32" class="node">
 <title>n31</title>
-<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L182" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:182" target="_blank">
+<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L182" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:182" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1841.69,-340C1841.69,-340 1796.31,-340 1796.31,-340 1790.31,-340 1784.31,-334 1784.31,-328 1784.31,-328 1784.31,-316 1784.31,-316 1784.31,-310 1790.31,-304 1796.31,-304 1796.31,-304 1841.69,-304 1841.69,-304 1847.69,-304 1853.69,-310 1853.69,-316 1853.69,-316 1853.69,-328 1853.69,-328 1853.69,-334 1847.69,-340 1841.69,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1819" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">hiddenState</text>
 </a>
@@ -654,7 +654,7 @@
 <!-- n32 -->
 <g id="node33" class="node">
 <title>n32</title>
-<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L834" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:834" target="_blank">
+<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L834" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:834" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M1193.71,-196C1193.71,-196 1088.29,-196 1088.29,-196 1082.29,-196 1076.29,-190 1076.29,-184 1076.29,-184 1076.29,-172 1076.29,-172 1076.29,-166 1082.29,-160 1088.29,-160 1088.29,-160 1193.71,-160 1193.71,-160 1199.71,-160 1205.71,-166 1205.71,-172 1205.71,-172 1205.71,-184 1205.71,-184 1205.71,-190 1199.71,-196 1193.71,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1141" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedEncode</text>
 </a>
@@ -669,7 +669,7 @@
 <!-- n33 -->
 <g id="node34" class="node">
 <title>n33</title>
-<g id="a_node34"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1284" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1284" target="_blank">
+<g id="a_node34"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1284" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1284" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M984.71,-268C984.71,-268 829.29,-268 829.29,-268 823.29,-268 817.29,-262 817.29,-256 817.29,-256 817.29,-244 817.29,-244 817.29,-238 823.29,-232 829.29,-232 829.29,-232 984.71,-232 984.71,-232 990.71,-232 996.71,-238 996.71,-244 996.71,-244 996.71,-256 996.71,-256 996.71,-262 990.71,-268 984.71,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="907" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedWorkspaceEncode</text>
 </a>
@@ -684,7 +684,7 @@
 <!-- n34 -->
 <g id="node35" class="node">
 <title>n34</title>
-<g id="a_node35"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L984" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:984" target="_blank">
+<g id="a_node35"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L984" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:984" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1173.79,-340C1173.79,-340 982.21,-340 982.21,-340 976.21,-340 970.21,-334 970.21,-328 970.21,-328 970.21,-316 970.21,-316 970.21,-310 976.21,-304 982.21,-304 982.21,-304 1173.79,-304 1173.79,-304 1179.79,-304 1185.79,-310 1185.79,-316 1185.79,-316 1185.79,-328 1185.79,-328 1185.79,-334 1179.79,-340 1173.79,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1078" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedAffineInputLayer_reluApply</text>
 </a>
@@ -735,7 +735,7 @@
 <!-- n35 -->
 <g id="node36" class="node">
 <title>n35</title>
-<g id="a_node36"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1580" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1580" target="_blank">
+<g id="a_node36"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1580" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1580" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M817.89,-412C817.89,-412 624.11,-412 624.11,-412 618.11,-412 612.11,-406 612.11,-400 612.11,-400 612.11,-388 612.11,-388 612.11,-382 618.11,-376 624.11,-376 624.11,-376 817.89,-376 817.89,-376 823.89,-376 829.89,-382 829.89,-388 829.89,-388 829.89,-400 829.89,-400 829.89,-406 823.89,-412 817.89,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="721" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroInputLayer_reluApply</text>
 </a>
@@ -792,7 +792,7 @@
 <!-- n36 -->
 <g id="node37" class="node">
 <title>n36</title>
-<g id="a_node37"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1289" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1289" target="_blank">
+<g id="a_node37"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1289" xlink:title="private noncomputable def · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1289" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M840.42,-340C840.42,-340 715.58,-340 715.58,-340 709.58,-340 703.58,-334 703.58,-328 703.58,-328 703.58,-316 703.58,-316 703.58,-310 709.58,-304 715.58,-304 715.58,-304 840.42,-304 840.42,-304 846.42,-304 852.42,-310 852.42,-316 852.42,-316 852.42,-328 852.42,-328 852.42,-334 846.42,-340 840.42,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="778" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFeatureWorkspace</text>
 </a>
@@ -819,7 +819,7 @@
 <!-- n37 -->
 <g id="node38" class="node">
 <title>n37</title>
-<g id="a_node38"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L849" xlink:title="theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:849" target="_blank">
+<g id="a_node38"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L849" xlink:title="theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:849" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1817.55,-196C1817.55,-196 1690.45,-196 1690.45,-196 1684.45,-196 1678.45,-190 1678.45,-184 1678.45,-184 1678.45,-172 1678.45,-172 1678.45,-166 1684.45,-160 1690.45,-160 1690.45,-160 1817.55,-160 1817.55,-160 1823.55,-160 1829.55,-166 1829.55,-172 1829.55,-172 1829.55,-184 1829.55,-184 1829.55,-190 1823.55,-196 1817.55,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1754" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedEncode_sub</text>
 </a>
@@ -834,7 +834,7 @@
 <!-- n38 -->
 <g id="node39" class="node">
 <title>n38</title>
-<g id="a_node39"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L858" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:858" target="_blank">
+<g id="a_node39"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L858" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:858" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1737.88,-268C1737.88,-268 1604.12,-268 1604.12,-268 1598.12,-268 1592.12,-262 1592.12,-256 1592.12,-256 1592.12,-244 1592.12,-244 1592.12,-238 1598.12,-232 1604.12,-232 1604.12,-232 1737.88,-232 1737.88,-232 1743.88,-232 1749.88,-238 1749.88,-244 1749.88,-244 1749.88,-256 1749.88,-256 1749.88,-262 1743.88,-268 1737.88,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1671" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">reluApprox_sum_signedEncode</text>
 </a>
@@ -867,7 +867,7 @@
 <!-- n39 -->
 <g id="node40" class="node">
 <title>n39</title>
-<g id="a_node40"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1464" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1464" target="_blank">
+<g id="a_node40"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1464" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1464" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1066,-412C1066,-412 860,-412 860,-412 854,-412 848,-406 848,-400 848,-400 848,-388 848,-388 848,-382 854,-376 860,-376 860,-376 1066,-376 1066,-376 1072,-376 1078,-382 1078,-388 1078,-388 1078,-400 1078,-400 1078,-406 1072,-412 1066,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="963" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroFeatureLayer_reluApply</text>
 </a>
@@ -936,7 +936,7 @@
 <!-- n40 -->
 <g id="node41" class="node">
 <title>n40</title>
-<g id="a_node41"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1493" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1493" target="_blank">
+<g id="a_node41"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1493" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1493" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M561.9,-412C561.9,-412 358.1,-412 358.1,-412 352.1,-412 346.1,-406 346.1,-400 346.1,-400 346.1,-388 346.1,-388 346.1,-382 352.1,-376 358.1,-376 358.1,-376 561.9,-376 561.9,-376 567.9,-376 573.9,-382 573.9,-388 573.9,-388 573.9,-400 573.9,-400 573.9,-406 567.9,-412 561.9,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="460" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroUpdateLayer_reluApply</text>
 </a>
@@ -993,7 +993,7 @@
 <!-- n41 -->
 <g id="node42" class="node">
 <title>n41</title>
-<g id="a_node42"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1654" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1654" target="_blank">
+<g id="a_node42"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1654" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1654" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M716.02,-484C716.02,-484 469.98,-484 469.98,-484 463.98,-484 457.98,-478 457.98,-472 457.98,-472 457.98,-460 457.98,-460 457.98,-454 463.98,-448 469.98,-448 469.98,-448 716.02,-448 716.02,-448 722.02,-448 728.02,-454 728.02,-460 728.02,-460 728.02,-472 728.02,-472 728.02,-478 722.02,-484 716.02,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="593" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroRecursionNet_hiddenState_even</text>
 </a>
@@ -1086,7 +1086,7 @@
 <!-- n42 -->
 <g id="node43" class="node">
 <title>n42</title>
-<g id="a_node43"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1728" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1728" target="_blank">
+<g id="a_node43"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L1728" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1728" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1312.44,-556C1312.44,-556 1117.56,-556 1117.56,-556 1111.56,-556 1105.56,-550 1105.56,-544 1105.56,-544 1105.56,-532 1105.56,-532 1105.56,-526 1111.56,-520 1117.56,-520 1117.56,-520 1312.44,-520 1312.44,-520 1318.44,-520 1324.44,-526 1324.44,-532 1324.44,-532 1324.44,-544 1324.44,-544 1324.44,-550 1318.44,-556 1312.44,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="1215" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxSignedMacroRecursionNet_realize</text>
 </a>
@@ -1137,7 +1137,7 @@
 <!-- n43 -->
 <g id="node44" class="node">
 <title>n43</title>
-<g id="a_node44"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3153" xlink:title="theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3153" target="_blank">
+<g id="a_node44"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3153" xlink:title="theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3153" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M2140.37,-412C2140.37,-412 1981.63,-412 1981.63,-412 1975.63,-412 1969.63,-406 1969.63,-400 1969.63,-400 1969.63,-388 1969.63,-388 1969.63,-382 1975.63,-376 1981.63,-376 1981.63,-376 2140.37,-376 2140.37,-376 2146.37,-376 2152.37,-382 2152.37,-388 2152.37,-388 2152.37,-400 2152.37,-400 2152.37,-406 2146.37,-412 2140.37,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="2061" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxTruncatedFloorNet_realize</text>
 </a>
@@ -1200,7 +1200,7 @@
 <!-- n44 -->
 <g id="node45" class="node">
 <title>n44</title>
-<g id="a_node45"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3808" xlink:title="theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3808" target="_blank">
+<g id="a_node45"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3808" xlink:title="theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3808" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M2171.98,-484C2171.98,-484 2026.02,-484 2026.02,-484 2020.02,-484 2014.02,-478 2014.02,-472 2014.02,-472 2014.02,-460 2014.02,-460 2014.02,-454 2020.02,-448 2026.02,-448 2026.02,-448 2171.98,-448 2171.98,-448 2177.98,-448 2183.98,-454 2183.98,-460 2183.98,-460 2183.98,-472 2183.98,-472 2183.98,-478 2177.98,-484 2171.98,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="2099" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineMacro_exact</text>
 </a>
@@ -1311,7 +1311,7 @@
 <!-- n45 -->
 <g id="node46" class="node">
 <title>n45</title>
-<g id="a_node46"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3972" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3972" target="_blank">
+<g id="a_node46"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L3972" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:3972" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1989.1,-556C1989.1,-556 1810.9,-556 1810.9,-556 1804.9,-556 1798.9,-550 1798.9,-544 1798.9,-544 1798.9,-532 1798.9,-532 1798.9,-526 1804.9,-520 1810.9,-520 1810.9,-520 1989.1,-520 1989.1,-520 1995.1,-520 2001.1,-526 2001.1,-532 2001.1,-532 2001.1,-544 2001.1,-544 2001.1,-550 1995.1,-556 1989.1,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="1900" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineMacroRecursion_eq</text>
 </a>
@@ -1368,7 +1368,7 @@
 <!-- n46 -->
 <g id="node47" class="node">
 <title>n46</title>
-<g id="a_node47"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L4050" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:4050" target="_blank">
+<g id="a_node47"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L4050" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:4050" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1749.16,-628C1749.16,-628 1564.84,-628 1564.84,-628 1558.84,-628 1552.84,-622 1552.84,-616 1552.84,-616 1552.84,-604 1552.84,-604 1552.84,-598 1558.84,-592 1564.84,-592 1564.84,-592 1749.16,-592 1749.16,-592 1755.16,-592 1761.16,-598 1761.16,-604 1761.16,-604 1761.16,-616 1761.16,-616 1761.16,-622 1755.16,-628 1749.16,-628"/>
 <text xml:space="preserve" text-anchor="middle" x="1657" y="-607" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineRecursionNet_realize</text>
 </a>
@@ -1413,7 +1413,7 @@
 <!-- n47 -->
 <g id="node48" class="node">
 <title>n47</title>
-<g id="a_node48"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L39" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:39" target="_blank">
+<g id="a_node48"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L39" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:39" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2694.13,-268C2694.13,-268 2629.87,-268 2629.87,-268 2623.87,-268 2617.87,-262 2617.87,-256 2617.87,-256 2617.87,-244 2617.87,-244 2617.87,-238 2623.87,-232 2629.87,-232 2629.87,-232 2694.13,-232 2694.13,-232 2700.13,-232 2706.13,-238 2706.13,-244 2706.13,-244 2706.13,-256 2706.13,-256 2706.13,-262 2700.13,-268 2694.13,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="2662" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">parameterCount</text>
 </a>
@@ -1428,7 +1428,7 @@
 <!-- n48 -->
 <g id="node49" class="node">
 <title>n48</title>
-<g id="a_node49"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L16" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" target="_blank">
+<g id="a_node49"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L16" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2567.68,-268C2567.68,-268 2512.32,-268 2512.32,-268 2506.32,-268 2500.32,-262 2500.32,-256 2500.32,-256 2500.32,-244 2500.32,-244 2500.32,-238 2506.32,-232 2512.32,-232 2512.32,-232 2567.68,-232 2567.68,-232 2573.68,-232 2579.68,-238 2579.68,-244 2579.68,-244 2579.68,-256 2579.68,-256 2579.68,-262 2573.68,-268 2567.68,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="2540" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">FunctionClass</text>
 </a>
@@ -1437,7 +1437,7 @@
 <!-- n49 -->
 <g id="node50" class="node">
 <title>n49</title>
-<g id="a_node50"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L219" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:219" target="_blank">
+<g id="a_node50"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L219" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:219" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2614.18,-340C2614.18,-340 2543.82,-340 2543.82,-340 2537.82,-340 2531.82,-334 2531.82,-328 2531.82,-328 2531.82,-316 2531.82,-316 2531.82,-310 2537.82,-304 2543.82,-304 2543.82,-304 2614.18,-304 2614.18,-304 2620.18,-304 2626.18,-310 2626.18,-316 2626.18,-316 2626.18,-328 2626.18,-328 2626.18,-334 2620.18,-340 2614.18,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="2579" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">reluNetworkClass</text>
 </a>
@@ -1470,7 +1470,7 @@
 <!-- n50 -->
 <g id="node51" class="node">
 <title>n50</title>
-<g id="a_node51"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L70" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:70" target="_blank">
+<g id="a_node51"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L70" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:70" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M2933.54,-340C2933.54,-340 2776.46,-340 2776.46,-340 2770.46,-340 2764.46,-334 2764.46,-328 2764.46,-328 2764.46,-316 2764.46,-316 2764.46,-310 2770.46,-304 2776.46,-304 2776.46,-304 2933.54,-304 2933.54,-304 2939.54,-304 2945.54,-310 2945.54,-316 2945.54,-316 2945.54,-328 2945.54,-328 2945.54,-334 2939.54,-340 2933.54,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="2855" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">fullyConnectedReLUParameterCount</text>
 </a>
@@ -1479,7 +1479,7 @@
 <!-- n51 -->
 <g id="node52" class="node">
 <title>n51</title>
-<g id="a_node52"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean#L24681" xlink:title="theorem · Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:24681" target="_blank">
+<g id="a_node52"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean#L24681" xlink:title="theorem · Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:24681" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M3108.11,-412C3108.11,-412 2735.89,-412 2735.89,-412 2729.89,-412 2723.89,-406 2723.89,-400 2723.89,-400 2723.89,-388 2723.89,-388 2723.89,-382 2729.89,-376 2735.89,-376 2735.89,-376 3108.11,-376 3108.11,-376 3114.11,-376 3120.11,-382 3120.11,-388 3120.11,-388 3120.11,-400 3120.11,-400 3120.11,-406 3114.11,-412 3108.11,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="2922" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">truncatedFloorReLUFunction_reluNetworkClass_and_eq_floor_on_away_integer_grid</text>
 </a>
@@ -1572,7 +1572,7 @@
 <!-- n52 -->
 <g id="node53" class="node">
 <title>n52</title>
-<g id="a_node53"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L4250" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:4250" target="_blank">
+<g id="a_node53"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L4250" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:4250" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M3327.02,-484C3327.02,-484 3110.98,-484 3110.98,-484 3104.98,-484 3098.98,-478 3098.98,-472 3098.98,-472 3098.98,-460 3098.98,-460 3098.98,-454 3104.98,-448 3110.98,-448 3110.98,-448 3327.02,-448 3327.02,-448 3333.02,-448 3339.02,-454 3339.02,-460 3339.02,-460 3339.02,-472 3339.02,-472 3339.02,-478 3333.02,-484 3327.02,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="3219" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineRecursion_eq_ideal_on_gap</text>
 </a>
@@ -1629,7 +1629,7 @@
 <!-- n53 -->
 <g id="node54" class="node">
 <title>n53</title>
-<g id="a_node54"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L4425" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:4425" target="_blank">
+<g id="a_node54"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean#L4425" xlink:title="private theorem · Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:4425" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M2554.97,-700C2554.97,-700 2305.03,-700 2305.03,-700 2299.03,-700 2293.03,-694 2293.03,-688 2293.03,-688 2293.03,-676 2293.03,-676 2293.03,-670 2299.03,-664 2305.03,-664 2305.03,-664 2554.97,-664 2554.97,-664 2560.97,-664 2566.97,-670 2566.97,-676 2566.97,-676 2566.97,-688 2566.97,-688 2566.97,-694 2560.97,-700 2554.97,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="2430" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">reluApproxFloorAffineRecursionNet_realize_ideal_on_gap</text>
 </a>

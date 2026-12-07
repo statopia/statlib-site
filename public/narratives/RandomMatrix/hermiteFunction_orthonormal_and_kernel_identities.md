@@ -5,12 +5,12 @@ Closure: 15 declarations across 3 files. Generated from `proof_graph.json` — n
 
 Reading order (foundations first, headline last):
 
-  ◆ `hermiteFunction` — def · `Statlib/RandomMatrix/Vocabulary/HermiteKernel.lean:12`  _(also used by 33: integral_sq_det_hermiteFunction, kernelDet_nonneg_integrable_and_mass, jointDensity_properties, …)_
-  ◆ `hermiteKernel` — def · `Statlib/RandomMatrix/Vocabulary/HermiteKernel.lean:16`  _(also used by 29: kernelDet_nonneg_integrable_and_mass, jointDensity_properties, integral_kernelDet_last_coordinate, …)_
+  ◆ `hermiteFunction` — def · `Statlib/RandomMatrix/Vocabulary/HermiteKernel.lean:12`  _(also used by 41: integral_sq_det_hermiteFunction, kernelDet_nonneg_integrable_and_mass, jointDensity_properties, …)_
+  ◆ `hermiteKernel` — def · `Statlib/RandomMatrix/Vocabulary/HermiteKernel.lean:16`  _(also used by 43: kernelDet_nonneg_integrable_and_mass, jointDensity_properties, integral_kernelDet_last_coordinate, …)_
   ◆ `hermite_eval` — abbrev · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:58`  _(also used by 16: hermiteFunction_eq_normalized_polynomial, exists_monic_hermite_polynomial, det_hermiteFunction_matrix, …)_
   ◆ `hermite_normalized` — noncomputable def · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:219`  _(also used by 2: integral_hermite_normalized_mul_eq, integral_deriv_mul_hermite_normalized)_
   · `hermite_normalized_eq` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:222`
-    ★ `hermite_derivative` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:24`  _(also used by 1: integral_hermite_eval_mul_succ)_
+    ★ `hermite_derivative` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:24`  _(also used by 5: hermite_generating_series, hermiteFunction_lowering_and_derivative, gue_hermite_reflection_identities, …)_
   ★ `hermite_normalized_recurrence` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:250`
       ★ `hermite_recurrence_and_derivative` — private theorem · `Statlib/RandomMatrix/GaussianEdge/HermiteKernel.lean:237`
       ★ `polynomial_mul_gaussian_integrable_and_decay` — private theorem · `Statlib/RandomMatrix/GaussianEdge/HermiteKernel.lean:45`

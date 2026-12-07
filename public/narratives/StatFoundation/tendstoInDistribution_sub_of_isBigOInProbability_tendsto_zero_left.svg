@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/StochasticOrder.lean#L48" xlink:title="def · Statlib/StatFoundation/Vocabulary/StochasticOrder.lean:48" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/StochasticOrder.lean#L48" xlink:title="def · Statlib/StatFoundation/Vocabulary/StochasticOrder.lean:48" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M557.52,-52C557.52,-52 480.48,-52 480.48,-52 474.48,-52 468.48,-46 468.48,-40 468.48,-40 468.48,-28 468.48,-28 468.48,-22 474.48,-16 480.48,-16 480.48,-16 557.52,-16 557.52,-16 563.52,-16 569.52,-22 569.52,-28 569.52,-28 569.52,-40 569.52,-40 569.52,-46 563.52,-52 557.52,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="519" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">IsBigOInProbability</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L442" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:442" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L442" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:442" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M133.7,-196C133.7,-196 28.3,-196 28.3,-196 22.3,-196 16.3,-190 16.3,-184 16.3,-184 16.3,-172 16.3,-172 16.3,-166 22.3,-160 28.3,-160 28.3,-160 133.7,-160 133.7,-160 139.7,-160 145.7,-166 145.7,-172 145.7,-172 145.7,-184 145.7,-184 145.7,-190 139.7,-196 133.7,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="81" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">tendstoInDistribution_neg</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L354" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:354" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L354" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:354" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M380.18,-196C380.18,-196 175.82,-196 175.82,-196 169.82,-196 163.82,-190 163.82,-184 163.82,-184 163.82,-172 163.82,-172 163.82,-166 169.82,-160 175.82,-160 175.82,-160 380.18,-160 380.18,-160 386.18,-160 392.18,-166 392.18,-172 392.18,-172 392.18,-184 392.18,-184 392.18,-190 386.18,-196 380.18,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="278" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">tendstoInDistribution_of_tendstoInMeasure_sub</text>
 </a>
@@ -45,7 +45,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L524" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:524" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L524" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:524" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M380.14,-268C380.14,-268 131.86,-268 131.86,-268 125.86,-268 119.86,-262 119.86,-256 119.86,-256 119.86,-244 119.86,-244 119.86,-238 125.86,-232 131.86,-232 131.86,-232 380.14,-232 380.14,-232 386.14,-232 392.14,-238 392.14,-244 392.14,-244 392.14,-256 392.14,-256 392.14,-262 386.14,-268 380.14,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="256" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">tendstoInDistribution_sub_of_tendstoInMeasure_zero_left</text>
 </a>
@@ -66,7 +66,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/StochasticOrder.lean#L58" xlink:title="def · Statlib/StatFoundation/Vocabulary/StochasticOrder.lean:58" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/StochasticOrder.lean#L58" xlink:title="def · Statlib/StatFoundation/Vocabulary/StochasticOrder.lean:58" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M832.85,-52C832.85,-52 749.15,-52 749.15,-52 743.15,-52 737.15,-46 737.15,-40 737.15,-40 737.15,-28 737.15,-28 737.15,-22 743.15,-16 749.15,-16 749.15,-16 832.85,-16 832.85,-16 838.85,-16 844.85,-22 844.85,-28 844.85,-28 844.85,-40 844.85,-40 844.85,-46 838.85,-52 832.85,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="791" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">IsLittleOInProbability</text>
 </a>
@@ -75,7 +75,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L584" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:584" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean#L584" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:584" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M575.87,-124C575.87,-124 462.13,-124 462.13,-124 456.13,-124 450.13,-118 450.13,-112 450.13,-112 450.13,-100 450.13,-100 450.13,-94 456.13,-88 462.13,-88 462.13,-88 575.87,-88 575.87,-88 581.87,-88 587.87,-94 587.87,-100 587.87,-100 587.87,-112 587.87,-112 587.87,-118 581.87,-124 575.87,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="519" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">tendstoInMeasure_iff_norm</text>
 </a>
@@ -84,7 +84,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/Basic.lean#L201" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/Basic.lean:201" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/Basic.lean#L201" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/Basic.lean:201" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M691.68,-196C691.68,-196 462.32,-196 462.32,-196 456.32,-196 450.32,-190 450.32,-184 450.32,-184 450.32,-172 450.32,-172 450.32,-166 456.32,-160 462.32,-160 462.32,-160 691.68,-160 691.68,-160 697.68,-160 703.68,-166 703.68,-172 703.68,-172 703.68,-184 703.68,-184 703.68,-190 697.68,-196 691.68,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="577" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">isLittleOInProbability_one_iff_tendstoInMeasure_zero</text>
 </a>
@@ -105,7 +105,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/RateRefinement.lean#L15" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/RateRefinement.lean:15" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/RateRefinement.lean#L15" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/RateRefinement.lean:15" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M923.74,-124C923.74,-124 658.26,-124 658.26,-124 652.26,-124 646.26,-118 646.26,-112 646.26,-112 646.26,-100 646.26,-100 646.26,-94 652.26,-88 658.26,-88 658.26,-88 923.74,-88 923.74,-88 929.74,-88 935.74,-94 935.74,-100 935.74,-100 935.74,-112 935.74,-112 935.74,-118 929.74,-124 923.74,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="791" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">isLittleOInProbability_of_isBigOInProbability_of_rate_isLittleO</text>
 </a>
@@ -126,7 +126,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/RateRefinement.lean#L62" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/RateRefinement.lean:62" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/RateRefinement.lean#L62" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/RateRefinement.lean:62" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1006.36,-196C1006.36,-196 733.64,-196 733.64,-196 727.64,-196 721.64,-190 721.64,-184 721.64,-184 721.64,-172 721.64,-172 721.64,-166 727.64,-160 733.64,-160 733.64,-160 1006.36,-160 1006.36,-160 1012.36,-160 1018.36,-166 1018.36,-172 1018.36,-172 1018.36,-184 1018.36,-184 1018.36,-190 1012.36,-196 1006.36,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="870" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">isLittleOInProbability_one_of_isBigOInProbability_tendsto_zero</text>
 </a>
@@ -153,7 +153,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean#L404" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean:404" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean#L404" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean:404" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M707.19,-268C707.19,-268 442.81,-268 442.81,-268 436.81,-268 430.81,-262 430.81,-256 430.81,-256 430.81,-244 430.81,-244 430.81,-238 436.81,-232 442.81,-232 442.81,-232 707.19,-232 707.19,-232 713.19,-232 719.19,-238 719.19,-244 719.19,-244 719.19,-256 719.19,-256 719.19,-262 713.19,-268 707.19,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="575" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">tendstoInMeasure_zero_of_isBigOInProbability_tendsto_zero</text>
 </a>
@@ -180,7 +180,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean#L772" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean:772" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean#L772" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean:772" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M556.54,-340C556.54,-340 265.46,-340 265.46,-340 259.46,-340 253.46,-334 253.46,-328 253.46,-328 253.46,-316 253.46,-316 253.46,-310 259.46,-304 265.46,-304 265.46,-304 556.54,-304 556.54,-304 562.54,-304 568.54,-310 568.54,-316 568.54,-316 568.54,-328 568.54,-328 568.54,-334 562.54,-340 556.54,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="411" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">tendstoInDistribution_sub_of_isBigOInProbability_tendsto_zero_left</text>
 </a>

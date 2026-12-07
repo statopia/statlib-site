@@ -5,10 +5,10 @@ Closure: 15 declarations across 5 files. Generated from `proof_graph.json` — n
 
 Reading order (foundations first, headline last):
 
-  · `integral_eq_lintegral_toReal_of_nonneg` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:56`  _(also used by 4: integratedSquaredError_eq_norm_toLp_sub_sq, tendsto_semicircle_of_moments, klDiv_conditional_pi_chain_step_3, …)_
+  · `integral_eq_lintegral_toReal_of_nonneg` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:56`  _(also used by 5: integratedSquaredError_eq_norm_toLp_sub_sq, tendsto_semicircle_of_moments, klDiv_conditional_pi_chain_step_3, …)_
         ◆ `bias` — noncomputable def · `Statlib/Nonparametric/Vocabulary/Estimator.lean:28`  _(also used by 106: exists_fullyConnectedReLUNet_mul_approx_on_box, exists_fullyConnectedReLUNet_linear_combination_two, exists_fullyConnectedReLUNet_coordinate_mul_approx_on_box, …)_
         ▣ `DenseLayer` — structure · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23`  _(also used by 37: exists_fullyConnectedReLUNet_finite_linear_combination_approx, exists_fullyConnectedReLUNet_product_of_depth_one_approximants_on_box, exists_fullyConnectedReLUNet_finite_centered_monomial_polynomial_approx_on_box, …)_
-    ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 227: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, mixedCenteredDifference_le_of_memCubeHolder_step_13, …)_
+    ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 245: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, mixedCenteredDifference_le_of_memCubeHolder_step_13, …)_
     ★ `kernel_density_concentration_step_6` — private theorem · `Statlib/Nonparametric/DensityEstimation/Kernel.lean:1643`
   ★ `kernel_density_concentration_step_7` — private theorem · `Statlib/Nonparametric/DensityEstimation/Kernel.lean:1759`
   ★ `kernel_density_concentration_step_2` — private theorem · `Statlib/Nonparametric/DensityEstimation/Kernel.lean:834`

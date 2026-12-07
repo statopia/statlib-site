@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9021" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9021" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9021" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9021" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M540.56,-196C540.56,-196 487.44,-196 487.44,-196 481.44,-196 475.44,-190 475.44,-184 475.44,-184 475.44,-172 475.44,-172 475.44,-166 481.44,-160 487.44,-160 487.44,-160 540.56,-160 540.56,-160 546.56,-160 552.56,-166 552.56,-172 552.56,-172 552.56,-184 552.56,-184 552.56,-190 546.56,-196 540.56,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="514" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">cellMultiplicity</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9275" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9275" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9275" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9275" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M359.13,-124C359.13,-124 294.87,-124 294.87,-124 288.87,-124 282.87,-118 282.87,-112 282.87,-112 282.87,-100 282.87,-100 282.87,-94 288.87,-88 294.87,-88 294.87,-88 359.13,-88 359.13,-88 365.13,-88 371.13,-94 371.13,-100 371.13,-100 371.13,-112 371.13,-112 371.13,-118 365.13,-124 359.13,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="327" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">covarianceWord</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9777" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9777" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9777" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9777" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M524.47,-268C524.47,-268 413.53,-268 413.53,-268 407.53,-268 401.53,-262 401.53,-256 401.53,-256 401.53,-244 401.53,-244 401.53,-238 407.53,-232 413.53,-232 413.53,-232 524.47,-232 524.47,-232 530.47,-232 536.47,-238 536.47,-244 536.47,-244 536.47,-256 536.47,-256 536.47,-262 530.47,-268 524.47,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="469" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">CovarianceWordsOfDefect</text>
 </a>
@@ -57,7 +57,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L6972" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:6972" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L6972" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:6972" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M385.29,-196C385.29,-196 312.71,-196 312.71,-196 306.71,-196 300.71,-190 300.71,-184 300.71,-184 300.71,-172 300.71,-172 300.71,-166 306.71,-160 312.71,-160 312.71,-160 385.29,-160 385.29,-160 391.29,-160 397.29,-166 397.29,-172 397.29,-172 397.29,-184 397.29,-184 397.29,-190 391.29,-196 385.29,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="349" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">IsCyclicallyClosed</text>
 </a>
@@ -66,7 +66,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L6966" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:6966" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L6966" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:6966" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M253.17,-124C253.17,-124 172.83,-124 172.83,-124 166.83,-124 160.83,-118 160.83,-112 160.83,-112 160.83,-100 160.83,-100 160.83,-94 166.83,-88 172.83,-88 172.83,-88 253.17,-88 253.17,-88 259.17,-88 265.17,-94 265.17,-100 265.17,-100 265.17,-112 265.17,-112 265.17,-118 259.17,-124 253.17,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="213" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">cyclicPairMultiplicity</text>
 </a>
@@ -75,7 +75,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L6988" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:6988" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L6988" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:6988" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M270.81,-196C270.81,-196 183.19,-196 183.19,-196 177.19,-196 171.19,-190 171.19,-184 171.19,-184 171.19,-172 171.19,-172 171.19,-166 177.19,-160 183.19,-160 183.19,-160 270.81,-160 270.81,-160 276.81,-160 282.81,-166 282.81,-172 282.81,-172 282.81,-184 282.81,-184 282.81,-190 276.81,-196 270.81,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="227" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">HasNoSingletonEdge</text>
 </a>
@@ -90,7 +90,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9702" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9702" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9702" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9702" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M671.56,-340C671.56,-340 608.44,-340 608.44,-340 602.44,-340 596.44,-334 596.44,-328 596.44,-328 596.44,-316 596.44,-316 596.44,-310 602.44,-304 608.44,-304 608.44,-304 671.56,-304 671.56,-304 677.56,-304 683.56,-310 683.56,-316 683.56,-316 683.56,-328 683.56,-328 683.56,-334 677.56,-340 671.56,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="640" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">RawDefectWalk</text>
 </a>
@@ -111,7 +111,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L7004" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:7004" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L7004" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:7004" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M753,-340C753,-340 723,-340 723,-340 717,-340 711,-334 711,-328 711,-328 711,-316 711,-316 711,-310 717,-304 723,-304 723,-304 753,-304 753,-304 759,-304 765,-310 765,-316 765,-316 765,-328 765,-328 765,-334 759,-340 753,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="738" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">walkPair</text>
 </a>
@@ -120,7 +120,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L12561" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:12561" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L12561" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:12561" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M704.52,-412C704.52,-412 627.48,-412 627.48,-412 621.48,-412 615.48,-406 615.48,-400 615.48,-400 615.48,-388 615.48,-388 615.48,-382 621.48,-376 627.48,-376 627.48,-376 704.52,-376 704.52,-376 710.52,-376 716.52,-382 716.52,-388 716.52,-388 716.52,-400 716.52,-400 716.52,-406 710.52,-412 704.52,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="666" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">walkOccupiedPairs</text>
 </a>
@@ -135,7 +135,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L7013" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:7013" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L7013" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:7013" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M779.28,-412C779.28,-412 746.72,-412 746.72,-412 740.72,-412 734.72,-406 734.72,-400 734.72,-400 734.72,-388 734.72,-388 734.72,-382 740.72,-376 746.72,-376 746.72,-376 779.28,-376 779.28,-376 785.28,-376 791.28,-382 791.28,-388 791.28,-388 791.28,-400 791.28,-400 791.28,-406 785.28,-412 779.28,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="763" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">walkTree</text>
 </a>
@@ -150,7 +150,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L12565" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:12565" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L12565" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:12565" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M896.95,-412C896.95,-412 821.05,-412 821.05,-412 815.05,-412 809.05,-406 809.05,-400 809.05,-400 809.05,-388 809.05,-388 809.05,-382 815.05,-376 821.05,-376 821.05,-376 896.95,-376 896.95,-376 902.95,-376 908.95,-382 908.95,-388 908.95,-388 908.95,-400 908.95,-400 908.95,-406 902.95,-412 896.95,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="859" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">walkPairMultiplicity</text>
 </a>
@@ -165,7 +165,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L12589" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:12589" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L12589" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:12589" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M740.29,-484C740.29,-484 687.71,-484 687.71,-484 681.71,-484 675.71,-478 675.71,-472 675.71,-472 675.71,-460 675.71,-460 675.71,-454 681.71,-448 687.71,-448 687.71,-448 740.29,-448 740.29,-448 746.29,-448 752.29,-454 752.29,-460 752.29,-460 752.29,-472 752.29,-472 752.29,-478 746.29,-484 740.29,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="714" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">walkBadPairs</text>
 </a>
@@ -192,7 +192,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L6980" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:6980" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L6980" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:6980" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M141.03,-196C141.03,-196 48.97,-196 48.97,-196 42.97,-196 36.97,-190 36.97,-184 36.97,-184 36.97,-172 36.97,-172 36.97,-166 42.97,-160 48.97,-160 48.97,-160 141.03,-160 141.03,-160 147.03,-160 153.03,-166 153.03,-172 153.03,-172 153.03,-184 153.03,-184 153.03,-190 147.03,-196 141.03,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="95" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">HasCanonicalLabeling</text>
 </a>
@@ -201,7 +201,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L6994" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:6994" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L6994" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:6994" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M292.12,-268C292.12,-268 237.88,-268 237.88,-268 231.88,-268 225.88,-262 225.88,-256 225.88,-256 225.88,-244 225.88,-244 225.88,-238 231.88,-232 237.88,-232 237.88,-232 292.12,-232 292.12,-232 298.12,-232 304.12,-238 304.12,-244 304.12,-244 304.12,-256 304.12,-256 304.12,-262 298.12,-268 292.12,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="265" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">IsWalkPattern</text>
 </a>
@@ -228,7 +228,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9709" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9709" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9709" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9709" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M125.81,-340C125.81,-340 28.19,-340 28.19,-340 22.19,-340 16.19,-334 16.19,-328 16.19,-328 16.19,-316 16.19,-316 16.19,-310 22.19,-304 28.19,-304 28.19,-304 125.81,-304 125.81,-304 131.81,-304 137.81,-310 137.81,-316 137.81,-316 137.81,-328 137.81,-328 137.81,-334 131.81,-340 125.81,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="77" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">CanonicalDefectPattern</text>
 </a>
@@ -243,7 +243,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9712" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9712" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9712" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9712" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M164.26,-412C164.26,-412 27.74,-412 27.74,-412 21.74,-412 15.74,-406 15.74,-400 15.74,-400 15.74,-388 15.74,-388 15.74,-382 21.74,-376 27.74,-376 27.74,-376 164.26,-376 164.26,-376 170.26,-376 176.26,-382 176.26,-388 176.26,-388 176.26,-400 176.26,-400 176.26,-406 170.26,-412 164.26,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="96" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">PositionCompatibleDefectLabels</text>
 </a>
@@ -258,7 +258,7 @@
 <!-- n16 -->
 <g id="node17" class="node">
 <title>n16</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9717" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9717" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9717" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9717" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M239.37,-484C239.37,-484 150.63,-484 150.63,-484 144.63,-484 138.63,-478 138.63,-472 138.63,-472 138.63,-460 138.63,-460 138.63,-454 144.63,-448 150.63,-448 150.63,-448 239.37,-448 239.37,-448 245.37,-448 251.37,-454 251.37,-460 251.37,-460 251.37,-472 251.37,-472 251.37,-478 245.37,-484 239.37,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="195" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">LabeledDefectPattern</text>
 </a>
@@ -279,7 +279,7 @@
 <!-- n17 -->
 <g id="node18" class="node">
 <title>n17</title>
-<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L8946" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:8946" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L8946" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:8946" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M373.51,-340C373.51,-340 316.49,-340 316.49,-340 310.49,-340 304.49,-334 304.49,-328 304.49,-328 304.49,-316 304.49,-316 304.49,-310 310.49,-304 316.49,-304 316.49,-304 373.51,-304 373.51,-304 379.51,-304 385.51,-310 385.51,-316 385.51,-316 385.51,-328 385.51,-328 385.51,-334 379.51,-340 373.51,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="345" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">minmax_eq_iff</text>
 </a>
@@ -288,7 +288,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L7060" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:7060" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L7060" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:7060" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M274.25,-340C274.25,-340 207.75,-340 207.75,-340 201.75,-340 195.75,-334 195.75,-328 195.75,-328 195.75,-316 195.75,-316 195.75,-310 201.75,-304 207.75,-304 207.75,-304 274.25,-304 274.25,-304 280.25,-304 286.25,-310 286.25,-316 286.25,-316 286.25,-328 286.25,-328 286.25,-334 280.25,-340 274.25,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="241" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">spectralAux0007</text>
 </a>
@@ -315,7 +315,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L8926" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:8926" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L8926" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:8926" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M506.19,-340C506.19,-340 415.81,-340 415.81,-340 409.81,-340 403.81,-334 403.81,-328 403.81,-328 403.81,-316 403.81,-316 403.81,-310 409.81,-304 415.81,-304 415.81,-304 506.19,-304 506.19,-304 512.19,-304 518.19,-310 518.19,-316 518.19,-316 518.19,-328 518.19,-328 518.19,-334 512.19,-340 506.19,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="461" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">factor_labels_injective</text>
 </a>
@@ -324,7 +324,7 @@
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L8918" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:8918" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L8918" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:8918" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M155.81,-268C155.81,-268 48.19,-268 48.19,-268 42.19,-268 36.19,-262 36.19,-256 36.19,-256 36.19,-244 36.19,-244 36.19,-238 42.19,-232 48.19,-232 48.19,-232 155.81,-232 155.81,-232 161.81,-232 167.81,-238 167.81,-244 167.81,-244 167.81,-256 167.81,-256 167.81,-262 161.81,-268 155.81,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="102" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">canonical_walk_surjective</text>
 </a>
@@ -339,7 +339,7 @@
 <!-- n21 -->
 <g id="node22" class="node">
 <title>n21</title>
-<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L8965" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:8965" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L8965" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:8965" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M384.69,-412C384.69,-412 269.31,-412 269.31,-412 263.31,-412 257.31,-406 257.31,-400 257.31,-400 257.31,-388 257.31,-388 257.31,-382 263.31,-376 269.31,-376 269.31,-376 384.69,-376 384.69,-376 390.69,-376 396.69,-382 396.69,-388 396.69,-388 396.69,-400 396.69,-400 396.69,-406 390.69,-412 384.69,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="327" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">exists_injective_walk_factor</text>
 </a>
@@ -396,7 +396,7 @@
 <!-- n22 -->
 <g id="node23" class="node">
 <title>n22</title>
-<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9720" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9720" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9720" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9720" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M525.13,-412C525.13,-412 470.87,-412 470.87,-412 464.87,-412 458.87,-406 458.87,-400 458.87,-400 458.87,-388 458.87,-388 458.87,-382 464.87,-376 470.87,-376 470.87,-376 525.13,-376 525.13,-376 531.13,-376 537.13,-382 537.13,-388 537.13,-388 537.13,-400 537.13,-400 537.13,-406 531.13,-412 525.13,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="498" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">raw_defect_le</text>
 </a>
@@ -411,7 +411,7 @@
 <!-- n23 -->
 <g id="node24" class="node">
 <title>n23</title>
-<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9726" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9726" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9726" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9726" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M524.53,-484C524.53,-484 427.47,-484 427.47,-484 421.47,-484 415.47,-478 415.47,-472 415.47,-472 415.47,-460 415.47,-460 415.47,-454 421.47,-448 427.47,-448 427.47,-448 524.53,-448 524.53,-448 530.53,-448 536.53,-454 536.53,-460 536.53,-460 536.53,-472 536.53,-472 536.53,-478 530.53,-484 524.53,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="476" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">raw_defect_walk_factor</text>
 </a>
@@ -444,7 +444,7 @@
 <!-- n24 -->
 <g id="node25" class="node">
 <title>n24</title>
-<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9739" xlink:title="private noncomputable def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9739" target="_blank">
+<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9739" xlink:title="private noncomputable def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9739" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M545.36,-556C545.36,-556 466.64,-556 466.64,-556 460.64,-556 454.64,-550 454.64,-544 454.64,-544 454.64,-532 454.64,-532 454.64,-526 460.64,-520 466.64,-520 466.64,-520 545.36,-520 545.36,-520 551.36,-520 557.36,-526 557.36,-532 557.36,-532 557.36,-544 557.36,-544 557.36,-550 551.36,-556 545.36,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="506" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">rawDefectEncoding</text>
 </a>
@@ -471,7 +471,7 @@
 <!-- n25 -->
 <g id="node26" class="node">
 <title>n25</title>
-<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L13857" xlink:title="private noncomputable def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:13857" target="_blank">
+<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L13857" xlink:title="private noncomputable def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:13857" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M749.64,-628C749.64,-628 650.36,-628 650.36,-628 644.36,-628 638.36,-622 638.36,-616 638.36,-616 638.36,-604 638.36,-604 638.36,-598 644.36,-592 650.36,-592 650.36,-592 749.64,-592 749.64,-592 755.64,-592 761.64,-598 761.64,-604 761.64,-604 761.64,-616 761.64,-616 761.64,-622 755.64,-628 749.64,-628"/>
 <text xml:space="preserve" text-anchor="middle" x="700" y="-607" font-family="Helvetica,sans-Serif" font-size="10.00">rawDefectBadPairCount</text>
 </a>
@@ -498,7 +498,7 @@
 <!-- n26 -->
 <g id="node27" class="node">
 <title>n26</title>
-<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9382" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9382" target="_blank">
+<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9382" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9382" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1086.46,-52C1086.46,-52 1025.54,-52 1025.54,-52 1019.54,-52 1013.54,-46 1013.54,-40 1013.54,-40 1013.54,-28 1013.54,-28 1013.54,-22 1019.54,-16 1025.54,-16 1025.54,-16 1086.46,-16 1086.46,-16 1092.46,-16 1098.46,-22 1098.46,-28 1098.46,-28 1098.46,-40 1098.46,-40 1098.46,-46 1092.46,-52 1086.46,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="1056" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingWalk</text>
 </a>
@@ -507,7 +507,7 @@
 <!-- n27 -->
 <g id="node28" class="node">
 <title>n27</title>
-<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9389" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9389" target="_blank">
+<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9389" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9389" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1268.08,-124C1268.08,-124 1179.92,-124 1179.92,-124 1173.92,-124 1167.92,-118 1167.92,-112 1167.92,-112 1167.92,-100 1167.92,-100 1167.92,-94 1173.92,-88 1179.92,-88 1179.92,-88 1268.08,-88 1268.08,-88 1274.08,-88 1280.08,-94 1280.08,-100 1280.08,-100 1280.08,-112 1280.08,-112 1280.08,-118 1274.08,-124 1268.08,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1224" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingWalk_even</text>
 </a>
@@ -522,7 +522,7 @@
 <!-- n28 -->
 <g id="node29" class="node">
 <title>n28</title>
-<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9403" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9403" target="_blank">
+<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9403" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9403" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1287.97,-196C1287.97,-196 1202.03,-196 1202.03,-196 1196.03,-196 1190.03,-190 1190.03,-184 1190.03,-184 1190.03,-172 1190.03,-172 1190.03,-166 1196.03,-160 1202.03,-160 1202.03,-160 1287.97,-160 1287.97,-160 1293.97,-160 1299.97,-166 1299.97,-172 1299.97,-172 1299.97,-184 1299.97,-184 1299.97,-190 1293.97,-196 1287.97,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1245" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingWalk_start</text>
 </a>
@@ -543,7 +543,7 @@
 <!-- n29 -->
 <g id="node30" class="node">
 <title>n29</title>
-<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9407" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9407" target="_blank">
+<g id="a_node30"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9407" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9407" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1307.69,-268C1307.69,-268 1212.31,-268 1212.31,-268 1206.31,-268 1200.31,-262 1200.31,-256 1200.31,-256 1200.31,-244 1200.31,-244 1200.31,-238 1206.31,-232 1212.31,-232 1212.31,-232 1307.69,-232 1307.69,-232 1313.69,-232 1319.69,-238 1319.69,-244 1319.69,-244 1319.69,-256 1319.69,-256 1319.69,-262 1313.69,-268 1307.69,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1260" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingWalk_closed</text>
 </a>
@@ -576,7 +576,7 @@
 <!-- n30 -->
 <g id="node31" class="node">
 <title>n30</title>
-<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9414" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9414" target="_blank">
+<g id="a_node31"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9414" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9414" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M663.14,-52C663.14,-52 578.86,-52 578.86,-52 572.86,-52 566.86,-46 566.86,-40 566.86,-40 566.86,-28 566.86,-28 566.86,-22 572.86,-16 578.86,-16 578.86,-16 663.14,-16 663.14,-16 669.14,-16 675.14,-22 675.14,-28 675.14,-28 675.14,-40 675.14,-40 675.14,-46 669.14,-52 663.14,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="621" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingStepEquiv</text>
 </a>
@@ -585,7 +585,7 @@
 <!-- n31 -->
 <g id="node32" class="node">
 <title>n31</title>
-<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9452" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9452" target="_blank">
+<g id="a_node32"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9452" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9452" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M524.59,-124C524.59,-124 421.41,-124 421.41,-124 415.41,-124 409.41,-118 409.41,-112 409.41,-112 409.41,-100 409.41,-100 409.41,-94 415.41,-88 421.41,-88 421.41,-88 524.59,-88 524.59,-88 530.59,-88 536.59,-94 536.59,-100 536.59,-100 536.59,-112 536.59,-112 536.59,-118 530.59,-124 524.59,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="473" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingStepEquiv_left</text>
 </a>
@@ -600,7 +600,7 @@
 <!-- n32 -->
 <g id="node33" class="node">
 <title>n32</title>
-<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9397" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9397" target="_blank">
+<g id="a_node33"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9397" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9397" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1097.58,-124C1097.58,-124 1014.42,-124 1014.42,-124 1008.42,-124 1002.42,-118 1002.42,-112 1002.42,-112 1002.42,-100 1002.42,-100 1002.42,-94 1008.42,-88 1014.42,-88 1014.42,-88 1097.58,-88 1097.58,-88 1103.58,-88 1109.58,-94 1109.58,-100 1109.58,-100 1109.58,-112 1109.58,-112 1109.58,-118 1103.58,-124 1097.58,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1056" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingWalk_odd</text>
 </a>
@@ -615,7 +615,7 @@
 <!-- n33 -->
 <g id="node34" class="node">
 <title>n33</title>
-<g id="a_node34"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9456" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9456" target="_blank">
+<g id="a_node34"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9456" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9456" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M675.65,-124C675.65,-124 566.35,-124 566.35,-124 560.35,-124 554.35,-118 554.35,-112 554.35,-112 554.35,-100 554.35,-100 554.35,-94 560.35,-88 566.35,-88 566.35,-88 675.65,-88 675.65,-88 681.65,-88 687.65,-94 687.65,-100 687.65,-100 687.65,-112 687.65,-112 687.65,-118 681.65,-124 675.65,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="621" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingStepEquiv_right</text>
 </a>
@@ -630,7 +630,7 @@
 <!-- n34 -->
 <g id="node35" class="node">
 <title>n34</title>
-<g id="a_node35"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9460" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9460" target="_blank">
+<g id="a_node35"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9460" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9460" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M846.36,-196C846.36,-196 747.64,-196 747.64,-196 741.64,-196 735.64,-190 735.64,-184 735.64,-184 735.64,-172 735.64,-172 735.64,-166 741.64,-160 747.64,-160 747.64,-160 846.36,-160 846.36,-160 852.36,-160 858.36,-166 858.36,-172 858.36,-172 858.36,-184 858.36,-184 858.36,-190 852.36,-196 846.36,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="797" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingWalk_step_iff</text>
 </a>
@@ -681,7 +681,7 @@
 <!-- n35 -->
 <g id="node36" class="node">
 <title>n35</title>
-<g id="a_node36"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9514" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9514" target="_blank">
+<g id="a_node36"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9514" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9514" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M705.29,-196C705.29,-196 662.71,-196 662.71,-196 656.71,-196 650.71,-190 650.71,-184 650.71,-184 650.71,-172 650.71,-172 650.71,-166 656.71,-160 662.71,-160 662.71,-160 705.29,-160 705.29,-160 711.29,-160 717.29,-166 717.29,-172 717.29,-172 717.29,-184 717.29,-184 717.29,-190 711.29,-196 705.29,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="684" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">cell_pair_iff</text>
 </a>
@@ -690,7 +690,7 @@
 <!-- n36 -->
 <g id="node37" class="node">
 <title>n36</title>
-<g id="a_node37"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9530" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9530" target="_blank">
+<g id="a_node37"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9530" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9530" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M903.8,-268C903.8,-268 776.2,-268 776.2,-268 770.2,-268 764.2,-262 764.2,-256 764.2,-256 764.2,-244 764.2,-244 764.2,-238 770.2,-232 776.2,-232 776.2,-232 903.8,-232 903.8,-232 909.8,-232 915.8,-238 915.8,-244 915.8,-244 915.8,-256 915.8,-256 915.8,-262 909.8,-268 903.8,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="840" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingWalk_cellMultiplicity</text>
 </a>
@@ -741,7 +741,7 @@
 <!-- n37 -->
 <g id="node38" class="node">
 <title>n37</title>
-<g id="a_node38"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9542" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9542" target="_blank">
+<g id="a_node38"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9542" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9542" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M693.79,-268C693.79,-268 606.21,-268 606.21,-268 600.21,-268 594.21,-262 594.21,-256 594.21,-256 594.21,-244 594.21,-244 594.21,-238 600.21,-232 606.21,-232 606.21,-232 693.79,-232 693.79,-232 699.79,-232 705.79,-238 705.79,-244 705.79,-244 705.79,-256 705.79,-256 705.79,-262 699.79,-268 693.79,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="650" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">pairMultiplicity_comm</text>
 </a>
@@ -756,7 +756,7 @@
 <!-- n38 -->
 <g id="node39" class="node">
 <title>n38</title>
-<g id="a_node39"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9550" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9550" target="_blank">
+<g id="a_node39"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9550" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9550" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M963.65,-340C963.65,-340 844.35,-340 844.35,-340 838.35,-340 832.35,-334 832.35,-328 832.35,-328 832.35,-316 832.35,-316 832.35,-310 838.35,-304 844.35,-304 844.35,-304 963.65,-304 963.65,-304 969.65,-304 975.65,-310 975.65,-316 975.65,-316 975.65,-328 975.65,-328 975.65,-334 969.65,-340 963.65,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="904" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingWalk_noSingleton</text>
 </a>
@@ -819,7 +819,7 @@
 <!-- n39 -->
 <g id="node40" class="node">
 <title>n39</title>
-<g id="a_node40"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9503" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9503" target="_blank">
+<g id="a_node40"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9503" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9503" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M951.59,-124C951.59,-124 818.41,-124 818.41,-124 812.41,-124 806.41,-118 806.41,-112 806.41,-112 806.41,-100 806.41,-100 806.41,-94 812.41,-88 818.41,-88 818.41,-88 951.59,-88 951.59,-88 957.59,-88 963.59,-94 963.59,-100 963.59,-100 963.59,-112 963.59,-112 963.59,-118 957.59,-124 951.59,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="885" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingWalk_position_colors</text>
 </a>
@@ -834,7 +834,7 @@
 <!-- n40 -->
 <g id="node41" class="node">
 <title>n40</title>
-<g id="a_node41"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9580" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9580" target="_blank">
+<g id="a_node41"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9580" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9580" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1140.32,-196C1140.32,-196 1007.68,-196 1007.68,-196 1001.68,-196 995.68,-190 995.68,-184 995.68,-184 995.68,-172 995.68,-172 995.68,-166 1001.68,-160 1007.68,-160 1007.68,-160 1140.32,-160 1140.32,-160 1146.32,-160 1152.32,-166 1152.32,-172 1152.32,-172 1152.32,-184 1152.32,-184 1152.32,-190 1146.32,-196 1140.32,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1074" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingWalk_support_image</text>
 </a>
@@ -861,7 +861,7 @@
 <!-- n41 -->
 <g id="node42" class="node">
 <title>n41</title>
-<g id="a_node42"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9628" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9628" target="_blank">
+<g id="a_node42"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9628" xlink:title="private theorem · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9628" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1170.43,-268C1170.43,-268 1045.57,-268 1045.57,-268 1039.57,-268 1033.57,-262 1033.57,-256 1033.57,-256 1033.57,-244 1033.57,-244 1033.57,-238 1039.57,-232 1045.57,-232 1045.57,-232 1170.43,-232 1170.43,-232 1176.43,-232 1182.43,-238 1182.43,-244 1182.43,-244 1182.43,-256 1182.43,-256 1182.43,-262 1176.43,-268 1170.43,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1108" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">alternatingWalk_support_card</text>
 </a>
@@ -882,7 +882,7 @@
 <!-- n42 -->
 <g id="node43" class="node">
 <title>n42</title>
-<g id="a_node43"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9783" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9783" target="_blank">
+<g id="a_node43"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L9783" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:9783" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1050.74,-412C1050.74,-412 959.26,-412 959.26,-412 953.26,-412 947.26,-406 947.26,-400 947.26,-400 947.26,-388 947.26,-388 947.26,-382 953.26,-376 959.26,-376 959.26,-376 1050.74,-376 1050.74,-376 1056.74,-376 1062.74,-382 1062.74,-388 1062.74,-388 1062.74,-400 1062.74,-400 1062.74,-406 1056.74,-412 1050.74,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1005" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">covarianceDefectWalk</text>
 </a>
@@ -933,7 +933,7 @@
 <!-- n43 -->
 <g id="node44" class="node">
 <title>n43</title>
-<g id="a_node44"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L12599" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:12599" target="_blank">
+<g id="a_node44"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L12599" xlink:title="private def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:12599" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M683.24,-556C683.24,-556 606.76,-556 606.76,-556 600.76,-556 594.76,-550 594.76,-544 594.76,-544 594.76,-532 594.76,-532 594.76,-526 600.76,-520 606.76,-520 606.76,-520 683.24,-520 683.24,-520 689.24,-520 695.24,-526 695.24,-532 695.24,-532 695.24,-544 695.24,-544 695.24,-550 689.24,-556 683.24,-556"/>
 <text xml:space="preserve" text-anchor="middle" x="645" y="-535" font-family="Helvetica,sans-Serif" font-size="10.00">walkBadTraversals</text>
 </a>
@@ -954,7 +954,7 @@
 <!-- n44 -->
 <g id="node45" class="node">
 <title>n44</title>
-<g id="a_node45"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L13861" xlink:title="private noncomputable def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:13861" target="_blank">
+<g id="a_node45"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L13861" xlink:title="private noncomputable def · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:13861" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M581.58,-628C581.58,-628 458.42,-628 458.42,-628 452.42,-628 446.42,-622 446.42,-616 446.42,-616 446.42,-604 446.42,-604 446.42,-598 452.42,-592 458.42,-592 458.42,-592 581.58,-592 581.58,-592 587.58,-592 593.58,-598 593.58,-604 593.58,-604 593.58,-616 593.58,-616 593.58,-622 587.58,-628 581.58,-628"/>
 <text xml:space="preserve" text-anchor="middle" x="520" y="-607" font-family="Helvetica,sans-Serif" font-size="10.00">rawDefectBadTraversalCount</text>
 </a>
@@ -981,7 +981,7 @@
 <!-- n45 -->
 <g id="node46" class="node">
 <title>n45</title>
-<g id="a_node46"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L14848" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:14848" target="_blank">
+<g id="a_node46"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L14848" xlink:title="private abbrev · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:14848" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M878.36,-700C878.36,-700 749.64,-700 749.64,-700 743.64,-700 737.64,-694 737.64,-688 737.64,-688 737.64,-676 737.64,-676 737.64,-670 743.64,-664 749.64,-664 749.64,-664 878.36,-664 878.36,-664 884.36,-664 890.36,-670 890.36,-676 890.36,-676 890.36,-688 890.36,-688 890.36,-694 884.36,-700 878.36,-700"/>
 <text xml:space="preserve" text-anchor="middle" x="814" y="-679" font-family="Helvetica,sans-Serif" font-size="10.00">CovarianceDefectProfileWords</text>
 </a>
@@ -1014,7 +1014,7 @@
 <!-- n46 -->
 <g id="node47" class="node">
 <title>n46</title>
-<g id="a_node47"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L14853" xlink:title="private noncomputable instance · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:14853" target="_blank">
+<g id="a_node47"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/SampleCovariance/BaiYin.lean#L14853" xlink:title="private noncomputable instance · Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:14853" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" stroke-width="3" d="M893.65,-772C893.65,-772 734.35,-772 734.35,-772 728.35,-772 722.35,-766 722.35,-760 722.35,-760 722.35,-748 722.35,-748 722.35,-742 728.35,-736 734.35,-736 734.35,-736 893.65,-736 893.65,-736 899.65,-736 905.65,-742 905.65,-748 905.65,-748 905.65,-760 905.65,-760 905.65,-766 899.65,-772 893.65,-772"/>
 <text xml:space="preserve" text-anchor="middle" x="814" y="-751" font-family="Helvetica,sans-Serif" font-size="10.00">covarianceDefectProfileWordsFintype</text>
 </a>

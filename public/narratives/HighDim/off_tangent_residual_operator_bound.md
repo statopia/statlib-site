@@ -76,7 +76,7 @@ Reading order (foundations first, headline last):
       ★ `matrix_entry_abs_le_l2_opNorm_rect` — private theorem · `Statlib/HighDim/Concentration/MatrixBernstein.lean:738`
       ◆ `matrixEntryCLM` — private def · `Statlib/HighDim/Concentration/MatrixBernstein.lean:809`
       ★ `hermitian_mul_self_diag_eq_sum_sq` — private theorem · `Statlib/HighDim/Concentration/MatrixBernstein.lean:2833`
-      ★ `bernstein_bounded_sum_meas_ge_le_exp` — theorem · `Statlib/StatFoundation/Concentration/ExponentialType/bernstein_bounded_sum_meas_ge_le_exp.lean:9`
+      ★ `bernstein_bounded_sum_meas_ge_le_exp` — theorem · `Statlib/StatFoundation/Concentration/ExponentialType/bernstein_bounded_sum_meas_ge_le_exp.lean:9`  _(also used by 1: hilbert_mean_empirical_bernstein_confidence_ball)_
         ★ `posDef_fin_one_iff` — private theorem · `Statlib/HighDim/Concentration/MatrixBernstein.lean:2812`
       ★ `not_posDef_fin_one_sub_iff` — private theorem · `Statlib/HighDim/Concentration/MatrixBernstein.lean:2828`
         ★ `hermitian_trace_exp_eq_sum_exp_eigenvalues` — theorem · `Statlib/HighDim/MatrixAnalysis/TraceExp.lean:20`
@@ -149,7 +149,7 @@ Reading order (foundations first, headline last):
             · `toEuclideanLin_eigenvectorBasis` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:201`  _(also used by 3: eigenvalues_lt_neg_singularValue_card_le, wedin_sin_theta, norm_weighted_resolvent_le)_
             · `toEuclideanLin_sum_repr` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:208`  _(also used by 2: eigenvector_mem_eigenSubspaceLe, toEuclideanLin_sub_smul_eq_sum_eigen_sub)_
             · `hermitian_rayleigh_eq_sum_eigen` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:226`  _(also used by 1: topEigenvalue_nonneg_and_rayleigh_bound)_
-            · `orthonormalBasis_norm_sq_eq_sum_repr_sq` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:259`  _(also used by 3: col_energy_eq_off_energy, off_target_energy_eq_one_sub_single_coeff_sq, topEigenvalue_nonneg_and_rayleigh_bound)_
+            · `orthonormalBasis_norm_sq_eq_sum_repr_sq` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:259`  _(also used by 5: col_energy_eq_off_energy, off_target_energy_eq_one_sub_single_coeff_sq, gaussian_krr_empirical_prediction_risk, …)_
             · `hermitian_rayleigh_le_of_support_eigen_le` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:415`
             · `eigenSubspaceLe_coeff_zero_of_lt` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:448`  _(also used by 1: proj_coeff_zero_of_mem)_
             · `eigenSubspaceLe_rayleigh_le` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:470`  _(also used by 2: von_neumann_trace_inequality, weyl_sorted_upper)_

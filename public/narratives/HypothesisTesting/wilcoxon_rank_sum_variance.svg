@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L21" xlink:title="def · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:21" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L21" xlink:title="def · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:21" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M82,-52C82,-52 52,-52 52,-52 46,-52 40,-46 40,-40 40,-40 40,-28 40,-28 40,-22 46,-16 52,-16 52,-16 82,-16 82,-16 88,-16 94,-22 94,-28 94,-28 94,-40 94,-40 94,-46 88,-52 82,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="67" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">rankOf</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L30" xlink:title="def · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:30" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L30" xlink:title="def · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:30" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M60.01,-124C60.01,-124 27.99,-124 27.99,-124 21.99,-124 15.99,-118 15.99,-112 15.99,-112 15.99,-100 15.99,-100 15.99,-94 21.99,-88 27.99,-88 27.99,-88 60.01,-88 60.01,-88 66.01,-88 72.01,-94 72.01,-100 72.01,-100 72.01,-112 72.01,-112 72.01,-118 66.01,-124 60.01,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="44" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">rankSum</text>
 </a>
@@ -42,7 +42,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L430" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:430" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L430" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:430" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M775.48,-52C775.48,-52 694.52,-52 694.52,-52 688.52,-52 682.52,-46 682.52,-40 682.52,-40 682.52,-28 682.52,-28 682.52,-22 688.52,-16 694.52,-16 694.52,-16 775.48,-16 775.48,-16 781.48,-16 787.48,-22 787.48,-28 787.48,-28 787.48,-40 787.48,-40 787.48,-46 781.48,-52 775.48,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="735" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">indepFun_map_pair</text>
 </a>
@@ -51,7 +51,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L14" xlink:title="def · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:14" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L14" xlink:title="def · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:14" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M182.18,-124C182.18,-124 121.82,-124 121.82,-124 115.82,-124 109.82,-118 109.82,-112 109.82,-112 109.82,-100 109.82,-100 109.82,-94 115.82,-88 121.82,-88 121.82,-88 182.18,-88 182.18,-88 188.18,-88 194.18,-94 194.18,-100 194.18,-100 194.18,-112 194.18,-112 194.18,-118 188.18,-124 182.18,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="152" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">mannWhitneyU</text>
 </a>
@@ -60,7 +60,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L319" xlink:title="theorem · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:319" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L319" xlink:title="theorem · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:319" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M179.43,-196C179.43,-196 74.57,-196 74.57,-196 68.57,-196 62.57,-190 62.57,-184 62.57,-184 62.57,-172 62.57,-172 62.57,-166 68.57,-160 74.57,-160 74.57,-160 179.43,-160 179.43,-160 185.43,-160 191.43,-166 191.43,-172 191.43,-172 191.43,-184 191.43,-184 191.43,-190 185.43,-196 179.43,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="127" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">rank_sum_eq_mn_sub_u</text>
 </a>
@@ -87,7 +87,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L436" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:436" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L436" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:436" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M758.8,-124C758.8,-124 711.2,-124 711.2,-124 705.2,-124 699.2,-118 699.2,-112 699.2,-112 699.2,-100 699.2,-100 699.2,-94 705.2,-88 711.2,-88 711.2,-88 758.8,-88 758.8,-88 764.8,-88 770.8,-94 770.8,-100 770.8,-100 770.8,-112 770.8,-112 770.8,-118 764.8,-124 758.8,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="735" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">prob_gt_half</text>
 </a>
@@ -102,7 +102,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L593" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:593" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L593" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:593" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M353.65,-124C353.65,-124 224.35,-124 224.35,-124 218.35,-124 212.35,-118 212.35,-112 212.35,-112 212.35,-100 212.35,-100 212.35,-94 218.35,-88 224.35,-88 224.35,-88 353.65,-88 353.65,-88 359.65,-88 365.65,-94 365.65,-100 365.65,-100 365.65,-112 365.65,-112 365.65,-118 359.65,-124 353.65,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="289" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">measure_eq_integral_indicator</text>
 </a>
@@ -111,7 +111,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L861" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:861" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L861" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:861" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M456.25,-52C456.25,-52 369.75,-52 369.75,-52 363.75,-52 357.75,-46 357.75,-40 357.75,-40 357.75,-28 357.75,-28 357.75,-22 363.75,-16 369.75,-16 369.75,-16 456.25,-16 456.25,-16 462.25,-16 468.25,-22 468.25,-28 468.25,-28 468.25,-40 468.25,-40 468.25,-46 462.25,-52 456.25,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="413" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">prod3_max_measure</text>
 </a>
@@ -120,7 +120,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L1094" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:1094" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L1094" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:1094" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M456.47,-124C456.47,-124 395.53,-124 395.53,-124 389.53,-124 383.53,-118 383.53,-112 383.53,-112 383.53,-100 383.53,-100 383.53,-94 389.53,-88 395.53,-88 395.53,-88 456.47,-88 456.47,-88 462.47,-88 468.47,-94 468.47,-100 468.47,-100 468.47,-112 468.47,-112 468.47,-118 462.47,-124 456.47,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="426" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">prod3_max_flat</text>
 </a>
@@ -135,7 +135,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L1125" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:1125" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L1125" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:1125" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M649.08,-124C649.08,-124 590.92,-124 590.92,-124 584.92,-124 578.92,-118 578.92,-112 578.92,-112 578.92,-100 578.92,-100 578.92,-94 584.92,-88 590.92,-88 590.92,-88 649.08,-88 649.08,-88 655.08,-88 661.08,-94 661.08,-100 661.08,-100 661.08,-112 661.08,-112 661.08,-118 655.08,-124 649.08,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="620" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">prod3_min_flat</text>
 </a>
@@ -144,7 +144,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L523" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:523" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L523" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:523" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M573.97,-52C573.97,-52 498.03,-52 498.03,-52 492.03,-52 486.03,-46 486.03,-40 486.03,-40 486.03,-28 486.03,-28 486.03,-22 492.03,-16 498.03,-16 498.03,-16 573.97,-16 573.97,-16 579.97,-16 585.97,-22 585.97,-28 585.97,-28 585.97,-40 585.97,-40 585.97,-46 579.97,-52 573.97,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="536" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">prod2_gt_measure</text>
 </a>
@@ -153,7 +153,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L1354" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:1354" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L1354" xlink:title="lemma · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:1354" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M549.19,-124C549.19,-124 498.81,-124 498.81,-124 492.81,-124 486.81,-118 486.81,-112 486.81,-112 486.81,-100 486.81,-100 486.81,-94 492.81,-88 498.81,-88 498.81,-88 549.19,-88 549.19,-88 555.19,-88 561.19,-94 561.19,-100 561.19,-100 561.19,-112 561.19,-112 561.19,-118 555.19,-124 549.19,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="524" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">prod4_gt_flat</text>
 </a>
@@ -168,7 +168,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L1435" xlink:title="theorem · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:1435" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L1435" xlink:title="theorem · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:1435" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M530.48,-196C530.48,-196 419.52,-196 419.52,-196 413.52,-196 407.52,-190 407.52,-184 407.52,-184 407.52,-172 407.52,-172 407.52,-166 413.52,-160 419.52,-160 419.52,-160 530.48,-160 530.48,-160 536.48,-160 542.48,-166 542.48,-172 542.48,-172 542.48,-184 542.48,-184 542.48,-190 536.48,-196 530.48,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="475" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">mann_whitney_u_variance</text>
 </a>
@@ -219,7 +219,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L2058" xlink:title="theorem · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:2058" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean#L2058" xlink:title="theorem · Statlib/HypothesisTesting/Nonparametric/MannWhitney.lean:2058" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M271.59,-268C271.59,-268 148.41,-268 148.41,-268 142.41,-268 136.41,-262 136.41,-256 136.41,-256 136.41,-244 136.41,-244 136.41,-238 142.41,-232 148.41,-232 148.41,-232 271.59,-232 271.59,-232 277.59,-232 283.59,-238 283.59,-244 283.59,-244 283.59,-256 283.59,-256 283.59,-262 277.59,-268 271.59,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="210" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">wilcoxon_rank_sum_variance</text>
 </a>

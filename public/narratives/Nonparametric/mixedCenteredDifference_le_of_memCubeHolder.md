@@ -21,7 +21,7 @@ Reading order (foundations first, headline last):
     ★ `mixedCenteredDifference_le_of_memCubeHolder_step_12` — private theorem · `Statlib/Nonparametric/Approximation/HolderMixedDifference.lean:79`
           ◆ `bias` — noncomputable def · `Statlib/Nonparametric/Vocabulary/Estimator.lean:28`  _(also used by 106: exists_fullyConnectedReLUNet_mul_approx_on_box, exists_fullyConnectedReLUNet_linear_combination_two, exists_fullyConnectedReLUNet_coordinate_mul_approx_on_box, …)_
           ▣ `DenseLayer` — structure · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23`  _(also used by 37: exists_fullyConnectedReLUNet_finite_linear_combination_approx, exists_fullyConnectedReLUNet_product_of_depth_one_approximants_on_box, exists_fullyConnectedReLUNet_finite_centered_monomial_polynomial_approx_on_box, …)_
-        ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 223: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, kernel_holder_bias_integratedSquaredError_bound, …)_
+        ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 241: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, kernel_holder_bias_integratedSquaredError_bound, …)_
       ★ `mixedCenteredDifference_le_of_memCubeHolder_step_13` — private theorem · `Statlib/Nonparametric/Approximation/HolderMixedDifference.lean:166`
       ◆ `holderDelta` — private def · `Statlib/Nonparametric/Approximation/HolderMixedDifference.lean:336`
       ◆ `iterHolderDelta` — private def · `Statlib/Nonparametric/Approximation/HolderMixedDifference.lean:344`

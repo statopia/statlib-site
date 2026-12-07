@@ -12,6 +12,7 @@
 // ---------------------------------------------------------------------------
 
 import { recentTheorems, recentTopics } from "./recent-results";
+import { releaseTheorems, releaseTopics } from "./release-results-20261207";
 
 export type TheoremStatus = "proved" | "wip" | "planned";
 
@@ -892,5 +893,6 @@ export const topics: TopicArea[] = [
 
 for (const topic of topics) {
   topic.theorems.push(...(recentTheorems[topic.id] ?? []));
+  topic.theorems.push(...(releaseTheorems[topic.id] ?? []));
 }
-topics.push(...recentTopics);
+topics.push(...recentTopics, ...releaseTopics);

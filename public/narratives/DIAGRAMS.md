@@ -1,6 +1,6 @@
 # Deep proof-narrative diagrams (Graphviz SVG)
 
-445 narratives with closure ≥ 11, rendered to scalable SVG.
+459 narratives with closure ≥ 11, rendered to scalable SVG.
 Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gold=theorem, blue=def, grey=lemma, purple=structure/class), dashed boxes group by source topic.
 
 | Closure | Kind | Narrative (SVG) | Source |
@@ -13,12 +13,16 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 246 | private theorem | [exists_reluApproxPhaseShiftedHierarchicalFineBoundaryCheckNet_exactDepth](Nonparametric/exists_reluApproxPhaseShiftedHierarchicalFineBoundaryCheckNet_exactDepth.svg) | `Statlib/Nonparametric/Approximation/ShallowReLUApproximationGeometry.lean:1019` |
 | 207 | private theorem | [reluApproxCoarseFineProgram_boundaryCheck_readout_of_unique](Nonparametric/reluApproxCoarseFineProgram_boundaryCheck_readout_of_unique.svg) | `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:7738` |
 | 204 | theorem | [off_tangent_residual_operator_bound](HighDim/off_tangent_residual_operator_bound.svg) | `Statlib/HighDim/MatrixCompletion/OffTangentSamplingBound.lean:33` |
+| 191 | theorem | [adaptive_dyadic_spline_gaussian_risk_rate](Nonparametric/adaptive_dyadic_spline_gaussian_risk_rate.svg) | `Statlib/Nonparametric/ModelSelection/AdaptiveSpline.lean:18` |
 | 188 | theorem | [Wigner.norm_tail_le_and_ae_tendsto_norm](RandomMatrix/Wigner.norm_tail_le_and_ae_tendsto_norm.svg) | `Statlib/RandomMatrix/Wigner/FurediKomlos.lean:6157` |
 | 181 | theorem | [Statlib.HighDim.GaussianApproximation.gaussianMax_kolmogorov_comparison](HighDim/Statlib.HighDim.GaussianApproximation.gaussianMax_kolmogorov_comparison.svg) | `Statlib/HighDim/GaussianApproximation/GaussianMaxComparison.lean:5328` |
 | 180 | theorem | [tangent_sampling_isometry](HighDim/tangent_sampling_isometry.svg) | `Statlib/HighDim/MatrixCompletion/TangentSamplingIsometry.lean:41` |
 | 170 | theorem | [ae_tendsto_topEigenvector_overlap_sq](RandomMatrix/ae_tendsto_topEigenvector_overlap_sq__L7206.svg) | `Statlib/RandomMatrix/SampleCovariance/Spiked.lean:7206` |
-| 159 | private theorem | [airy_fredholm_cdf_and_probability_measure](RandomMatrix/airy_fredholm_cdf_and_probability_measure.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:14987` |
-| 145 | private theorem | [gue_largest_eigenvalue_tracy_widom_limit_full](RandomMatrix/gue_largest_eigenvalue_tracy_widom_limit_full.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15306` |
+| 167 | theorem | [gue_spectral_norm_tracy_widom_calibration](RandomMatrix/gue_spectral_norm_tracy_widom_calibration.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:20546` |
+| 159 | private theorem | [airy_fredholm_cdf_and_probability_measure](RandomMatrix/airy_fredholm_cdf_and_probability_measure.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:14992` |
+| 145 | private theorem | [gue_largest_eigenvalue_tracy_widom_limit_full](RandomMatrix/gue_largest_eigenvalue_tracy_widom_limit_full.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15311` |
+| 142 | theorem | [rkhs_square_loss_approx_erm_polynomial_rate](Nonparametric/rkhs_square_loss_approx_erm_polynomial_rate.svg) | `Statlib/Nonparametric/Learning/RKHSPolynomialRate.lean:15` |
+| 141 | theorem | [gue_tracy_widom_right_tail_and_positive_moments](RandomMatrix/gue_tracy_widom_right_tail_and_positive_moments.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:20836` |
 | 131 | theorem | [doDAGJoint_globalMarkov](Causal/doDAGJoint_globalMarkov.svg) | `Statlib/Causal/SCM/InterventionalSoundness.lean:133` |
 | 131 | theorem | [wedin_sin_theta](HighDim/wedin_sin_theta.svg) | `Statlib/HighDim/MatrixAnalysis/WedinSinTheta.lean:3225` |
 | 131 | private theorem | [eigenvalue_density_correlation_and_gap](RandomMatrix/eigenvalue_density_correlation_and_gap.svg) | `Statlib/RandomMatrix/GaussianEdge/GUE.lean:14240` |
@@ -82,6 +86,7 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 58 | theorem | [frobenius_norm_sq_subgaussian_concentration](HighDim/frobenius_norm_sq_subgaussian_concentration.svg) | `Statlib/HighDim/Concentration/FrobeniusNormSqConcentration.lean:21` |
 | 57 | theorem | [exists_reluNetworkClass_holderSmooth_axisAligned_tent_partition_approximation_on_domain_bound](Nonparametric/exists_reluNetworkClass_holderSmooth_axisAligned_tent_partition_approximation_on_domain_bound.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:9009` |
 | 57 | theorem | [holderSmoothBall_unitCube_LW2_rate_from_scalar_budget_and_geometry](Nonparametric/holderSmoothBall_unitCube_LW2_rate_from_scalar_budget_and_geometry.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:27268` |
+| 57 | theorem | [compact_positive_tikhonov_source_condition_bound](StatFoundation/compact_positive_tikhonov_source_condition_bound.svg) | `Statlib/StatFoundation/BasicAnalysis/SpectralSourceCondition.lean:12` |
 | 56 | theorem | [zeroDiag_centered_quadratic_form_tail_high_of_decoupling_norm_bernstein_absorb](HighDim/zeroDiag_centered_quadratic_form_tail_high_of_decoupling_norm_bernstein_absorb.svg) | `Statlib/HighDim/Concentration/HansonWright.lean:3304` |
 | 56 | theorem | [hanson_wright_of_const_decoupling_norm_bernstein_absorb_of_exponents](HighDim/hanson_wright_of_const_decoupling_norm_bernstein_absorb_of_exponents.svg) | `Statlib/HighDim/Concentration/HansonWright.lean:4612` |
 | 56 | theorem | [tendstoInDistribution_debiasedLasso_scaledCenteredCoordinate_of_iid_scoreSum_and_l1_rowApprox_real](HighDim/tendstoInDistribution_debiasedLasso_scaledCenteredCoordinate_of_iid_scoreSum_and_l1_rowApprox_real.svg) | `Statlib/HighDim/Regression/DebiasingLasso.lean:804` |
@@ -103,12 +108,11 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 54 | private theorem | [reluApproxTaylorMachineMacroRecursionFrom_exact](Nonparametric/reluApproxTaylorMachineMacroRecursionFrom_exact.svg) | `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:2759` |
 | 52 | theorem | [isFiniteMeasure_doDAGJoint](Causal/isFiniteMeasure_doDAGJoint.svg) | `Statlib/Causal/SCM/InterventionalSoundness.lean:154` |
 | 51 | theorem | [rkhs_norm_eq_spectral_tsum](Nonparametric/rkhs_norm_eq_spectral_tsum.svg) | `Statlib/Nonparametric/Spectral/Embedding.lean:3622` |
-| 51 | theorem | [ae_strictAnti_eigenvalues](RandomMatrix/ae_strictAnti_eigenvalues.svg) | `Statlib/RandomMatrix/GaussianEdge/GUE.lean:14360` |
 | 50 | theorem | [subgaussian_design_uniformRE](HighDim/subgaussian_design_uniformRE.svg) | `Statlib/HighDim/Regression/SubgaussianDesign.lean:89` |
 | 49 | private theorem | [tensor_product_positive_degree_bspline_holder_smooth_approximation_bound_of_projection_error](Nonparametric/tensor_product_positive_degree_bspline_holder_smooth_approximation_bound_of_projection_error.svg) | `Statlib/Nonparametric/Approximation/Spline.lean:1395` |
+| 49 | private theorem | [hermite_airy_turning_point_foundation](RandomMatrix/hermite_airy_turning_point_foundation.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:10678` |
 | 48 | theorem | [rkhsBall_uniform_deviation_dudley_le_of_separable](Nonparametric/rkhsBall_uniform_deviation_dudley_le_of_separable.svg) | `Statlib/Nonparametric/Approximation/RKHSSeparable.lean:13` |
 | 48 | theorem | [haar_wavelet_zero_order_uniform_sieve_holder_approximation_rate_of_projection_error](Nonparametric/haar_wavelet_zero_order_uniform_sieve_holder_approximation_rate_of_projection_error.svg) | `Statlib/Nonparametric/Approximation/Wavelet.lean:792` |
-| 48 | private theorem | [hermite_airy_turning_point_foundation](RandomMatrix/hermite_airy_turning_point_foundation.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:10673` |
 | 48 | theorem | [wigner_empirical_moment_converges](RandomMatrix/wigner_empirical_moment_converges.svg) | `Statlib/RandomMatrix/Wigner.lean:12068` |
 | 47 | private theorem | [tensor_product_linear_bspline_holder_smooth_approximation_bound_of_projection_error](Nonparametric/tensor_product_linear_bspline_holder_smooth_approximation_bound_of_projection_error.svg) | `Statlib/Nonparametric/Approximation/Spline.lean:1330` |
 | 47 | private noncomputable instance | [covarianceDefectProfileWordsFintype](RandomMatrix/covarianceDefectProfileWordsFintype.svg) | `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:14853` |
@@ -147,10 +151,12 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 38 | lemma | [decoupledOffDiagQuadForm_prod_tail_le_markov_plus_good_ofReal](HighDim/decoupledOffDiagQuadForm_prod_tail_le_markov_plus_good_ofReal.svg) | `Statlib/HighDim/Concentration/HansonWright.lean:1086` |
 | 38 | theorem | [lrt_statistic_asymptotic_chisq1](HypothesisTesting/lrt_statistic_asymptotic_chisq1.svg) | `Statlib/HypothesisTesting/Asymptotic/ChiSquareAsymptotics.lean:1052` |
 | 38 | theorem | [dyadic_wavelet_high_order_holder_smooth_uniform_sieve_approximation_rate_of_projection_certificate](Nonparametric/dyadic_wavelet_high_order_holder_smooth_uniform_sieve_approximation_rate_of_projection_certificate.svg) | `Statlib/Nonparametric/Approximation/Wavelet.lean:593` |
+| 38 | theorem | [unit_cube_holder_density_minimax_rate](Nonparametric/unit_cube_holder_density_minimax_rate.svg) | `Statlib/Nonparametric/Minimax/HolderDensityMinimax.lean:19` |
 | 37 | theorem | [obs_collider_CI](Causal/obs_collider_CI.svg) | `Statlib/Causal/SCM/ObservationalCollider.lean:1071` |
 | 36 | theorem | [rank_constrained_denoising_frobenius_bound](HighDim/rank_constrained_denoising_frobenius_bound.svg) | `Statlib/HighDim/MatrixRecovery/RankConstrainedDenoising.lean:2198` |
 | 36 | theorem | [t_statistic_asymptotic_normal](HypothesisTesting/t_statistic_asymptotic_normal.svg) | `Statlib/HypothesisTesting/Asymptotic/TTestAsymptotic.lean:45` |
 | 36 | theorem | [exists_fullyConnectedReLUNet_holderSmooth_local_approx_on_centered_box](Nonparametric/exists_fullyConnectedReLUNet_holderSmooth_local_approx_on_centered_box.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:6448` |
+| 35 | theorem | [unit_cube_holder_regression_minimax_rate](Nonparametric/unit_cube_holder_regression_minimax_rate.svg) | `Statlib/Nonparametric/Minimax/HolderRegressionMinimax.lean:26` |
 | 34 | theorem | [wald_statistic_asymptotic_chisq1](HypothesisTesting/wald_statistic_asymptotic_chisq1.svg) | `Statlib/HypothesisTesting/Asymptotic/ChiSquareAsymptotics.lean:548` |
 | 34 | private theorem | [tensor_product_spline_sieve_holder_smooth_approximation_exact_basis_count_of_projection_certificate](Nonparametric/tensor_product_spline_sieve_holder_smooth_approximation_exact_basis_count_of_projection_certificate.svg) | `Statlib/Nonparametric/Approximation/Spline.lean:1130` |
 | 34 | private theorem | [wavelet_sieve_holder_smooth_approximation_exact_basis_count_of_projection_certificate](Nonparametric/wavelet_sieve_holder_smooth_approximation_exact_basis_count_of_projection_certificate.svg) | `Statlib/Nonparametric/Approximation/Wavelet.lean:278` |
@@ -159,6 +165,7 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 33 | theorem | [subgaussian_l1_shell_centered_quadratic_deviation_tail_named_event_from_coordinate_rate](HighDim/subgaussian_l1_shell_centered_quadratic_deviation_tail_named_event_from_coordinate_rate.svg) | `Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess/RadiusFluctuation.lean:4866` |
 | 33 | private theorem | [reluApprox_flatFineGrid_hstate_from_per_block_evaluator_exists_and_component_rates](Nonparametric/reluApprox_flatFineGrid_hstate_from_per_block_evaluator_exists_and_component_rates.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:31646` |
 | 33 | theorem | [unitCubeBSplineTensorDual_exists_sub_reproduction_degreeSucc_localStability](Nonparametric/unitCubeBSplineTensorDual_exists_sub_reproduction_degreeSucc_localStability.svg) | `Statlib/Nonparametric/Approximation/SplineFacts.lean:6263` |
+| 33 | private theorem | [hermite_airy_kernel_convergence](RandomMatrix/hermite_airy_kernel_convergence.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:12005` |
 | 33 | theorem | [localizedEllipsoid_finite_cover_le_l2](StatFoundation/localizedEllipsoid_finite_cover_le_l2.svg) | `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:1131` |
 | 33 | theorem | [linear_combination_clt_to_finiteLinearCombination](StatFoundation/linear_combination_clt_to_finiteLinearCombination.svg) | `Statlib/StatFoundation/Convergence/CentralLimitTheorem/FiniteLinearCombination.lean:26` |
 | 33 | theorem | [gaussLocDensity_score_clt](StatFoundation/gaussLocDensity_score_clt.svg) | `Statlib/StatFoundation/Statistics/Asymptotic/ScoreCLT.lean:160` |
@@ -182,15 +189,13 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 31 | theorem | [tendsto_covarianceBilin_map_toLp_apply_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real](StatFoundation/tendsto_covarianceBilin_map_toLp_apply_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2960` |
 | 30 | lemma | [decoupledOffDiagQuadForm_prod_tail_le_lintegral_spectral](HighDim/decoupledOffDiagQuadForm_prod_tail_le_lintegral_spectral.svg) | `Statlib/HighDim/Concentration/HansonWright.lean:888` |
 | 30 | private theorem | [reluApproxSelectedDifferenceReadMatrix_exact](Nonparametric/reluApproxSelectedDifferenceReadMatrix_exact.svg) | `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:4190` |
-| 30 | private theorem | [hermite_airy_kernel_convergence](RandomMatrix/hermite_airy_kernel_convergence.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:12000` |
-| 30 | private theorem | [airy_fredholm_series_and_gue_gap_limit](RandomMatrix/airy_fredholm_series_and_gue_gap_limit.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:12766` |
+| 30 | private theorem | [airy_fredholm_series_and_gue_gap_limit](RandomMatrix/airy_fredholm_series_and_gue_gap_limit.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:12771` |
 | 30 | theorem | [compactSelfAdjoint_tsum_expansion](StatFoundation/compactSelfAdjoint_tsum_expansion.svg) | `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1250` |
 | 30 | theorem | [tendsto_inner_covariance_matrix_toEuclideanCLM_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real](StatFoundation/tendsto_inner_covariance_matrix_toEuclideanCLM_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2908` |
 | 30 | theorem | [mestimator_asymptotic_normal_of_linearization](StatFoundation/mestimator_asymptotic_normal_of_linearization.svg) | `Statlib/StatFoundation/Statistics/Estimation/AsymptoticLinear.lean:197` |
 | 29 | theorem | [signed_rank_statistic_asymptotic_normal](HypothesisTesting/signed_rank_statistic_asymptotic_normal.svg) | `Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1819` |
 | 29 | theorem | [exists_fullyConnectedReLUNet_finite_quadratic_polynomial_approx_on_box](Nonparametric/exists_fullyConnectedReLUNet_finite_quadratic_polynomial_approx_on_box.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:1381` |
 | 29 | private theorem | [exists_reluApproxBoxGateScanNet_eq_payload_of_unique](Nonparametric/exists_reluApproxBoxGateScanNet_eq_payload_of_unique.svg) | `Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:2489` |
-| 29 | theorem | [unit_cube_haar_histogram_holder_rate_le](Nonparametric/unit_cube_haar_histogram_holder_rate_le.svg) | `Statlib/Nonparametric/SeriesEstimation/HaarRate.lean:14` |
 | 29 | private theorem | [DyckGaps.closed_before_return](RandomMatrix/DyckGaps.closed_before_return__L11680.svg) | `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:11680` |
 | 29 | private theorem | [DyckGaps.closed_before_return](RandomMatrix/DyckGaps.closed_before_return__L1869.svg) | `Statlib/RandomMatrix/Wigner/FurediKomlos.lean:1869` |
 | 29 | theorem | [tendsto_norm_covariance_matrix_toEuclideanCLM_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real](StatFoundation/tendsto_norm_covariance_matrix_toEuclideanCLM_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2887` |
@@ -202,6 +207,8 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 27 | theorem | [subgaussian_rip_tail_anisotropic](HighDim/subgaussian_rip_tail_anisotropic.svg) | `Statlib/HighDim/Geometry/SubGaussianRIPTailAnisotropic.lean:381` |
 | 27 | theorem | [sign_test_asymptotic_normal](HypothesisTesting/sign_test_asymptotic_normal.svg) | `Statlib/HypothesisTesting/Nonparametric/SignTest.lean:554` |
 | 27 | theorem | [exists_fullyConnectedReLUNet_quadratic_two_term_approx_on_box](Nonparametric/exists_fullyConnectedReLUNet_quadratic_two_term_approx_on_box.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:1217` |
+| 27 | theorem | [gaussian_krr_source_capacity_risk_rate](Nonparametric/gaussian_krr_source_capacity_risk_rate.svg) | `Statlib/Nonparametric/KernelRegression/KRRSourceRate.lean:14` |
+| 27 | private theorem | [gue_two_edge_tracy_widom_uniform_limit_full](RandomMatrix/gue_two_edge_tracy_widom_uniform_limit_full.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15744` |
 | 27 | private theorem | [DyckInterval.return_target_eq](RandomMatrix/DyckInterval.return_target_eq__L11542.svg) | `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:11542` |
 | 27 | private noncomputable instance | [rawDefectProfileWalkFintype](RandomMatrix/rawDefectProfileWalkFintype.svg) | `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:13869` |
 | 27 | private theorem | [DyckInterval.return_target_eq](RandomMatrix/DyckInterval.return_target_eq__L1731.svg) | `Statlib/RandomMatrix/Wigner/FurediKomlos.lean:1731` |
@@ -223,6 +230,7 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 26 | theorem | [tendsto_covarianceBilin_map_toLp_basisFun_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real](StatFoundation/tendsto_covarianceBilin_map_toLp_basisFun_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2934` |
 | 25 | theorem | [exists_fullyConnectedReLUNet_product_of_depth_one_approximants_on_box](Nonparametric/exists_fullyConnectedReLUNet_product_of_depth_one_approximants_on_box.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:1478` |
 | 25 | private theorem | [reluApproxFloorAffineRecursionFrom_eq_digit_of_bounded_baseTail](Nonparametric/reluApproxFloorAffineRecursionFrom_eq_digit_of_bounded_baseTail.svg) | `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:1372` |
+| 25 | theorem | [rkhs_covariance_regularized_whitening_moments](Nonparametric/rkhs_covariance_regularized_whitening_moments.svg) | `Statlib/Nonparametric/Spectral/RegularizedCovariance.lean:15` |
 | 25 | theorem | [overlap_sq_mem_Icc_secants](RandomMatrix/overlap_sq_mem_Icc_secants.svg) | `Statlib/RandomMatrix/SampleCovariance/Spiked.lean:7396` |
 | 25 | theorem | [tendsto_cross_covariance_matrix_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real](StatFoundation/tendsto_cross_covariance_matrix_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2593` |
 | 25 | theorem | [tendsto_inner_secondMoment_matrix_toEuclideanCLM_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real](StatFoundation/tendsto_inner_secondMoment_matrix_toEuclideanCLM_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2700` |
@@ -247,11 +255,11 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 23 | theorem | [holderSmoothBall_unitCube_recursiveTaylorSum_error_rate](Nonparametric/holderSmoothBall_unitCube_recursiveTaylorSum_error_rate.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:34245` |
 | 23 | theorem | [unitCubePositiveDegreeExtendedBSplineSystem_support_radius_degree_plus_two_div](Nonparametric/unitCubePositiveDegreeExtendedBSplineSystem_support_radius_degree_plus_two_div.svg) | `Statlib/Nonparametric/Approximation/SplineFacts.lean:2164` |
 | 23 | theorem | [kernelIntegral_trace_eq_integral_diagonal](Nonparametric/kernelIntegral_trace_eq_integral_diagonal.svg) | `Statlib/Nonparametric/Spectral/Embedding.lean:5208` |
-| 23 | theorem | [spectralDamping_bias_identity](StatFoundation/spectralDamping_bias_identity.svg) | `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2249` |
 | 22 | theorem | [svSoftThreshold_frobenius_non_expansive](HighDim/svSoftThreshold_frobenius_non_expansive.svg) | `Statlib/HighDim/MatrixAnalysis/SvSoftThreshold.lean:886` |
 | 22 | private theorem | [reluApprox_serial_stateBlock_hstate_from_block_errors](Nonparametric/reluApprox_serial_stateBlock_hstate_from_block_errors.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:30605` |
 | 22 | private theorem | [reluApprox_twoScale_hstate_from_coarse_block_witnesses](Nonparametric/reluApprox_twoScale_hstate_from_coarse_block_witnesses.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:31471` |
 | 22 | lemma | [mercer_kernel_expansion_feature](Nonparametric/mercer_kernel_expansion_feature.svg) | `Statlib/Nonparametric/Spectral/Embedding.lean:5191` |
+| 22 | theorem | [mercer_kernel_expansion_uniform](Nonparametric/mercer_kernel_expansion_uniform.svg) | `Statlib/Nonparametric/Spectral/MercerUniform.lean:13` |
 | 22 | theorem | [tendsto_norm_sub_secondMoment_matrix_toEuclideanCLM_zero_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real](StatFoundation/tendsto_norm_sub_secondMoment_matrix_toEuclideanCLM_zero_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2657` |
 | 22 | theorem | [tendsto_covarianceOperator_map_toLp_basisFun_inner_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real](StatFoundation/tendsto_covarianceOperator_map_toLp_basisFun_inner_of_forall_inProbabilityConvergence_of_isUniformIntegrableInLp_two_real.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2724` |
 | 21 | theorem | [chain_rule2_pointwise](Causal/chain_rule2_pointwise.svg) | `Statlib/Causal/SCM/DoConditionalLaws.lean:216` |
@@ -294,6 +302,8 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 18 | theorem | [holderSmoothBall_unitCube_epsilon_rate_from_M_rate](Nonparametric/holderSmoothBall_unitCube_epsilon_rate_from_M_rate.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:14000` |
 | 18 | private theorem | [exists_reluApproxPhaseShiftedCoarseFineCells_safe](Nonparametric/exists_reluApproxPhaseShiftedCoarseFineCells_safe.svg) | `Statlib/Nonparametric/Approximation/ShallowReLUApproximationGeometry.lean:708` |
 | 18 | private theorem | [tensor_product_extended_bspline_holder_smooth_projection_rate_of_projection_error](Nonparametric/tensor_product_extended_bspline_holder_smooth_projection_rate_of_projection_error.svg) | `Statlib/Nonparametric/Approximation/Spline.lean:1474` |
+| 18 | theorem | [hilbert_mean_empirical_bernstein_confidence_ball](Nonparametric/hilbert_mean_empirical_bernstein_confidence_ball.svg) | `Statlib/Nonparametric/FunctionalData/HilbertEmpiricalBernstein.lean:15` |
+| 18 | theorem | [gue_tracy_widom_critical_value_calibration](RandomMatrix/gue_tracy_widom_critical_value_calibration.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15847` |
 | 18 | lemma | [spectralEllipsoid_logEntropy_le_of_tail](StatFoundation/spectralEllipsoid_logEntropy_le_of_tail.svg) | `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:492` |
 | 18 | theorem | [tendsto_norm_integral_sub_zero_of_inProbabilityConvergence_of_isUniformIntegrable](StatFoundation/tendsto_norm_integral_sub_zero_of_inProbabilityConvergence_of_isUniformIntegrable.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:84` |
 | 18 | theorem | [tendsto_integral_continuousLinearMap_of_inProbabilityConvergence_of_isUniformIntegrable](StatFoundation/tendsto_integral_continuousLinearMap_of_inProbabilityConvergence_of_isUniformIntegrable.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:170` |
@@ -312,6 +322,7 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 17 | private theorem | [reluApproxBoxScanLoadUpdate_exact](Nonparametric/reluApproxBoxScanLoadUpdate_exact.svg) | `Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:2806` |
 | 17 | private theorem | [reluApproxMacroRecursionFrom_withPersistentSuffix](Nonparametric/reluApproxMacroRecursionFrom_withPersistentSuffix.svg) | `Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:7182` |
 | 17 | private theorem | [tensor_product_linear_bspline_holder_projection_rate_of_local_partition](Nonparametric/tensor_product_linear_bspline_holder_projection_rate_of_local_partition.svg) | `Statlib/Nonparametric/Approximation/Spline.lean:1286` |
+| 17 | theorem | [empirical_localized_rademacher_le_gram_spectrum](Nonparametric/empirical_localized_rademacher_le_gram_spectrum.svg) | `Statlib/Nonparametric/Spectral/EmpiricalLocalizedRademacher.lean:14` |
 | 17 | theorem | [tendsto_integral_of_inProbabilityConvergence_of_isUniformIntegrableInLp_two](StatFoundation/tendsto_integral_of_inProbabilityConvergence_of_isUniformIntegrableInLp_two.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2483` |
 | 17 | theorem | [standardReal_ou_mehler_basic](StatFoundation/standardReal_ou_mehler_basic.svg) | `Statlib/StatFoundation/RandomVariable/Gaussian/LogSobolev.lean:2089` |
 | 16 | lemma | [l1_shell_bad_event_subset_large_coordinate_centered_event_of_subgaussian_covariance](HighDim/l1_shell_bad_event_subset_large_coordinate_centered_event_of_subgaussian_covariance.svg) | `Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:3312` |
@@ -321,6 +332,7 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 16 | theorem | [holderSmoothBall_unitCube_LM2_rate_from_M_rate](Nonparametric/holderSmoothBall_unitCube_LM2_rate_from_M_rate.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:20319` |
 | 16 | theorem | [holderSmoothBall_unitCube_fixed_width_M_rate_from_exact_grid](Nonparametric/holderSmoothBall_unitCube_fixed_width_M_rate_from_exact_grid.svg) | `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:20486` |
 | 16 | theorem | [unitCubePositiveDegreeExtendedBSplineBasis_continuous](Nonparametric/unitCubePositiveDegreeExtendedBSplineBasis_continuous.svg) | `Statlib/Nonparametric/Approximation/SplineFacts.lean:2139` |
+| 16 | theorem | [bounded_random_design_ridge_population_risk](Nonparametric/bounded_random_design_ridge_population_risk.svg) | `Statlib/Nonparametric/FunctionalData/RandomDesignRidge.lean:15` |
 | 16 | theorem | [kernel_regression_risk_integrability_of_centered_sum_bias_and_design_l2](Nonparametric/kernel_regression_risk_integrability_of_centered_sum_bias_and_design_l2.svg) | `Statlib/Nonparametric/KernelRegression/KernelRate.lean:1049` |
 | 16 | private theorem | [kernelDet_mass_and_explicit_formula](RandomMatrix/kernelDet_mass_and_explicit_formula.svg) | `Statlib/RandomMatrix/GaussianEdge/GUE.lean:13926` |
 | 16 | theorem | [tendsto_integral_of_inProbabilityConvergence_of_isUniformIntegrable](StatFoundation/tendsto_integral_of_inProbabilityConvergence_of_isUniformIntegrable.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:68` |
@@ -333,6 +345,7 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 15 | theorem | [dseparated_symm](Causal/dseparated_symm.svg) | `Statlib/Causal/SCM/Theorems.lean:1506` |
 | 15 | theorem | [orthonormal_series_projection_ise_eq_sieveApproximationError](Nonparametric/orthonormal_series_projection_ise_eq_sieveApproximationError.svg) | `Statlib/Nonparametric/Approximation/OrthogonalSieve.lean:14` |
 | 15 | theorem | [kernel_density_l1_error_concentration](Nonparametric/kernel_density_l1_error_concentration.svg) | `Statlib/Nonparametric/DensityEstimation/Kernel.lean:2185` |
+| 15 | theorem | [universal_kernel_mmd_strong_consistency](Nonparametric/universal_kernel_mmd_strong_consistency.svg) | `Statlib/Nonparametric/Testing/UniversalMMD.lean:17` |
 | 15 | private theorem | [hermiteFunction_orthonormal_and_kernel_identities](RandomMatrix/hermiteFunction_orthonormal_and_kernel_identities.svg) | `Statlib/RandomMatrix/GaussianEdge/HermiteKernel.lean:1018` |
 | 15 | private noncomputable instance | [nonloopBadProfileFintype](RandomMatrix/nonloopBadProfileFintype.svg) | `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:13765` |
 | 15 | theorem | [integral_div_sub_mpMeasure](RandomMatrix/integral_div_sub_mpMeasure.svg) | `Statlib/RandomMatrix/SampleCovariance/Spiked.lean:5907` |
@@ -359,8 +372,8 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 14 | theorem | [reluNetworkClass_classApproximationError_le_of_exists_pointwise](Nonparametric/reluNetworkClass_classApproximationError_le_of_exists_pointwise.svg) | `Statlib/Nonparametric/Approximation/NeuralNetwork.lean:72` |
 | 14 | private theorem | [reluApproxSignedMacroRecursionNet_parameterCount](Nonparametric/reluApproxSignedMacroRecursionNet_parameterCount.svg) | `Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:1758` |
 | 14 | private theorem | [reluApproxBoxScanAccFeatures_exact](Nonparametric/reluApproxBoxScanAccFeatures_exact.svg) | `Statlib/Nonparametric/Approximation/ReLUNetworkConstruction.lean:2885` |
-| 14 | private theorem | [airy_integral_representation_smoothness_and_asymptotics](RandomMatrix/airy_integral_representation_smoothness_and_asymptotics.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2020` |
-| 14 | private theorem | [airy_kernel_foundation](RandomMatrix/airy_kernel_foundation.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3058` |
+| 14 | private theorem | [airy_integral_representation_smoothness_and_asymptotics](RandomMatrix/airy_integral_representation_smoothness_and_asymptotics.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2025` |
+| 14 | private theorem | [airy_kernel_foundation](RandomMatrix/airy_kernel_foundation.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3063` |
 | 14 | private theorem | [DyckGaps.matched_return_target_eq](RandomMatrix/DyckGaps.matched_return_target_eq__L11583.svg) | `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:11583` |
 | 14 | private theorem | [DyckGaps.matched_return_target_eq](RandomMatrix/DyckGaps.matched_return_target_eq__L1772.svg) | `Statlib/RandomMatrix/Wigner/FurediKomlos.lean:1772` |
 | 14 | theorem | [inProbabilityConvergence_iff_isLittleOInProbability_sub](StatFoundation/inProbabilityConvergence_iff_isLittleOInProbability_sub.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean:327` |
@@ -386,7 +399,7 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 13 | theorem | [exists_uniform_sieve_approximation_error_bound_of_pointwise_series_approximation](Nonparametric/exists_uniform_sieve_approximation_error_bound_of_pointwise_series_approximation.svg) | `Statlib/Nonparametric/Approximation/Sieve.lean:360` |
 | 13 | theorem | [tensorProductPositiveDegreeBSplineBasis_nonneg](Nonparametric/tensorProductPositiveDegreeBSplineBasis_nonneg.svg) | `Statlib/Nonparametric/Approximation/SplineFacts.lean:1997` |
 | 13 | lemma | [rkhsCovarianceSingularVector_ne_zero](Nonparametric/rkhsCovarianceSingularVector_ne_zero.svg) | `Statlib/Nonparametric/Spectral/Embedding.lean:3167` |
-| 13 | theorem | [gue_largest_eigenvalue_tracy_widom_limit](RandomMatrix/gue_largest_eigenvalue_tracy_widom_limit.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15420` |
+| 13 | theorem | [laguerre_kernel_foundation](RandomMatrix/laguerre_kernel_foundation.svg) | `Statlib/RandomMatrix/ComplexWishart/LaguerreKernel.lean:1232` |
 | 13 | private noncomputable instance | [badProfileWalkFintype](RandomMatrix/badProfileWalkFintype.svg) | `Statlib/RandomMatrix/SampleCovariance/BaiYin.lean:13038` |
 | 13 | theorem | [_root_.ProbabilityTheory.integral_norm_sq_quadraticForm_sub_trace_le](RandomMatrix/_root_.ProbabilityTheory.integral_norm_sq_quadraticForm_sub_trace_le.svg) | `Statlib/RandomMatrix/SampleCovariance/MarchenkoPastur.lean:1445` |
 | 13 | theorem | [compactPositive_spectralAxis_sorted](StatFoundation/compactPositive_spectralAxis_sorted.svg) | `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1583` |
@@ -417,7 +430,6 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 12 | theorem | [kernel_centered_mse_bound_of_uniform_design_interior_bounded](Nonparametric/kernel_centered_mse_bound_of_uniform_design_interior_bounded.svg) | `Statlib/Nonparametric/KernelRegression/KernelRate.lean:1235` |
 | 12 | theorem | [kernel_regression_bias_ise_bound](Nonparametric/kernel_regression_bias_ise_bound.svg) | `Statlib/Nonparametric/KernelRegression/KernelRate.lean:1434` |
 | 12 | structure | [KernelRegressionUniformInteriorWellposednessAssumptions](Nonparametric/KernelRegressionUniformInteriorWellposednessAssumptions.svg) | `Statlib/Nonparametric/Vocabulary/KernelRegression.lean:247` |
-| 12 | theorem | [spectralRegularizedSolution_normalEquation](StatFoundation/spectralRegularizedSolution_normalEquation.svg) | `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2149` |
 | 12 | theorem | [tendsto_covariance_matrix_of_forall_inLpConvergence_two_real](StatFoundation/tendsto_covariance_matrix_of_forall_inLpConvergence_two_real.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2303` |
 | 12 | theorem | [tendstoInDistribution_sub_of_isBigOInProbability_tendsto_zero_right](StatFoundation/tendstoInDistribution_sub_of_isBigOInProbability_tendsto_zero_right.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/StochasticOrder/ConvergenceBridges.lean:655` |
 | 12 | theorem | [leCam_third_lemma_map_gaussian](StatFoundation/leCam_third_lemma_map_gaussian.svg) | `Statlib/StatFoundation/Statistics/Asymptotic/Power.lean:50` |
@@ -440,6 +452,7 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 11 | lemma | [rkhsEmbedding_injective_of_continuous_representer](Nonparametric/rkhsEmbedding_injective_of_continuous_representer.svg) | `Statlib/Nonparametric/Spectral/Embedding.lean:4994` |
 | 11 | noncomputable def | [realize](Nonparametric/realize.svg) | `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:192` |
 | 11 | theorem | [map_eigenvalues_eq_withDensity](RandomMatrix/map_eigenvalues_eq_withDensity.svg) | `Statlib/RandomMatrix/GaussianEdge/GUE.lean:14333` |
+| 11 | private theorem | [gue_mixed_edge_hermite_kernel_formula_and_limit](RandomMatrix/gue_mixed_edge_hermite_kernel_formula_and_limit.svg) | `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:17203` |
 | 11 | theorem | [norm_stieltjesTransform_rankOne_sub_rankOne_le](RandomMatrix/norm_stieltjesTransform_rankOne_sub_rankOne_le.svg) | `Statlib/RandomMatrix/SampleCovariance/MarchenkoPasturConvergence.lean:1752` |
 | 11 | theorem | [semicircleMeasure_moment_catalan](RandomMatrix/semicircleMeasure_moment_catalan.svg) | `Statlib/RandomMatrix/SemicircleMoments.lean:1066` |
 | 11 | theorem | [tendsto_norm_secondMoment_matrix_toEuclideanCLM_of_forall_inLpConvergence_two_real](StatFoundation/tendsto_norm_secondMoment_matrix_toEuclideanCLM_of_forall_inLpConvergence_two_real.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/IntegralConvergence.lean:2064` |
@@ -448,5 +461,6 @@ Open an SVG in a browser to zoom; node colour = declaration kind (red=axiom, gol
 | 11 | theorem | [isTightMeasureSet_range_map_of_isBigOInProbability_rate_isBigO_one_finiteDimensional](StatFoundation/isTightMeasureSet_range_map_of_isBigOInProbability_rate_isBigO_one_finiteDimensional.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:452` |
 | 11 | theorem | [hasUniformlyAbsolutelyContinuousIntegral_of_inLpConvergence_one](StatFoundation/hasUniformlyAbsolutelyContinuousIntegral_of_inLpConvergence_one.svg) | `Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:192` |
 | 11 | theorem | [hmcKernel_invariant](StatFoundation/hmcKernel_invariant.svg) | `Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:815` |
+| 11 | theorem | [uncentered_covariance_and_score_bernstein](StatFoundation/uncentered_covariance_and_score_bernstein.svg) | `Statlib/StatFoundation/RandomVariable/HilbertValue/UncenteredCovarianceScore.lean:12` |
 | 11 | theorem | [subgaussian_prod_subexponential](StatFoundation/subgaussian_prod_subexponential.svg) | `Statlib/StatFoundation/RandomVariable/SubExponential/subgaussian_prod_subexponential.lean:27` |
 | 11 | theorem | [basu_indepFun](StatFoundation/basu_indepFun.svg) | `Statlib/StatFoundation/Statistics/Sufficiency/Basu.lean:50` |

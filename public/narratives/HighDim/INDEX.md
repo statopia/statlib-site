@@ -1,6 +1,6 @@
 # HighDim — proof narratives
 
-190 headline result(s).
+189 headline result(s).
 
 - [balanced_factor_gram_error_le](balanced_factor_gram_error_le.md) — theorem, 5 decl(s) · `Statlib/HighDim/MatrixAnalysis/LowRankFactorGeometry.lean:10`
 - [batch_union_freshness](batch_union_freshness.md) — theorem, 6 decl(s) · `Statlib/HighDim/MatrixCompletion/BatchUnionFreshness.lean:78`
@@ -38,7 +38,6 @@
 - [gaussian_quadratic_form_concentration](gaussian_quadratic_form_concentration.md) — theorem, 63 decl(s) · `Statlib/HighDim/Concentration/GaussianQuadraticForm.lean:14`
 - [gaussianMax_lowerTail_of_positiveCorrelation_sum](gaussianMax_lowerTail_of_positiveCorrelation_sum.md) — theorem, 298 decl(s) · `Statlib/HighDim/Concentration/GaussianMaxLowerTail.lean:408`
 - [golden_thompson](golden_thompson.md) — theorem, 41 decl(s) · `Statlib/HighDim/MatrixAnalysis/GoldenThompson.lean:1018`
-- [hadamard_inequality](hadamard_inequality.md) — theorem, 3 decl(s) · `Statlib/HighDim/MatrixAnalysis/Hadamard.lean:17`
 - [hanson_high_frobenius_pos](hanson_high_frobenius_pos.md) — lemma, 5 decl(s) · `Statlib/HighDim/Concentration/HansonWright.lean:1566`
 - [hanson_wright_of_const_decoupling_norm_bernstein_absorb_of_exponents](hanson_wright_of_const_decoupling_norm_bernstein_absorb_of_exponents.md) — theorem, 56 decl(s) · `Statlib/HighDim/Concentration/HansonWright.lean:4612`
 - [hanson_wright_tail_high_of_offdiag_tail](hanson_wright_tail_high_of_offdiag_tail.md) — theorem, 41 decl(s) · `Statlib/HighDim/Concentration/HansonWright.lean:4127`

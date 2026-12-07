@@ -6,11 +6,11 @@ Closure: 13 declarations across 5 files. Generated from `proof_graph.json` — n
 Reading order (foundations first, headline last):
 
         ★ `moment_tail_bound` — theorem · `Statlib/StatFoundation/Concentration/MomentType/moment_tail_bound.lean:8`
-        · `measure_le_ofReal_of_measureReal_le` — lemma · `Statlib/StatFoundation/BasicAnalysis/measure_le_ofReal_of_measureReal_le.lean:10`  _(also used by 6: offDiagCoeffVec_norm_sq_tail_le_frobenius, decoupledOffDiagQuadForm_prod_tail_le_lintegral_spectral, decoupledOffDiagQuadForm_prod_tail_le_lintegral_frobenius, …)_
+        · `measure_le_ofReal_of_measureReal_le` — lemma · `Statlib/StatFoundation/BasicAnalysis/measure_le_ofReal_of_measureReal_le.lean:10`  _(also used by 7: offDiagCoeffVec_norm_sq_tail_le_frobenius, decoupledOffDiagQuadForm_prod_tail_le_lintegral_spectral, decoupledOffDiagQuadForm_prod_tail_le_lintegral_frobenius, …)_
         ◆ `bennettH` — noncomputable def · `Statlib/StatFoundation/Concentration/ExponentialType/bennett_sum_meas_ge_le_exp.lean:7`
         ★ `bennett_sum_meas_ge_le_exp` — theorem · `Statlib/StatFoundation/Concentration/ExponentialType/bennett_sum_meas_ge_le_exp.lean:11`
       · `rosenthal_uniform_nonneg_moment` — private lemma · `Statlib/StatFoundation/Concentration/MomentType/rosenthal_inequality.lean:2590`
-          ◆ `rademacherSign` — def · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:50`  _(also used by 35: l1_linear_rademacher_complexity_bound, finite_l1_quadratic_rademacher_coord_bound, finite_l1_quadratic_rademacher_coord_energy_bound, …)_
+          ◆ `rademacherSign` — def · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:50`  _(also used by 39: l1_linear_rademacher_complexity_bound, finite_l1_quadratic_rademacher_coord_bound, finite_l1_quadratic_rademacher_coord_energy_bound, …)_
         ★ `rosenthal_parallel_symdiff_moment_bound` — private theorem · `Statlib/StatFoundation/Concentration/MomentType/rosenthal_inequality.lean:572`
         ★ `rosenthal_parallel_symmetrization` — private theorem · `Statlib/StatFoundation/Concentration/MomentType/rosenthal_inequality.lean:23`
         ★ `rosenthal_parallel_square_diff_bound` — private theorem · `Statlib/StatFoundation/Concentration/MomentType/rosenthal_inequality.lean:276`

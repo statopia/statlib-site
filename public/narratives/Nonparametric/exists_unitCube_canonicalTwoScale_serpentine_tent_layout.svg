@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L412" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:412" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L412" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:412" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M376.29,-268C376.29,-268 283.69,-268 283.69,-268 277.69,-268 271.69,-262 271.69,-256 271.69,-256 271.69,-244 271.69,-244 271.69,-238 277.69,-232 283.69,-232 283.69,-232 376.29,-232 376.29,-232 382.29,-232 388.29,-238 388.29,-244 388.29,-244 388.29,-256 388.29,-256 388.29,-262 382.29,-268 376.29,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="329.99" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">IsSerpentineGridOrder</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L52" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:52" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L52" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:52" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M300.51,-196C300.51,-196 253.47,-196 253.47,-196 247.47,-196 241.47,-190 241.47,-184 241.47,-184 241.47,-172 241.47,-172 241.47,-166 247.47,-160 253.47,-160 253.47,-160 300.51,-160 300.51,-160 306.51,-160 312.51,-166 312.51,-172 312.51,-172 312.51,-184 312.51,-184 312.51,-190 306.51,-196 300.51,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="276.99" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">unitCubeSet</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L15" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:15" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L15" xlink:title="def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:15" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M162.99,-52C162.99,-52 132.99,-52 132.99,-52 126.99,-52 120.99,-46 120.99,-40 120.99,-40 120.99,-28 120.99,-28 120.99,-22 126.99,-16 132.99,-16 132.99,-16 162.99,-16 162.99,-16 168.99,-16 174.99,-22 174.99,-28 174.99,-28 174.99,-40 174.99,-40 174.99,-46 168.99,-52 162.99,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="147.99" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">relu</text>
 </a>
@@ -45,7 +45,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L339" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:339" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L339" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:339" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M209.31,-124C209.31,-124 86.68,-124 86.68,-124 80.68,-124 74.68,-118 74.68,-112 74.68,-112 74.68,-100 74.68,-100 74.68,-94 80.68,-88 86.68,-88 86.68,-88 209.31,-88 209.31,-88 215.31,-88 221.31,-94 221.31,-100 221.31,-100 221.31,-112 221.31,-112 221.31,-118 215.31,-124 209.31,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="147.99" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">coordinateTentReLUFunction</text>
 </a>
@@ -60,7 +60,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L379" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:379" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L379" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:379" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M211.75,-196C211.75,-196 100.24,-196 100.24,-196 94.24,-196 88.24,-190 88.24,-184 88.24,-184 88.24,-172 88.24,-172 88.24,-166 94.24,-160 100.24,-160 100.24,-160 211.75,-160 211.75,-160 217.75,-160 223.75,-166 223.75,-172 223.75,-172 223.75,-184 223.75,-184 223.75,-190 217.75,-196 211.75,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="155.99" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">axisAlignedBoxTentWeight</text>
 </a>
@@ -75,7 +75,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L389" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:389" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L389" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:389" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M242.03,-268C242.03,-268 119.95,-268 119.95,-268 113.95,-268 107.95,-262 107.95,-256 107.95,-256 107.95,-244 107.95,-244 107.95,-238 113.95,-232 119.95,-232 119.95,-232 242.03,-232 242.03,-232 248.03,-232 254.03,-238 254.03,-244 254.03,-244 254.03,-256 254.03,-256 254.03,-262 248.03,-268 242.03,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="180.99" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">IsTwoScaleSerpentineLayout</text>
 </a>
@@ -102,7 +102,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L425" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:425" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L425" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:425" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M258.08,-340C258.08,-340 139.9,-340 139.9,-340 133.9,-340 127.9,-334 127.9,-328 127.9,-328 127.9,-316 127.9,-316 127.9,-310 133.9,-304 139.9,-304 139.9,-304 258.08,-304 258.08,-304 264.08,-304 270.08,-310 270.08,-316 270.08,-316 270.08,-328 270.08,-328 270.08,-334 264.08,-340 258.08,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="198.99" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">IsCanonicalTwoScaleLayout</text>
 </a>
@@ -123,7 +123,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Estimator.lean#L28" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Estimator.lean:28" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Estimator.lean#L28" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Estimator.lean:28" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M447.99,-124C447.99,-124 417.99,-124 417.99,-124 411.99,-124 405.99,-118 405.99,-112 405.99,-112 405.99,-100 405.99,-100 405.99,-94 411.99,-88 417.99,-88 417.99,-88 447.99,-88 447.99,-88 453.99,-88 459.99,-94 459.99,-100 459.99,-100 459.99,-112 459.99,-112 459.99,-118 453.99,-124 447.99,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="432.99" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">bias</text>
 </a>
@@ -132,7 +132,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L23" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L23" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M482.95,-196C482.95,-196 437.03,-196 437.03,-196 431.03,-196 425.03,-190 425.03,-184 425.03,-184 425.03,-172 425.03,-172 425.03,-166 431.03,-160 437.03,-160 437.03,-160 482.95,-160 482.95,-160 488.95,-160 494.95,-166 494.95,-172 494.95,-172 494.95,-184 494.95,-184 494.95,-190 488.95,-196 482.95,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="459.99" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">DenseLayer</text>
 </a>
@@ -147,7 +147,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L30" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L30" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M447.99,-268C447.99,-268 417.99,-268 417.99,-268 411.99,-268 405.99,-262 405.99,-256 405.99,-256 405.99,-244 405.99,-244 405.99,-238 411.99,-232 417.99,-232 417.99,-232 447.99,-232 447.99,-232 453.99,-232 459.99,-238 459.99,-244 459.99,-244 459.99,-256 459.99,-256 459.99,-262 453.99,-268 447.99,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="432.99" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">apply</text>
 </a>
@@ -168,7 +168,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean#L33245" xlink:title="theorem · Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:33245" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean#L33245" xlink:title="theorem · Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:33245" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M513.89,-340C513.89,-340 320.1,-340 320.1,-340 314.1,-340 308.1,-334 308.1,-328 308.1,-328 308.1,-316 308.1,-316 308.1,-310 314.1,-304 320.1,-304 320.1,-304 513.89,-304 513.89,-304 519.89,-304 525.89,-310 525.89,-316 525.89,-316 525.89,-328 525.89,-328 525.89,-334 519.89,-340 513.89,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="416.99" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">exists_reluApprox_serpentine_fineGrid_equiv</text>
 </a>
@@ -183,7 +183,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean#L34486" xlink:title="theorem · Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:34486" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean#L34486" xlink:title="theorem · Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:34486" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M321.8,-412C321.8,-412 60.18,-412 60.18,-412 54.18,-412 48.18,-406 48.18,-400 48.18,-400 48.18,-388 48.18,-388 48.18,-382 54.18,-376 60.18,-376 60.18,-376 321.8,-376 321.8,-376 327.8,-376 333.8,-382 333.8,-388 333.8,-388 333.8,-400 333.8,-400 333.8,-406 327.8,-412 321.8,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="190.99" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">exists_unitCube_canonicalTwoScale_serpentine_tent_layout</text>
 </a>

@@ -32,7 +32,7 @@ Reading order (foundations first, headline last):
   · `reluApproxParallelFloorDigitRecursionFrom` — private noncomputable def · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:2251`  _(also used by 2: reluApproxParallelFloorDigitRecursionFrom_withZeroWork, reluApproxParallelFloorDigitRecursionFrom_withPersistentWork)_
     ★ `reluApproxTaylorMachineDigitState_exact` — private theorem · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:2415`  _(also used by 1: reluApproxTaylorMachineDigitState_withFineRegisters_exact)_
   ★ `reluApproxTaylorMachineDigitRecursionFrom_exact` — private theorem · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:2583`
-    ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 220: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, mixedCenteredDifference_le_of_memCubeHolder_step_13, …)_
+    ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 238: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, mixedCenteredDifference_le_of_memCubeHolder_step_13, …)_
     ★ `reluApproxFiniteBaseTail_succ` — private theorem · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:1315`
     ★ `reluApproxTaylorTailRecursion_eq_finiteBaseTail` — private theorem · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:2630`
   ★ `reluApproxTaylorTailRecursion_base_eq_digit_add_tail` — private theorem · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:2670`  _(also used by 1: reluApproxTaylorTailRecursion_floor_exact)_

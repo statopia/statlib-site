@@ -9,7 +9,7 @@ Reading order (foundations first, headline last):
       ★ `tikhonov_risk_bound_functional_linear_regression_step_2` — private theorem · `Statlib/Nonparametric/FunctionalData/Tikhonov.lean:103`
     ★ `tikhonov_risk_bound_functional_linear_regression_step_3` — private theorem · `Statlib/Nonparametric/FunctionalData/Tikhonov.lean:160`
   ★ `tikhonov_risk_bound_functional_linear_regression_step_4` — private theorem · `Statlib/Nonparametric/FunctionalData/Tikhonov.lean:219`
-  ◆ `FunctionalData` — abbrev · `Statlib/Nonparametric/FunctionalData/Vocabulary.lean:15`  _(also used by 4: meanEstimator_pointwise_holder, leading_functional_pca_perturbation_bound, sampleNormalEquations, …)_
+  ◆ `FunctionalData` — abbrev · `Statlib/Nonparametric/FunctionalData/Vocabulary.lean:15`  _(also used by 6: hilbert_mean_empirical_bernstein_confidence_ball, meanEstimator_pointwise_holder, leading_functional_pca_perturbation_bound, …)_
 ★ `tikhonov_strong_minimality` — theorem · `Statlib/Nonparametric/FunctionalData/Tikhonov.lean:307` **← headline**
 
 ## Dependency diagram

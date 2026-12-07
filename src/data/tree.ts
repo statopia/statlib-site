@@ -1,4 +1,4 @@
-// GENERATED from statlib commit cc4b30c5d188334fe759f085c2b6e36b7c3d383e; excludes underscore-prefixed scratch directories.
+// GENERATED from statlib commit 11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9; excludes underscore-prefixed scratch directories.
 export interface TreeNode { name: string; dir?: boolean; children?: TreeNode[]; }
 
 export const libraryTree: TreeNode = {
@@ -1008,11 +1008,19 @@ export const libraryTree: TreeNode = {
           "dir": true,
           "children": [
             {
+              "name": "HilbertEmpiricalBernstein.lean",
+              "dir": false
+            },
+            {
               "name": "Mean.lean",
               "dir": false
             },
             {
               "name": "PCA.lean",
+              "dir": false
+            },
+            {
+              "name": "RandomDesignRidge.lean",
               "dir": false
             },
             {
@@ -1042,11 +1050,73 @@ export const libraryTree: TreeNode = {
               "dir": false
             },
             {
+              "name": "KRRPredictionRisk.lean",
+              "dir": false
+            },
+            {
+              "name": "KRRSourceRate.lean",
+              "dir": false
+            },
+            {
               "name": "LocalPolynomial.lean",
               "dir": false
             },
             {
               "name": "Representer.lean",
+              "dir": false
+            }
+          ]
+        },
+        {
+          "name": "Learning",
+          "dir": true,
+          "children": [
+            {
+              "name": "RKHSPolynomialRate.lean",
+              "dir": false
+            },
+            {
+              "name": "RKHSSquareLoss.lean",
+              "dir": false
+            }
+          ]
+        },
+        {
+          "name": "Minimax",
+          "dir": true,
+          "children": [
+            {
+              "name": "HolderDensityHypercube.lean",
+              "dir": false
+            },
+            {
+              "name": "HolderDensityLower.lean",
+              "dir": false
+            },
+            {
+              "name": "HolderDensityMinimax.lean",
+              "dir": false
+            },
+            {
+              "name": "HolderRegressionLower.lean",
+              "dir": false
+            },
+            {
+              "name": "HolderRegressionMinimax.lean",
+              "dir": false
+            }
+          ]
+        },
+        {
+          "name": "ModelSelection",
+          "dir": true,
+          "children": [
+            {
+              "name": "AdaptiveSpline.lean",
+              "dir": false
+            },
+            {
+              "name": "GaussianProjectionOracle.lean",
               "dir": false
             }
           ]
@@ -1109,6 +1179,32 @@ export const libraryTree: TreeNode = {
           "children": [
             {
               "name": "Embedding.lean",
+              "dir": false
+            },
+            {
+              "name": "EmpiricalLocalizedRademacher.lean",
+              "dir": false
+            },
+            {
+              "name": "MercerUniform.lean",
+              "dir": false
+            },
+            {
+              "name": "RegularizedCovariance.lean",
+              "dir": false
+            }
+          ]
+        },
+        {
+          "name": "Testing",
+          "dir": true,
+          "children": [
+            {
+              "name": "KernelMMD.lean",
+              "dir": false
+            },
+            {
+              "name": "UniversalMMD.lean",
               "dir": false
             }
           ]
@@ -1213,6 +1309,16 @@ export const libraryTree: TreeNode = {
       "name": "RandomMatrix",
       "dir": true,
       "children": [
+        {
+          "name": "ComplexWishart",
+          "dir": true,
+          "children": [
+            {
+              "name": "LaguerreKernel.lean",
+              "dir": false
+            }
+          ]
+        },
         {
           "name": "GaussianEdge",
           "dir": true,
@@ -1380,6 +1486,10 @@ export const libraryTree: TreeNode = {
           "dir": true,
           "children": [
             {
+              "name": "ComplexWishart.lean",
+              "dir": false
+            },
+            {
               "name": "Distributions.lean",
               "dir": false
             },
@@ -1393,6 +1503,14 @@ export const libraryTree: TreeNode = {
             },
             {
               "name": "HermiteKernel.lean",
+              "dir": false
+            },
+            {
+              "name": "LaguerreEdge.lean",
+              "dir": false
+            },
+            {
+              "name": "LaguerreKernel.lean",
               "dir": false
             },
             {
@@ -1538,7 +1656,15 @@ export const libraryTree: TreeNode = {
               "dir": false
             },
             {
+              "name": "RegularizedInverse.lean",
+              "dir": false
+            },
+            {
               "name": "SpectralEntropy.lean",
+              "dir": false
+            },
+            {
+              "name": "SpectralSourceCondition.lean",
               "dir": false
             },
             {
@@ -1609,6 +1735,10 @@ export const libraryTree: TreeNode = {
                 },
                 {
                   "name": "FiniteMaxBernsteinExpectation.lean",
+                  "dir": false
+                },
+                {
+                  "name": "HilbertBernstein.lean",
                   "dir": false
                 },
                 {
@@ -2006,6 +2136,14 @@ export const libraryTree: TreeNode = {
               "dir": false
             },
             {
+              "name": "Bousquet.lean",
+              "dir": false
+            },
+            {
+              "name": "CoordinatewiseContraction.lean",
+              "dir": false
+            },
+            {
               "name": "DudleyEntropyIntegral.lean",
               "dir": false
             },
@@ -2019,6 +2157,10 @@ export const libraryTree: TreeNode = {
             },
             {
               "name": "GlivenkoCantelliQuantitative.lean",
+              "dir": false
+            },
+            {
+              "name": "LocalizedRisk.lean",
               "dir": false
             },
             {
@@ -2203,6 +2345,14 @@ export const libraryTree: TreeNode = {
               "children": [
                 {
                   "name": "Covariance.lean",
+                  "dir": false
+                },
+                {
+                  "name": "CovarianceConcentration.lean",
+                  "dir": false
+                },
+                {
+                  "name": "UncenteredCovarianceScore.lean",
                   "dir": false
                 },
                 {
@@ -2437,6 +2587,14 @@ export const libraryTree: TreeNode = {
               "name": "Decision",
               "dir": true,
               "children": [
+                {
+                  "name": "Assouad.lean",
+                  "dir": false
+                },
+                {
+                  "name": "AssouadIID.lean",
+                  "dir": false
+                },
                 {
                   "name": "FiniteBayes.lean",
                   "dir": false

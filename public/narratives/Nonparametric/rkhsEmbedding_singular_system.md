@@ -5,17 +5,17 @@ Closure: 55 declarations across 5 files. Generated from `proof_graph.json` — n
 
 Reading order (foundations first, headline last):
 
-  ▣ `RKHSModel` — structure · `Statlib/Nonparametric/Vocabulary/RKHS.lean:16`  _(also used by 93: rkhs_eval_bound, rkhsBall_uniform_bound, rkhsBall_lipschitz, …)_
-  ▣ `CompactPositiveSpectralAxis` — structure · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1123`  _(also used by 87: integral_eval_eigenvector_sq_eq, integral_eval_eigenvector_sq_comp_eq, lintegral_eval_eigenvector_sq_comp_eq, …)_
-      ◆ `rkhsMemLp` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:26`  _(also used by 5: rkhsEmbedding_adjoint_apply, rkhsEmbedding_injective_of_fullSupport, kernelIntegralOperator_apply_ae, …)_
+  ▣ `RKHSModel` — structure · `Statlib/Nonparametric/Vocabulary/RKHS.lean:16`  _(also used by 112: rkhs_eval_bound, rkhsBall_uniform_bound, rkhsBall_lipschitz, …)_
+  ▣ `CompactPositiveSpectralAxis` — structure · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1123`  _(also used by 88: integral_eval_eigenvector_sq_eq, integral_eval_eigenvector_sq_comp_eq, lintegral_eval_eigenvector_sq_comp_eq, …)_
+      ◆ `rkhsMemLp` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:26`  _(also used by 7: spectral_kernel_projection_ae, rkhsEmbedding_adjoint_apply, rkhsEmbedding_injective_of_fullSupport, …)_
           ◆ `bias` — noncomputable def · `Statlib/Nonparametric/Vocabulary/Estimator.lean:28`  _(also used by 106: exists_fullyConnectedReLUNet_mul_approx_on_box, exists_fullyConnectedReLUNet_linear_combination_two, exists_fullyConnectedReLUNet_coordinate_mul_approx_on_box, …)_
           ▣ `DenseLayer` — structure · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23`  _(also used by 37: exists_fullyConnectedReLUNet_finite_linear_combination_approx, exists_fullyConnectedReLUNet_product_of_depth_one_approximants_on_box, exists_fullyConnectedReLUNet_finite_centered_monomial_polynomial_approx_on_box, …)_
-        ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 228: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, mixedCenteredDifference_le_of_memCubeHolder_step_13, …)_
+        ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 246: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, mixedCenteredDifference_le_of_memCubeHolder_step_13, …)_
       ◆ `rkhsLinearMap` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:41`  _(also used by 2: rkhsEmbedding_norm_le, kernelIntegralOperator_apply_ae)_
       · `rkhsLinearMap_bound` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:71`  _(also used by 1: rkhsEmbedding_norm_le)_
-  ◆ `rkhsEmbedding` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:103`  _(also used by 46: rkhsEmbedding_norm_le, rkhsEmbedding_adjoint_apply, rkhsEmbedding_injective_of_fullSupport, …)_
-  ◆ `rkhsCovarianceOperator` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:244`  _(also used by 23: integral_eval_eigenvector_sq_eq, integral_eval_eigenvector_sq_comp_eq, lintegral_eval_eigenvector_sq_comp_eq, …)_
-  ◆ `rkhsSingularVector` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:2140`  _(also used by 11: rkhsEmbedding_singular_inner, rkhs_norm_eq_spectral_tsum, rk024_singular_expansion, …)_
+  ◆ `rkhsEmbedding` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:103`  _(also used by 50: spectral_projection_mem_localized_class, spectral_kernel_projection_ae, rkhsEmbedding_norm_le, …)_
+  ◆ `rkhsCovarianceOperator` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:244`  _(also used by 28: spectral_projection_mem_localized_class, spectral_kernel_projection_ae, localized_prediction_rademacher_le_spectrum, …)_
+  ◆ `rkhsSingularVector` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:2140`  _(also used by 12: spectral_projection_mem_localized_class, rkhsEmbedding_singular_inner, rkhs_norm_eq_spectral_tsum, …)_
   ◆ `kernelIntegralOperator` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:254`  _(also used by 32: kernelIntegralOperator_isPositive, kernelIntegralOperator_apply_ae, kernelIntegralOperator_isCompact, …)_
       ▣ `CompactSelfAdjointEigendecomposition` — structure · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1072`  _(also used by 3: compactSelfAdjoint_span_orth_eq_ker, compactSelfAdjoint_eW_orth_bot, compactSelfAdjoint_tsum_expansion)_
       ◆ `nonzeroSpectrum` — def · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:675`
@@ -43,18 +43,18 @@ Reading order (foundations first, headline last):
       · `eigenvector_closure_span_eq_ker_orthogonal` — lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:905`
       · `eigendecomp_finite_eps` — lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:797`
     ★ `compactSelfAdjoint_exists_eigendecomposition` — theorem · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1088`  _(also used by 1: compactSelfAdjoint_tsum_expansion)_
-  ★ `compactPositive_spectralAxis` — theorem · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1140`  _(also used by 2: kernelIntegral_nonzero_spectrum_eq_covariance, rkhs_norm_eq_spectral_tsum)_
+  ★ `compactPositive_spectralAxis` — theorem · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1140`  _(also used by 3: kernelIntegral_nonzero_spectrum_eq_covariance, rkhs_norm_eq_spectral_tsum, compact_positive_tikhonov_source_condition_bound)_
     ★ `rkhsEmbedding_isCompact_of_continuous_representer` — theorem · `Statlib/Nonparametric/Spectral/Embedding.lean:1910`  _(also used by 1: kernelIntegralOperator_isCompact)_
-  ★ `rkhsCovarianceOperator_isCompact` — theorem · `Statlib/Nonparametric/Spectral/Embedding.lean:2059`  _(also used by 1: rkhs_norm_eq_spectral_tsum)_
-  ★ `rkhsCovarianceOperator_isPositive` — theorem · `Statlib/Nonparametric/Spectral/Embedding.lean:266`  _(also used by 1: rkhs_norm_eq_spectral_tsum)_
-        · `rkhsEmbedding_inner_eq_covariance` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:2107`  _(also used by 3: rkhsEmbedding_ker_bot, rkhsEmbedding_singular_inner_cov, rk024_kerJ_eq_kerC)_
-        · `rkhsEmbedding_eigenvector_norm_sq` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:2151`  _(also used by 1: integral_eval_eigenvector_sq_eq)_
+  ★ `rkhsCovarianceOperator_isCompact` — theorem · `Statlib/Nonparametric/Spectral/Embedding.lean:2059`  _(also used by 2: rkhs_norm_eq_spectral_tsum, rkhs_covariance_regularized_whitening_moments)_
+  ★ `rkhsCovarianceOperator_isPositive` — theorem · `Statlib/Nonparametric/Spectral/Embedding.lean:266`  _(also used by 2: rkhs_norm_eq_spectral_tsum, rkhs_covariance_regularized_whitening_moments)_
+        · `rkhsEmbedding_inner_eq_covariance` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:2107`  _(also used by 6: spectral_projection_mem_localized_class, spectral_kernel_projection_ae, rkhsEmbedding_ker_bot, …)_
+        · `rkhsEmbedding_eigenvector_norm_sq` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:2151`  _(also used by 4: covariance_eigenvalues_summable_trace_le, spectral_projection_mem_localized_class, integral_eval_eigenvector_sq_eq, …)_
   · `rkhsEmbedding_eigenvector_norm` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:2177`
     · `rkhsSingularVector_norm` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:2901`
       · `rkhsSingularVector_inner` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:2991`
       · `rkhsEmbedding_eigenvector_inner` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:2120`
     · `rkhsSingularVector_pairwise` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:3017`
-  · `rkhsSingularVector_orthonormal` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:3041`  _(also used by 1: rkhsEmbedding_ball_image_eq_spectralEllipsoid)_
+  · `rkhsSingularVector_orthonormal` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:3041`  _(also used by 2: spectral_projection_mem_localized_class, rkhsEmbedding_ball_image_eq_spectralEllipsoid)_
     · `rkhsEmbedding_adjoint_singular` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:2920`
     · `inv_sqrt_mul` — private lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:2101`
   · `kernelIntegralOperator_singular_eq` — lemma · `Statlib/Nonparametric/Spectral/Embedding.lean:2957`

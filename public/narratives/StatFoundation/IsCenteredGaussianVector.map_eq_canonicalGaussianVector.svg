@@ -23,7 +23,7 @@
 <!-- n17 -->
 <g id="node1" class="node">
 <title>n17</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean#L187" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:187" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean#L187" xlink:title="lemma · Statlib/HighDim/CovarianceMatrix/SampleCovariance.lean:187" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1340.63,-340C1340.63,-340 1221.37,-340 1221.37,-340 1215.37,-340 1209.37,-334 1209.37,-328 1209.37,-328 1209.37,-316 1209.37,-316 1209.37,-310 1215.37,-304 1221.37,-304 1221.37,-304 1340.63,-304 1340.63,-304 1346.63,-304 1352.63,-310 1352.63,-316 1352.63,-316 1352.63,-328 1352.63,-328 1352.63,-334 1346.63,-340 1340.63,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1281" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">real_isHermitian_of_isSymm</text>
 </a>
@@ -32,7 +32,7 @@
 <!-- n0 -->
 <g id="node2" class="node">
 <title>n0</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L62" xlink:title="structure · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:62" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L62" xlink:title="structure · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:62" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M1153.03,-340C1153.03,-340 1040.97,-340 1040.97,-340 1034.97,-340 1028.97,-334 1028.97,-328 1028.97,-328 1028.97,-316 1028.97,-316 1028.97,-310 1034.97,-304 1040.97,-304 1040.97,-304 1153.03,-304 1153.03,-304 1159.03,-304 1165.03,-310 1165.03,-316 1165.03,-316 1165.03,-328 1165.03,-328 1165.03,-334 1159.03,-340 1153.03,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1097" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">IsCenteredGaussianVector</text>
 </a>
@@ -41,7 +41,7 @@
 <!-- n1 -->
 <g id="node3" class="node">
 <title>n1</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L408" xlink:title="noncomputable def · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:408" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L408" xlink:title="noncomputable def · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:408" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M173.7,-268C173.7,-268 68.3,-268 68.3,-268 62.3,-268 56.3,-262 56.3,-256 56.3,-256 56.3,-244 56.3,-244 56.3,-238 62.3,-232 68.3,-232 68.3,-232 173.7,-232 173.7,-232 179.7,-232 185.7,-238 185.7,-244 185.7,-244 185.7,-256 185.7,-256 185.7,-262 179.7,-268 173.7,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="121" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">canonicalGaussianVector</text>
 </a>
@@ -50,7 +50,7 @@
 <!-- n2 -->
 <g id="node4" class="node">
 <title>n2</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L33" xlink:title="abbrev · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L33" xlink:title="abbrev · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M799.74,-52C799.74,-52 748.26,-52 748.26,-52 742.26,-52 736.26,-46 736.26,-40 736.26,-40 736.26,-28 736.26,-28 736.26,-22 742.26,-16 748.26,-16 748.26,-16 799.74,-16 799.74,-16 805.74,-16 811.74,-22 811.74,-28 811.74,-28 811.74,-40 811.74,-40 811.74,-46 805.74,-52 799.74,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="774" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">standardReal</text>
 </a>
@@ -59,7 +59,7 @@
 <!-- n3 -->
 <g id="node5" class="node">
 <title>n3</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L36" xlink:title="def · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L36" xlink:title="def · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M652.9,-124C652.9,-124 613.1,-124 613.1,-124 607.1,-124 601.1,-118 601.1,-112 601.1,-112 601.1,-100 601.1,-100 601.1,-94 607.1,-88 613.1,-88 613.1,-88 652.9,-88 652.9,-88 658.9,-88 664.9,-94 664.9,-100 664.9,-100 664.9,-112 664.9,-112 664.9,-118 658.9,-124 652.9,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="633" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">standardPi</text>
 </a>
@@ -74,7 +74,7 @@
 <!-- n4 -->
 <g id="node6" class="node">
 <title>n4</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean#L25" xlink:title="noncomputable abbrev · Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:25" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean#L25" xlink:title="noncomputable abbrev · Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:25" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M998.47,-340C998.47,-340 907.53,-340 907.53,-340 901.53,-340 895.53,-334 895.53,-328 895.53,-328 895.53,-316 895.53,-316 895.53,-310 901.53,-304 907.53,-304 907.53,-304 998.47,-304 998.47,-304 1004.47,-304 1010.47,-310 1010.47,-316 1010.47,-316 1010.47,-328 1010.47,-328 1010.47,-334 1004.47,-340 998.47,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="953" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">finiteCoordinateVector</text>
 </a>
@@ -83,7 +83,7 @@
 <!-- n5 -->
 <g id="node7" class="node">
 <title>n5</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CramerWold.lean#L22" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CramerWold.lean:22" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/CramerWold.lean#L22" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CramerWold.lean:22" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M865.86,-340C865.86,-340 772.14,-340 772.14,-340 766.14,-340 760.14,-334 760.14,-328 760.14,-328 760.14,-316 760.14,-316 760.14,-310 766.14,-304 772.14,-304 772.14,-304 865.86,-304 865.86,-304 871.86,-304 877.86,-310 877.86,-316 877.86,-316 877.86,-328 877.86,-328 877.86,-334 871.86,-340 865.86,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="819" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">charFun_map_innerSL</text>
 </a>
@@ -92,7 +92,7 @@
 <!-- n6 -->
 <g id="node8" class="node">
 <title>n6</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L317" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:317" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L317" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:317" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M757.34,-413.2C757.34,-413.2 574.66,-413.2 574.66,-413.2 568.66,-413.2 562.66,-407.2 562.66,-401.2 562.66,-401.2 562.66,-389.2 562.66,-389.2 562.66,-383.2 568.66,-377.2 574.66,-377.2 574.66,-377.2 757.34,-377.2 757.34,-377.2 763.34,-377.2 769.34,-383.2 769.34,-389.2 769.34,-389.2 769.34,-401.2 769.34,-401.2 769.34,-407.2 763.34,-413.2 757.34,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="666" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">map_eq_map_of_centeredGaussianVector</text>
 </a>
@@ -119,7 +119,7 @@
 <!-- n7 -->
 <g id="node9" class="node">
 <title>n7</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L412" xlink:title="private lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:412" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L412" xlink:title="private lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:412" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M414.99,-268C414.99,-268 311.01,-268 311.01,-268 305.01,-268 299.01,-262 299.01,-256 299.01,-256 299.01,-244 299.01,-244 299.01,-238 305.01,-232 311.01,-232 311.01,-232 414.99,-232 414.99,-232 420.99,-232 426.99,-238 426.99,-244 426.99,-244 426.99,-256 426.99,-256 426.99,-262 420.99,-268 414.99,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="363" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">star_dot_mulVec_adjoint&#39;</text>
 </a>
@@ -128,7 +128,7 @@
 <!-- n8 -->
 <g id="node10" class="node">
 <title>n8</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L422" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:422" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L422" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:422" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M339.78,-340C339.78,-340 148.22,-340 148.22,-340 142.22,-340 136.22,-334 136.22,-328 136.22,-328 136.22,-316 136.22,-316 136.22,-310 142.22,-304 148.22,-304 148.22,-304 339.78,-304 339.78,-304 345.78,-304 351.78,-310 351.78,-316 351.78,-316 351.78,-328 351.78,-328 351.78,-334 345.78,-340 339.78,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="244" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">canonicalGaussianVector_linearCombination</text>
 </a>
@@ -149,7 +149,7 @@
 <!-- n9 -->
 <g id="node11" class="node">
 <title>n9</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L379" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:379" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L379" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:379" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M832.81,-196C832.81,-196 715.19,-196 715.19,-196 709.19,-196 703.19,-190 703.19,-184 703.19,-184 703.19,-172 703.19,-172 703.19,-166 709.19,-160 715.19,-160 715.19,-160 832.81,-160 832.81,-160 838.81,-160 844.81,-166 844.81,-172 844.81,-172 844.81,-184 844.81,-184 844.81,-190 838.81,-196 832.81,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="774" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">standardPi_piFinSuccAbove</text>
 </a>
@@ -170,7 +170,7 @@
 <!-- n10 -->
 <g id="node12" class="node">
 <title>n10</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L389" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:389" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L389" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:389" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1023.11,-196C1023.11,-196 874.89,-196 874.89,-196 868.89,-196 862.89,-190 862.89,-184 862.89,-184 862.89,-172 862.89,-172 862.89,-166 868.89,-160 874.89,-160 874.89,-160 1023.11,-160 1023.11,-160 1029.11,-160 1035.11,-166 1035.11,-172 1035.11,-172 1035.11,-184 1035.11,-184 1035.11,-190 1029.11,-196 1023.11,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="949" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">standardReal_const_mul_gaussian</text>
 </a>
@@ -185,7 +185,7 @@
 <!-- n11 -->
 <g id="node13" class="node">
 <title>n11</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L397" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:397" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L397" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:397" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1032.28,-268C1032.28,-268 875.72,-268 875.72,-268 869.72,-268 863.72,-262 863.72,-256 863.72,-256 863.72,-244 863.72,-244 863.72,-238 869.72,-232 875.72,-232 875.72,-232 1032.28,-232 1032.28,-232 1038.28,-232 1044.28,-238 1044.28,-244 1044.28,-244 1044.28,-256 1044.28,-256 1044.28,-262 1038.28,-268 1032.28,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="954" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">standardPi_projection_gaussian_one</text>
 </a>
@@ -218,7 +218,7 @@
 <!-- n12 -->
 <g id="node14" class="node">
 <title>n12</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L438" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:438" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L438" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:438" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M833.39,-268C833.39,-268 674.61,-268 674.61,-268 668.61,-268 662.61,-262 662.61,-256 662.61,-256 662.61,-244 662.61,-244 662.61,-238 668.61,-232 674.61,-232 674.61,-232 833.39,-232 833.39,-232 839.39,-232 845.39,-238 845.39,-244 845.39,-244 845.39,-256 845.39,-256 845.39,-262 839.39,-268 833.39,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="754" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">standardPi_projection_gaussian_step</text>
 </a>
@@ -251,7 +251,7 @@
 <!-- n13 -->
 <g id="node15" class="node">
 <title>n13</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L513" xlink:title="theorem · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L513" xlink:title="theorem · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M730.16,-340C730.16,-340 595.84,-340 595.84,-340 589.84,-340 583.84,-334 583.84,-328 583.84,-328 583.84,-316 583.84,-316 583.84,-310 589.84,-304 595.84,-304 595.84,-304 730.16,-304 730.16,-304 736.16,-304 742.16,-310 742.16,-316 742.16,-316 742.16,-328 742.16,-328 742.16,-334 736.16,-340 730.16,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="663" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">standardPi_projection_gaussian</text>
 </a>
@@ -278,7 +278,7 @@
 <!-- n14 -->
 <g id="node16" class="node">
 <title>n14</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L441" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:441" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L441" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:441" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M534.05,-340C534.05,-340 381.95,-340 381.95,-340 375.95,-340 369.95,-334 369.95,-328 369.95,-328 369.95,-316 369.95,-316 369.95,-310 375.95,-304 381.95,-304 381.95,-304 534.05,-304 534.05,-304 540.05,-304 546.05,-310 546.05,-316 546.05,-316 546.05,-328 546.05,-328 546.05,-334 540.05,-340 534.05,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="458" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">canonicalGaussianVector_quadratic</text>
 </a>
@@ -293,7 +293,7 @@
 <!-- n15 -->
 <g id="node17" class="node">
 <title>n15</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L466" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:466" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L466" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:466" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M532.23,-413.2C532.23,-413.2 301.77,-413.2 301.77,-413.2 295.77,-413.2 289.77,-407.2 289.77,-401.2 289.77,-401.2 289.77,-389.2 289.77,-389.2 289.77,-383.2 295.77,-377.2 301.77,-377.2 301.77,-377.2 532.23,-377.2 532.23,-377.2 538.23,-377.2 544.23,-383.2 544.23,-389.2 544.23,-389.2 544.23,-401.2 544.23,-401.2 544.23,-407.2 538.23,-413.2 532.23,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="417" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">canonicalGaussianVector_isCenteredGaussianVector</text>
 </a>
@@ -338,7 +338,7 @@
 <!-- n16 -->
 <g id="node18" class="node">
 <title>n16</title>
-<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L529" xlink:title="private lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:529" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean#L529" xlink:title="private lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Slepian.lean:529" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M490.55,-485.2C490.55,-485.2 343.45,-485.2 343.45,-485.2 337.45,-485.2 331.45,-479.2 331.45,-473.2 331.45,-473.2 331.45,-461.2 331.45,-461.2 331.45,-455.2 337.45,-449.2 343.45,-449.2 343.45,-449.2 490.55,-449.2 490.55,-449.2 496.55,-449.2 502.55,-455.2 502.55,-461.2 502.55,-461.2 502.55,-473.2 502.55,-473.2 502.55,-479.2 496.55,-485.2 490.55,-485.2"/>
 <text xml:space="preserve" text-anchor="middle" x="417" y="-464.2" font-family="Helvetica,sans-Serif" font-size="10.00">map_eq_canonicalGaussianVector</text>
 </a>
@@ -377,7 +377,7 @@
 <!-- n18 -->
 <g id="node19" class="node">
 <title>n18</title>
-<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean#L2156" xlink:title="private lemma · Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:2156" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean#L2156" xlink:title="private lemma · Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:2156" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1133.47,-413.2C1133.47,-413.2 838.53,-413.2 838.53,-413.2 832.53,-413.2 826.53,-407.2 826.53,-401.2 826.53,-401.2 826.53,-389.2 826.53,-389.2 826.53,-383.2 832.53,-377.2 838.53,-377.2 838.53,-377.2 1133.47,-377.2 1133.47,-377.2 1139.47,-377.2 1145.47,-383.2 1145.47,-389.2 1145.47,-389.2 1145.47,-401.2 1145.47,-401.2 1145.47,-407.2 1139.47,-413.2 1133.47,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="986" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">centeredGaussianVector_symmetrizedCovariance_posSemidef_aux</text>
 </a>
@@ -398,7 +398,7 @@
 <!-- n19 -->
 <g id="node20" class="node">
 <title>n19</title>
-<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean#L2297" xlink:title="private lemma · Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:2297" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean#L2297" xlink:title="private lemma · Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:2297" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M798.46,-485.2C798.46,-485.2 533.54,-485.2 533.54,-485.2 527.54,-485.2 521.54,-479.2 521.54,-473.2 521.54,-473.2 521.54,-461.2 521.54,-461.2 521.54,-455.2 527.54,-449.2 533.54,-449.2 533.54,-449.2 798.46,-449.2 798.46,-449.2 804.46,-449.2 810.46,-455.2 810.46,-461.2 810.46,-461.2 810.46,-473.2 810.46,-473.2 810.46,-479.2 804.46,-485.2 798.46,-485.2"/>
 <text xml:space="preserve" text-anchor="middle" x="666" y="-464.2" font-family="Helvetica,sans-Serif" font-size="10.00">centeredGaussianVector_symmetrizedCovariance_properties</text>
 </a>
@@ -443,7 +443,7 @@
 <!-- n20 -->
 <g id="node21" class="node">
 <title>n20</title>
-<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean#L4471" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:4471" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean#L4471" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:4471" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" stroke-width="3" d="M551.97,-557.2C551.97,-557.2 282.03,-557.2 282.03,-557.2 276.03,-557.2 270.03,-551.2 270.03,-545.2 270.03,-545.2 270.03,-533.2 270.03,-533.2 270.03,-527.2 276.03,-521.2 282.03,-521.2 282.03,-521.2 551.97,-521.2 551.97,-521.2 557.97,-521.2 563.97,-527.2 563.97,-533.2 563.97,-533.2 563.97,-545.2 563.97,-545.2 563.97,-551.2 557.97,-557.2 551.97,-557.2"/>
 <text xml:space="preserve" text-anchor="middle" x="417" y="-536.2" font-family="Helvetica,sans-Serif" font-size="10.00">IsCenteredGaussianVector.map_eq_canonicalGaussianVector</text>
 </a>

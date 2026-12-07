@@ -7,7 +7,7 @@ Reading order (foundations first, headline last):
 
     ★ `centered_subgaussian_product_factorial_moment_le_step_1` — private theorem · `Statlib/StatFoundation/RandomVariable/SubExponential/ProductMoments.lean:10`
   ★ `centered_subgaussian_product_factorial_moment_le_step_2` — private theorem · `Statlib/StatFoundation/RandomVariable/SubExponential/ProductMoments.lean:169`
-  · `integral_eq_lintegral_toReal_of_nonneg` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:56`  _(also used by 4: kernel_density_l1_error_concentration, integratedSquaredError_eq_norm_toLp_sub_sq, tendsto_semicircle_of_moments, …)_
+  · `integral_eq_lintegral_toReal_of_nonneg` — lemma · `Statlib/StatFoundation/BasicAnalysis/ENNRealBridge.lean:56`  _(also used by 5: kernel_density_l1_error_concentration, integratedSquaredError_eq_norm_toLp_sub_sq, tendsto_semicircle_of_moments, …)_
 ★ `centered_subgaussian_product_factorial_moment_le` — theorem · `Statlib/StatFoundation/RandomVariable/SubExponential/ProductMoments.lean:301` **← headline**
 
 ## Dependency diagram

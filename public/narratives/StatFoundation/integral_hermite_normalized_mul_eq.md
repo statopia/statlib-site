@@ -13,16 +13,16 @@ Reading order (foundations first, headline last):
         · `integrable_mul_pdf_of_memLp_standard` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:86`  _(also used by 1: mills_ratio_gaussian)_
       · `standard_stein_identity` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Stein.lean:25`  _(also used by 3: centered_gaussian_square_moments, standardReal_integrationByParts_smooth_bddDeriv, standard_stein_identity_of_lipschitz)_
             · `memLp_pow_id_gaussianReal_aux` — private lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:116`
-          · `memLp_pow_id_gaussianReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141`  _(also used by 17: centered_gaussian_square_moments, gaussian_quadraticForm_fourth_moment_and_tail, mills_ratio_gaussian, …)_
+          · `memLp_pow_id_gaussianReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141`  _(also used by 18: gaussian_krr_empirical_prediction_risk, centered_gaussian_square_moments, gaussian_quadraticForm_fourth_moment_and_tail, …)_
         · `memLp_polynomial_standard` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:146`  _(also used by 4: integrable_mul_polynomial_of_memLp_standard, standardReal_logSobolev_smooth_normalized_finiteFisher, standardPi_logSobolev_smooth_finiteFisher_coord, …)_
       · `memLp_aeval_intPolynomial_standard` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:43`  _(also used by 1: integrable_mul_intPolynomial_of_memLp_standard)_
-      · `hasDerivAt_hermite_eval` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:60`  _(also used by 1: hasDerivAt_hermite_eval_mul_gaussianPDF)_
+      · `hasDerivAt_hermite_eval` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:60`  _(also used by 2: hermiteFunction_lowering_and_derivative, hasDerivAt_hermite_eval_mul_gaussianPDF)_
       · `integrable_aeval_intPolynomial_standard` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:52`  _(also used by 2: standardReal_ou_mehler_time_hasDerivAt_pos, standardReal_ou_mehler_entropy_derivative_pos)_
     ★ `integral_hermite_eval_eq_zero` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:102`
       · `memLp_hermite_eval_mul` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:71`
       · `memLp_deriv_hermite_eval_mul` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:79`
       · `hasDerivAt_hermite_eval_mul` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:65`
-      ★ `hermite_derivative` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:24`  _(also used by 2: hermite_recurrence_and_derivative, hermite_normalized_recurrence)_
+      ★ `hermite_derivative` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:24`  _(also used by 6: hermite_recurrence_and_derivative, hermite_generating_series, hermiteFunction_lowering_and_derivative, …)_
     ★ `integral_hermite_eval_mul_succ` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:128`
   ★ `integral_hermite_eval_mul_eq` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:182`
 ★ `integral_hermite_normalized_mul_eq` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:226` **← headline**

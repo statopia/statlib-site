@@ -33,7 +33,7 @@ Reading order (foundations first, headline last):
     · `decoupledOffDiagQuadForm_const_right_abs_tail_real_spectral` — lemma · `Statlib/HighDim/Concentration/HansonWright.lean:739`
     · `decoupledOffDiagQuadForm_prod_mk_eq_const_right` — lemma · `Statlib/HighDim/Concentration/HansonWright.lean:131`  _(also used by 2: decoupledOffDiagQuadForm_prod_first_section_abs_tail_real, decoupledOffDiagQuadForm_prod_first_section_abs_tail_real_frobenius)_
   · `decoupledOffDiagQuadForm_prod_first_section_abs_tail_real_spectral` — lemma · `Statlib/HighDim/Concentration/HansonWright.lean:832`
-  · `measure_le_ofReal_of_measureReal_le` — lemma · `Statlib/StatFoundation/BasicAnalysis/measure_le_ofReal_of_measureReal_le.lean:10`  _(also used by 6: offDiagCoeffVec_norm_sq_tail_le_frobenius, decoupledOffDiagQuadForm_prod_tail_le_lintegral_frobenius, decoupledOffDiagQuadForm_prod_tail_le_bad_plus_good, …)_
+  · `measure_le_ofReal_of_measureReal_le` — lemma · `Statlib/StatFoundation/BasicAnalysis/measure_le_ofReal_of_measureReal_le.lean:10`  _(also used by 7: offDiagCoeffVec_norm_sq_tail_le_frobenius, decoupledOffDiagQuadForm_prod_tail_le_lintegral_frobenius, decoupledOffDiagQuadForm_prod_tail_le_bad_plus_good, …)_
 · `decoupledOffDiagQuadForm_prod_tail_le_lintegral_spectral` — lemma · `Statlib/HighDim/Concentration/HansonWright.lean:888` **← headline**
 
 ## Dependency diagram

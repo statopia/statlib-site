@@ -18,10 +18,10 @@ export const graphIndexUrl = `${graphBase}/index.html`;
 
 // Headline numbers — sourced from the artifact's INDEX.md. EDIT when refreshed.
 export const graphStats: { label: string; value: string }[] = [
-  { label: "Declarations (nodes)", value: "7,418" },
-  { label: "Dependencies (edges)", value: "24,340" },
-  { label: "Proof narratives", value: "1,085" },
-  { label: "Substantial developments", value: "445" },
+  { label: "Declarations (nodes)", value: "7,562" },
+  { label: "Dependencies (edges)", value: "24,935" },
+  { label: "Proof narratives", value: "1,088" },
+  { label: "Substantial developments", value: "459" },
 ];
 
 // Selected proof/dependency maps to feature as clickable previews.

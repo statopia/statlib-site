@@ -48,7 +48,7 @@ Reading order (foundations first, headline last):
           · `gaussianMax_gaussKernel_mass` — private lemma · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:4486`
         · `gaussianMax_gaussian_second_moment` — private lemma · `Statlib/StatFoundation/Convergence/Resampling/GaussianMaxComparison.lean:4652`
           · `memLp_pow_id_gaussianReal_aux` — private lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:116`
-        · `memLp_pow_id_gaussianReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141`  _(also used by 17: centered_gaussian_square_moments, gaussian_quadraticForm_fourth_moment_and_tail, mills_ratio_gaussian, …)_
+        · `memLp_pow_id_gaussianReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141`  _(also used by 18: gaussian_krr_empirical_prediction_risk, centered_gaussian_square_moments, gaussian_quadraticForm_fourth_moment_and_tail, …)_
           ◆ `softmaxWeight` — noncomputable def · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:42`  _(also used by 6: smoothMax_contDiff_gradient, smoothMax_test_linear_growth, interpolation_integral_derivative, …)_
           ★ `softmax_weights_sum_nonneg` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:146`  _(also used by 4: smoothMax_test_linear_growth, interpolation_integral_derivative, interpolation_derivative_integrable, …)_
           ★ `smoothMax_gradient_eq_softmax` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:173`  _(also used by 4: smoothMax_contDiff_gradient, smoothMax_test_linear_growth, one_step_smooth_lindeberg_bound_bounded, …)_

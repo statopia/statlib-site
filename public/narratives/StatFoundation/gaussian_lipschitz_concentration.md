@@ -6,7 +6,7 @@ Closure: 116 declarations across 11 files. Generated from `proof_graph.json` —
 Reading order (foundations first, headline last):
 
       ◆ `standardReal` — abbrev · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33`  _(also used by 67: single_square_law, wald_statistic_asymptotic_chisq1, score_statistic_asymptotic_chisq1, …)_
-      ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 111: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, sum_sq_standardPi_chisq_d, …)_
+      ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 112: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, sum_sq_standardPi_chisq_d, …)_
     · `standardPi_absolutelyContinuous` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:42`
       · `integrable_exp_abs_standard` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:241`  _(also used by 2: integral_cexp_mul_eq_zero_of_moments, standardPi_logSobolev_smooth_finiteFisher)_
     · `euclideanStandardGaussian_integrable_exp_of_lipschitz` — private lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/LipschitzConcentration.lean:30`
@@ -37,7 +37,7 @@ Reading order (foundations first, headline last):
           · `euclidean_norm_sq` — lemma · `Statlib/HighDim/Vocabulary/Norms.lean:89`  _(also used by 36: matrixRowVec_norm_sq, offDiagCoeffVec_norm_sq_le_frobenius, offDiagCoeffVec_norm_sq_integral_le_frobenius, …)_
             · `abs_le_of_deriv_bound` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/LogSobolev.lean:28`  _(also used by 1: standardPi_logSobolev_smooth_finiteFisher)_
             · `memLp_pow_id_gaussianReal_aux` — private lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:116`
-            · `memLp_pow_id_gaussianReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141`  _(also used by 7: centered_gaussian_square_moments, gaussian_quadraticForm_fourth_moment_and_tail, mills_ratio_gaussian, …)_
+            · `memLp_pow_id_gaussianReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141`  _(also used by 8: gaussian_krr_empirical_prediction_risk, centered_gaussian_square_moments, gaussian_quadraticForm_fourth_moment_and_tail, …)_
             · `integrable_of_contDiff_deriv_bounded_standardReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/LogSobolev.lean:50`  _(also used by 2: stein_weighted_gaussian_tail_bound, standardPi_logSobolev_smooth_finiteFisher)_
             · `memLp_polynomial_standard` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:146`  _(also used by 1: integrable_polynomial_mul_pdf_standard)_
             · `integrable_mul_polynomial_of_memLp_standard` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:302`  _(also used by 1: integral_polynomial_mul_eq_zero_of_moments)_
@@ -119,7 +119,7 @@ Reading order (foundations first, headline last):
     · `quadratic_bound_of_herbst_differential` — private lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/LipschitzConcentration.lean:200`
       ★ `subgaussian_meas_abs_ge_le_two_exp` — theorem · `Statlib/StatFoundation/RandomVariable/SubGaussian/subgaussian_meas_abs_ge_le_two_exp.lean:9`  _(also used by 6: subgaussian_linf_tail, lasso_noise_condition, coordinate_sample_envelope_good_profile_tail, …)_
     · `subgaussian_abs_tail_of_hasSubgaussianMGF` — private lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/LipschitzConcentration.lean:12`
-  ★ `standardGaussian_lipschitz_concentration_euclidean` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/LipschitzConcentration.lean:347`
+  ★ `standardGaussian_lipschitz_concentration_euclidean` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/LipschitzConcentration.lean:347`  _(also used by 1: gaussian_penalized_projection_oracle)_
 ★ `gaussian_lipschitz_concentration` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/LipschitzConcentration.lean:606` **← headline**
 
 > Closure has 116 declarations — diagram omitted (cap 60).

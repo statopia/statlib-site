@@ -16,7 +16,7 @@ Reading order (foundations first, headline last):
   ★ `max_density_independent_gaussian` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:103`
   ★ `max_density_factor_monotone_independent_gaussian` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:406`
       · `memLp_pow_id_gaussianReal_aux` — private lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:116`
-    · `memLp_pow_id_gaussianReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141`  _(also used by 17: centered_gaussian_square_moments, gaussian_quadraticForm_fourth_moment_and_tail, stein_standardPi_moments, …)_
+    · `memLp_pow_id_gaussianReal` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141`  _(also used by 18: gaussian_krr_empirical_prediction_risk, centered_gaussian_square_moments, gaussian_quadraticForm_fourth_moment_and_tail, …)_
     · `integrable_mul_pdf_of_memLp_standard` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:86`  _(also used by 1: standard_stein_identity)_
   ★ `mills_ratio_gaussian` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:471`
 ★ `gaussianMax_density_anticoncentration_diagonal` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:2236` **← headline**

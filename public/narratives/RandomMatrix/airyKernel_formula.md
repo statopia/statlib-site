@@ -1,13 +1,13 @@
 # Proof narrative — airyKernel_formula
 
-Root: **airyKernel_formula** (theorem) `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3080` · topic `RandomMatrix`
+Root: **airyKernel_formula** (theorem) `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3085` · topic `RandomMatrix`
 Closure: 3 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-  ◆ `airy` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:22`  _(also used by 29: airy_parameter_integral, deriv_airy_parameter_integral, deriv_deriv_airy_aux, …)_
-  ◆ `airyKernel` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:28`  _(also used by 28: airyKernel_off_diagonal, airyKernel_diagonal, airyKernel_gram_integral_and_nonneg, …)_
-★ `airyKernel_formula` — theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3080` **← headline**
+  ◆ `airy` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:24`  _(also used by 29: airy_parameter_integral, deriv_airy_parameter_integral, deriv_deriv_airy_aux, …)_
+  ◆ `airyKernel` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:30`  _(also used by 31: airyKernel_off_diagonal, airyKernel_diagonal, airyKernel_gram_integral_and_nonneg, …)_
+★ `airyKernel_formula` — theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3085` **← headline**
 
 ## Dependency diagram
 

@@ -41,13 +41,13 @@ Reading order (foundations first, headline last):
   ★ `mle_asymptotic_normal_vec_cov` — theorem · `Statlib/StatFoundation/Statistics/Estimation/MultiParameter.lean:1146`  _(also used by 1: mle_asymptotically_efficient)_
     ★ `continuous_mapping` — theorem · `Statlib/StatFoundation/Convergence/AnalysisTools/MappingTheorems.lean:131`  _(also used by 7: hotelling_t2_asymptotic_chisq_d, tendstoInDistribution_lipschitz, tendstoInDistribution_continuousLinearMap, …)_
       ◆ `standardReal` — abbrev · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33`  _(also used by 110: wald_statistic_asymptotic_chisq1, score_statistic_asymptotic_chisq1, t_statistic_asymptotic_normal, …)_
-    ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 120: wald_sample_mean_asymptotic_chisq_d, hotelling_t2_asymptotic_chisq_d, one_sample_t_test, …)_
+    ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 121: wald_sample_mean_asymptotic_chisq_d, hotelling_t2_asymptotic_chisq_d, one_sample_t_test, …)_
       · `star_dot_mulVec_adjoint` — lemma · `Statlib/HypothesisTesting/Asymptotic/MultivariateChiSquareAsymptotics.lean:824`
           · `standardPi_piFinSuccAbove` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:379`  _(also used by 7: stein_product_coordinate_mul_integrable, stein_product_tail_difference_bound, stein_product_first_coordinate_difference, …)_
             · `standardReal_const_mul_gaussian` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:389`  _(also used by 7: gaussianMax_deviation_diagonal, gaussianMax_density_anticoncentration_diagonal, steinIdentity_1D_gaussianReal, …)_
           · `standardPi_projection_gaussian_one` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:397`
           · `standardPi_projection_gaussian_step` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:438`
-        ★ `standardPi_projection_gaussian` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513`  _(also used by 9: gaussianVector_max_deviation_le_exp, stein_standardPi_moments, statopia_math_node_1856637669_501c2fcb, …)_
+        ★ `standardPi_projection_gaussian` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513`  _(also used by 10: gaussian_krr_empirical_prediction_risk, gaussianVector_max_deviation_le_exp, stein_standardPi_moments, …)_
       · `standardPi_projection_law_real` — lemma · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/Multivariate.lean:171`  _(also used by 1: multivariate_sample_mean_clt_identity_cov)_
     ★ `gaussian_whitening_from_projection_laws` — theorem · `Statlib/HypothesisTesting/Asymptotic/MultivariateChiSquareAsymptotics.lean:879`
           ★ `single_square_law` — theorem · `Statlib/HypothesisTesting/Asymptotic/ChiSquareAsymptotics.lean:40`  _(also used by 2: wald_statistic_asymptotic_chisq1, score_statistic_asymptotic_chisq1)_

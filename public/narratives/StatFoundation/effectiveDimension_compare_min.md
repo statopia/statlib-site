@@ -5,7 +5,7 @@ Closure: 5 declarations across 1 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  ▣ `CompactPositiveSpectralAxis` — structure · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1123`  _(also used by 98: rkhsEmbedding_eigenvector_inner, rkhsSingularVector, rkhsEmbedding_eigenvector_norm_sq, …)_
+  ▣ `CompactPositiveSpectralAxis` — structure · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1123`  _(also used by 99: rkhsEmbedding_eigenvector_inner, rkhsSingularVector, rkhsEmbedding_eigenvector_norm_sq, …)_
   ◆ `effectiveDimension` — noncomputable def · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1612`
   · `effectiveDimension_term_upper_bound` — private lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1638`
   · `effectiveDimension_term_lower_bound` — private lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1616`

@@ -11,9 +11,9 @@ Reading order (foundations first, headline last):
   ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/SpikedCovariance.lean:19`  _(also used by 2: ae_tendsto_topEigenvalue, ae_tendsto_topEigenvector_overlap_sq)_
     ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/SpikedCovariance.lean:23`
           ◆ `upperCoordinates` — private def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:17`  _(also used by 3: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, block_diagonalized_charpoly)_
-        ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:24`  _(also used by 8: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
-      ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/GUE.lean:28`  _(also used by 5: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
-    ◆ `eigenvalues` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:32`  _(also used by 106: trace_pow_eq_sum_of_charpoly_factorization, realification_charpoly, realification_eigenvalues_double, …)_
+        ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:24`  _(also used by 15: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
+      ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/GUE.lean:28`  _(also used by 7: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
+    ◆ `eigenvalues` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:32`  _(also used by 119: trace_pow_eq_sum_of_charpoly_factorization, realification_charpoly, realification_eigenvalues_double, …)_
   ◆ `topEigenvalue` — def · `Statlib/RandomMatrix/Vocabulary/SpikedCovariance.lean:27`  _(also used by 2: ae_tendsto_topEigenvalue, ae_tendsto_topEigenvector_overlap_sq)_
   · `norm_unit_smul` — lemma · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:106`  _(also used by 4: ae_gaussianDirection_unit, inner_self_abs_le_sup, unit_norm_apply_le_sup, …)_
       ★ `rankOne_mulVec_norm_sq` — private theorem · `Statlib/RandomMatrix/SampleCovariance/Spiked.lean:5964`
@@ -26,7 +26,7 @@ Reading order (foundations first, headline last):
           · `toEuclideanLin_eigenvectorBasis` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:201`  _(also used by 3: eigenvalues_lt_neg_singularValue_card_le, wedin_sin_theta, norm_weighted_resolvent_le)_
         · `toEuclideanLin_sum_repr` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:208`  _(also used by 2: eigenvector_mem_eigenSubspaceLe, toEuclideanLin_sub_smul_eq_sum_eigen_sub)_
       · `hermitian_rayleigh_eq_sum_eigen` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:226`  _(also used by 2: hermitian_rayleigh_le_of_support_eigen_le, hermitian_rayleigh_gt_of_support_eigen_gt)_
-      · `orthonormalBasis_norm_sq_eq_sum_repr_sq` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:259`  _(also used by 4: col_energy_eq_off_energy, hermitian_rayleigh_le_of_support_eigen_le, hermitian_rayleigh_gt_of_support_eigen_gt, …)_
+      · `orthonormalBasis_norm_sq_eq_sum_repr_sq` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:259`  _(also used by 6: col_energy_eq_off_energy, hermitian_rayleigh_le_of_support_eigen_le, hermitian_rayleigh_gt_of_support_eigen_gt, …)_
     ★ `topEigenvalue_nonneg_and_rayleigh_bound` — private theorem · `Statlib/RandomMatrix/SampleCovariance/Spiked.lean:6799`
   ★ `overlap_sq_mem_Icc_multiplicative_secants` — private theorem · `Statlib/RandomMatrix/SampleCovariance/Spiked.lean:7045`  _(also used by 1: ae_tendsto_topEigenvector_overlap_sq)_
 ★ `overlap_sq_mem_Icc_secants` — theorem · `Statlib/RandomMatrix/SampleCovariance/Spiked.lean:7396` **← headline**

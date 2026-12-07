@@ -5,13 +5,13 @@ Closure: 20 declarations across 5 files. Generated from `proof_graph.json` — n
 
 Reading order (foundations first, headline last):
 
-    ◆ `IsHolderFunction` — def · `Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:44`  _(also used by 24: holder_net_sup_approximation_bound, holder_net_integrated_squared_error_bound, holder_class_approximation_error_le_of_net_member, …)_
+    ◆ `IsHolderFunction` — def · `Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:44`  _(also used by 29: holder_net_sup_approximation_bound, holder_net_integrated_squared_error_bound, holder_class_approximation_error_le_of_net_member, …)_
   ◆ `IsHolderSmoothFunction` — def · `Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:77`  _(also used by 8: holderSmoothBall_taylor_remainder_bound_on_box, holderSmoothBall_unitCube_LW2_rate_from_box_selector_general_scale_schedule, reluApprox_directional_taylor_remainder_bound_raw, …)_
   ◆ `fixedDirectionalDerivative` — noncomputable def · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:16`  _(also used by 3: reluApproxDirectionalTaylorPredictorRaw, reluApprox_directional_taylor_remainder_bound_raw, reluApprox_rawTaylorPredictor_eq_transport)_
   · `reluApproxDirectionalTaylorPredictor` — private noncomputable def · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:277`
         ◆ `bias` — noncomputable def · `Statlib/Nonparametric/Vocabulary/Estimator.lean:28`  _(also used by 106: exists_fullyConnectedReLUNet_mul_approx_on_box, exists_fullyConnectedReLUNet_linear_combination_two, exists_fullyConnectedReLUNet_coordinate_mul_approx_on_box, …)_
         ▣ `DenseLayer` — structure · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23`  _(also used by 37: exists_fullyConnectedReLUNet_finite_linear_combination_approx, exists_fullyConnectedReLUNet_product_of_depth_one_approximants_on_box, exists_fullyConnectedReLUNet_finite_centered_monomial_polynomial_approx_on_box, …)_
-      ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 226: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, mixedCenteredDifference_le_of_memCubeHolder_step_13, …)_
+      ◆ `apply` — noncomputable def · `Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30`  _(also used by 244: dyadic_piecewise_affine_hierarchical_decomposition, unit_cube_grid_finite_measurable_cover, mixedCenteredDifference_le_of_memCubeHolder_step_13, …)_
     ★ `isHolderSmoothFunction_taylor_remainder_bound_on_box` — theorem · `Statlib/Nonparametric/Approximation/NeuralNetworkAlgebra.lean:2867`  _(also used by 1: holderSmoothBall_taylor_remainder_bound_on_box)_
       ★ `fixedDirectionalDerivative_eq_iteratedFDeriv` — theorem · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:23`  _(also used by 1: reluApprox_rawTaylorTransport_residual_bound)_
       ★ `fixedDirectionalDerivative_contDiff` — theorem · `Statlib/Nonparametric/Approximation/ReLUStateMachine.lean:75`

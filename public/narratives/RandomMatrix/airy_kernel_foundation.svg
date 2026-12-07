@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/TracyWidom.lean#L22" xlink:title="def · Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:22" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/TracyWidom.lean#L24" xlink:title="def · Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:24" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M374,-52C374,-52 344,-52 344,-52 338,-52 332,-46 332,-40 332,-40 332,-28 332,-28 332,-22 338,-16 344,-16 344,-16 374,-16 374,-16 380,-16 386,-22 386,-28 386,-28 386,-40 386,-40 386,-46 380,-52 374,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="359" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">airy</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Vocabulary/TracyWidom.lean#L28" xlink:title="def · Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:28" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Vocabulary/TracyWidom.lean#L30" xlink:title="def · Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:30" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M355.51,-268C355.51,-268 318.49,-268 318.49,-268 312.49,-268 306.49,-262 306.49,-256 306.49,-256 306.49,-244 306.49,-244 306.49,-238 312.49,-232 318.49,-232 318.49,-232 355.51,-232 355.51,-232 361.51,-232 367.51,-238 367.51,-244 367.51,-244 367.51,-256 367.51,-256 367.51,-262 361.51,-268 355.51,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="337" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">airyKernel</text>
 </a>
@@ -42,7 +42,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2356" xlink:title="theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2356" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2361" xlink:title="theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2361" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M566.76,-124C566.76,-124 445.24,-124 445.24,-124 439.24,-124 433.24,-118 433.24,-112 433.24,-112 433.24,-100 433.24,-100 433.24,-94 439.24,-88 445.24,-88 445.24,-88 566.76,-88 566.76,-88 572.76,-88 578.76,-94 578.76,-100 578.76,-100 578.76,-112 578.76,-112 578.76,-118 572.76,-124 566.76,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="506" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">exists_pos_airy_deriv_bound</text>
 </a>
@@ -57,7 +57,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2366" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2366" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2371" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2371" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M615.22,-196C615.22,-196 444.78,-196 444.78,-196 438.78,-196 432.78,-190 432.78,-184 432.78,-184 432.78,-172 432.78,-172 432.78,-166 438.78,-160 444.78,-160 444.78,-160 615.22,-160 615.22,-160 621.22,-160 627.22,-166 627.22,-172 627.22,-172 627.22,-184 627.22,-184 627.22,-190 621.22,-196 615.22,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="530" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">airy_coarse_decay_and_endpoint_limits</text>
 </a>
@@ -78,7 +78,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2496" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2496" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2501" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2501" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M363.21,-196C363.21,-196 222.79,-196 222.79,-196 216.79,-196 210.79,-190 210.79,-184 210.79,-184 210.79,-172 210.79,-172 210.79,-166 216.79,-160 222.79,-160 222.79,-160 363.21,-160 363.21,-160 369.21,-160 375.21,-166 375.21,-172 375.21,-172 375.21,-184 375.21,-184 375.21,-190 369.21,-196 363.21,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="293" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">airy_product_uniform_domination</text>
 </a>
@@ -93,7 +93,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2705" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2705" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2710" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2710" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M581.93,-268C581.93,-268 472.07,-268 472.07,-268 466.07,-268 460.07,-262 460.07,-256 460.07,-256 460.07,-244 460.07,-244 460.07,-238 466.07,-232 472.07,-232 472.07,-232 581.93,-232 581.93,-232 587.93,-232 593.93,-238 593.93,-244 593.93,-244 593.93,-256 593.93,-256 593.93,-262 587.93,-268 581.93,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="527" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">integrableOn_airy_product</text>
 </a>
@@ -120,7 +120,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2937" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2937" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2942" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2942" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M160.32,-340C160.32,-340 47.68,-340 47.68,-340 41.68,-340 35.68,-334 35.68,-328 35.68,-328 35.68,-316 35.68,-316 35.68,-310 41.68,-304 47.68,-304 47.68,-304 160.32,-304 160.32,-304 166.32,-304 172.32,-310 172.32,-316 172.32,-316 172.32,-328 172.32,-328 172.32,-334 166.32,-340 160.32,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="104" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">continuous_airyKernel_aux</text>
 </a>
@@ -153,7 +153,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2339" xlink:title="theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2339" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2344" xlink:title="theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2344" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M276.29,-268C276.29,-268 213.71,-268 213.71,-268 207.71,-268 201.71,-262 201.71,-256 201.71,-256 201.71,-244 201.71,-244 201.71,-238 207.71,-232 213.71,-232 213.71,-232 276.29,-232 276.29,-232 282.29,-232 288.29,-238 288.29,-244 288.29,-244 288.29,-256 288.29,-256 288.29,-262 282.29,-268 276.29,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="245" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">deriv_deriv_airy</text>
 </a>
@@ -168,7 +168,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2744" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2744" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2749" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2749" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M299.54,-340C299.54,-340 202.46,-340 202.46,-340 196.46,-340 190.46,-334 190.46,-328 190.46,-328 190.46,-316 190.46,-316 190.46,-310 196.46,-304 202.46,-304 202.46,-304 299.54,-304 299.54,-304 305.54,-304 311.54,-310 311.54,-316 311.54,-316 311.54,-328 311.54,-328 311.54,-334 305.54,-340 299.54,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="251" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">airyKernel_off_diagonal</text>
 </a>
@@ -201,7 +201,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2335" xlink:title="theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2335" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2340" xlink:title="theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2340" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M382.79,-124C382.79,-124 335.21,-124 335.21,-124 329.21,-124 323.21,-118 323.21,-112 323.21,-112 323.21,-100 323.21,-100 323.21,-94 329.21,-88 335.21,-88 335.21,-88 382.79,-88 382.79,-88 388.79,-88 394.79,-94 394.79,-100 394.79,-100 394.79,-112 394.79,-112 394.79,-118 388.79,-124 382.79,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="359" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">contDiff_airy</text>
 </a>
@@ -216,7 +216,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2819" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2819" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2824" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2824" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M442.2,-340C442.2,-340 361.8,-340 361.8,-340 355.8,-340 349.8,-334 349.8,-328 349.8,-328 349.8,-316 349.8,-316 349.8,-310 355.8,-304 361.8,-304 361.8,-304 442.2,-304 442.2,-304 448.2,-304 454.2,-310 454.2,-316 454.2,-316 454.2,-328 454.2,-328 454.2,-334 448.2,-340 442.2,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="402" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">airyKernel_diagonal</text>
 </a>
@@ -261,7 +261,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2900" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2900" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2905" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2905" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M668.45,-340C668.45,-340 503.55,-340 503.55,-340 497.55,-340 491.55,-334 491.55,-328 491.55,-328 491.55,-316 491.55,-316 491.55,-310 497.55,-304 503.55,-304 503.55,-304 668.45,-304 668.45,-304 674.45,-304 680.45,-310 680.45,-316 680.45,-316 680.45,-328 680.45,-328 680.45,-334 674.45,-340 668.45,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="586" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">airyKernel_gram_integral_and_nonneg</text>
 </a>
@@ -288,7 +288,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2981" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2981" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L2986" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2986" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M856,-340C856,-340 710,-340 710,-340 704,-340 698,-334 698,-328 698,-328 698,-316 698,-316 698,-310 704,-304 710,-304 710,-304 856,-304 856,-304 862,-304 868,-310 868,-316 868,-316 868,-328 868,-328 868,-334 862,-340 856,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="783" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">integrableOn_airyKernel_diag_aux</text>
 </a>
@@ -321,7 +321,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L3058" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3058" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean#L3063" xlink:title="private theorem · Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:3063" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M412.59,-412C412.59,-412 319.41,-412 319.41,-412 313.41,-412 307.41,-406 307.41,-400 307.41,-400 307.41,-388 307.41,-388 307.41,-382 313.41,-376 319.41,-376 319.41,-376 412.59,-376 412.59,-376 418.59,-376 424.59,-382 424.59,-388 424.59,-388 424.59,-400 424.59,-400 424.59,-406 418.59,-412 412.59,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="366" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">airy_kernel_foundation</text>
 </a>

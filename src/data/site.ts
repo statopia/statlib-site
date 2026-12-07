@@ -16,7 +16,8 @@ export const site = {
     "empirical-process tools, high-dimensional concentration, low-rank matrix recovery, " +
     "matrix analysis, random-matrix limits including GUE Tracy–Widom, " +
     "exact regression inference, information theory, Markov-chain kernels, " +
-    "conformal prediction, and nonparametric estimation on top of Mathlib.",
+    "conformal prediction, nonparametric minimax rates, kernel learning, " +
+    "and Hilbert-valued inference on top of Mathlib.",
 };
 
 // Generated snapshot of statlib main. Run `npm run stats:refresh` from a local

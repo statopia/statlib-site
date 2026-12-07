@@ -1,6 +1,6 @@
 # StatFoundation — proof narratives
 
-331 headline result(s).
+327 headline result(s).
 
 - [appendCalibrationTestScore_last](appendCalibrationTestScore_last.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:93`
 - [appendCalibrationTestScoreProcess_last](appendCalibrationTestScoreProcess_last.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:100`
@@ -18,6 +18,7 @@
 - [chiSquared_expectation](chiSquared_expectation.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Probability/ChiSquared.lean:51`
 - [chiSquared_variance](chiSquared_variance.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Probability/ChiSquared.lean:180`
 - [chiSquaredPdfReal_eq_gamma](chiSquaredPdfReal_eq_gamma.md) — lemma, 2 decl(s) · `Statlib/StatFoundation/Probability/ChiSquared.lean:33`
+- [compact_positive_tikhonov_source_condition_bound](compact_positive_tikhonov_source_condition_bound.md) — theorem, 57 decl(s) · `Statlib/StatFoundation/BasicAnalysis/SpectralSourceCondition.lean:12`
 - [compactPositive_spectralAxis_sorted](compactPositive_spectralAxis_sorted.md) — theorem, 13 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1583`
 - [compactSelfAdjoint_tsum_expansion](compactSelfAdjoint_tsum_expansion.md) — theorem, 30 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1250`
 - [complete_implies_as](complete_implies_as.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1160`
@@ -80,14 +81,12 @@
 - [hasUniformlyAbsolutelyContinuousIntegral_of_inLpConvergence_one](hasUniformlyAbsolutelyContinuousIntegral_of_inLpConvergence_one.md) — theorem, 11 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:192`
 - [hasUniformlyAbsolutelyContinuousLpIntegral_of_inLpConvergence](hasUniformlyAbsolutelyContinuousLpIntegral_of_inLpConvergence.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/UniformIntegrability.lean:118`
 - [HasUnitVariance](HasUnitVariance.md) — structure, 2 decl(s) · `Statlib/StatFoundation/Vocabulary/RandomVariable.lean:41`
-- [hellingerDist_withDensity](hellingerDist_withDensity.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/InformationTheory/Hellinger.lean:18`
 - [hermite_span_dense_L2_standard](hermite_span_dense_L2_standard.md) — theorem, 13 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/Hermite.lean:684`
 - [hilbertCovarianceForm_comm](hilbertCovarianceForm_comm.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/RandomVariable/HilbertValue/Covariance.lean:19`
 - [hilbertCovarianceForm_integrability_bridge](hilbertCovarianceForm_integrability_bridge.md) — theorem, 3 decl(s) · `Statlib/StatFoundation/RandomVariable/HilbertValue/Covariance.lean:39`
 - [hilbertCovarianceForm_self_nonneg](hilbertCovarianceForm_self_nonneg.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/RandomVariable/HilbertValue/Covariance.lean:30`
 - [hmcKernel_invariant](hmcKernel_invariant.md) — theorem, 11 decl(s) · `Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:815`
 - [hmcKernel_markov](hmcKernel_markov.md) — theorem, 8 decl(s) · `Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:1310`
-- [hv_orthogonality](hv_orthogonality.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/RandomVariable/HilbertValue/Covariance.lean:55`
 - [inLpConvergence_congr](inLpConvergence_congr.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:935`
 - [inLpConvergence_iff_tendsto_Lp](inLpConvergence_iff_tendsto_Lp.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:1018`
 - [inLpConvergence_of_tendsto_eLpNorm](inLpConvergence_of_tendsto_eLpNorm.md) — theorem, 2 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:968`
@@ -220,17 +219,13 @@
 - [signedEmpiricalProcessSup](signedEmpiricalProcessSup.md) — noncomputable def, 2 decl(s) · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:84`
 - [smoothMax_expectation_comparison_bounded](smoothMax_expectation_comparison_bounded.md) — theorem, 10 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothComparison.lean:977`
 - [smoothMax_third_derivative_bounds](smoothMax_third_derivative_bounds.md) — theorem, 5 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/SmoothMax.lean:599`
-- [spectralDamping_bias_identity](spectralDamping_bias_identity.md) — theorem, 23 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2249`
 - [spectralDamping_hasSum](spectralDamping_hasSum.md) — lemma, 7 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2127`
 - [spectralEigenvalueAxis_downClosed](spectralEigenvalueAxis_downClosed.md) — lemma, 2 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:1404`
 - [spectralEllipsoid_entropyIntegral_le_of_polynomial_decay](spectralEllipsoid_entropyIntegral_le_of_polynomial_decay.md) — theorem, 63 decl(s) · `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:2274`
 - [spectralEllipsoid_logEntropy_le_l2](spectralEllipsoid_logEntropy_le_l2.md) — lemma, 34 decl(s) · `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:1503`
 - [spectralEllipsoid_logEntropy_le_of_polynomial_decay](spectralEllipsoid_logEntropy_le_of_polynomial_decay.md) — theorem, 60 decl(s) · `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:2178`
 - [spectralEllipsoid_logEntropy_le_of_tail](spectralEllipsoid_logEntropy_le_of_tail.md) — lemma, 18 decl(s) · `Statlib/StatFoundation/BasicAnalysis/SpectralEntropy.lean:492`
-- [spectralProjection_add_kernelComponent](spectralProjection_add_kernelComponent.md) — lemma, 5 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2058`
 - [spectralRegularizedSolution_hasSum](spectralRegularizedSolution_hasSum.md) — lemma, 7 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2098`
-- [spectralRegularizedSolution_normalEquation](spectralRegularizedSolution_normalEquation.md) — theorem, 12 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2149`
-- [spectralRegularizedSolution_T_eq_damping](spectralRegularizedSolution_T_eq_damping.md) — lemma, 8 decl(s) · `Statlib/StatFoundation/BasicAnalysis/CompactSelfAdjoint.lean:2134`
 - [split_conformal_score_miscoverage_bound_of_exchangeable](split_conformal_score_miscoverage_bound_of_exchangeable.md) — theorem, 20 decl(s) · `Statlib/StatFoundation/Statistics/Conformal.lean:356`
 - [standardizedPartialSumVec_tendstoInDistribution](standardizedPartialSumVec_tendstoInDistribution.md) — theorem, 21 decl(s) · `Statlib/StatFoundation/Convergence/CentralLimitTheorem/MaxType.lean:224`
 - [standardPi_logSobolev_smooth_finiteFisher](standardPi_logSobolev_smooth_finiteFisher.md) — theorem, 60 decl(s) · `Statlib/StatFoundation/RandomVariable/Gaussian/LogSobolev.lean:11830`
@@ -317,6 +312,7 @@
 - [TotalVariationConvergence](TotalVariationConvergence.md) — def, 3 decl(s) · `Statlib/StatFoundation/Convergence/AnalysisTools/ConvergenceModes.lean:145`
 - [u_statistic_asymptotic_normal_of_hoeffding_remainder](u_statistic_asymptotic_normal_of_hoeffding_remainder.md) — theorem, 7 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/UStatistic.lean:32`
 - [unbiased_derivative_eq_cov_score_vec](unbiased_derivative_eq_cov_score_vec.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/Statistics/Estimation/MultiParameter.lean:408`
+- [uncentered_covariance_and_score_bernstein](uncentered_covariance_and_score_bernstein.md) — theorem, 11 decl(s) · `Statlib/StatFoundation/RandomVariable/HilbertValue/UncenteredCovarianceScore.lean:12`
 - [uniform_deviation_finite_class](uniform_deviation_finite_class.md) — theorem, 4 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/UniformDeviationFiniteClass.lean:10`
 - [uniform_strong_law](uniform_strong_law.md) — theorem, 14 decl(s) · `Statlib/StatFoundation/Convergence/LawOfLargeNumbers/UniformStrongLaw.lean:408`
 - [uniformDeviation_le_two_rademacherComplexity](uniformDeviation_le_two_rademacherComplexity.md) — theorem, 6 decl(s) · `Statlib/StatFoundation/EmpiricalProcess/Symmetrization.lean:1600`

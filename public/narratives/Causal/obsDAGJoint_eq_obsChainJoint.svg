@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L36" xlink:title="abbrev · Statlib/Causal/SCM/Vocabulary.lean:36" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L36" xlink:title="abbrev · Statlib/Causal/SCM/Vocabulary.lean:36" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M207.46,-52C207.46,-52 166.54,-52 166.54,-52 160.54,-52 154.54,-46 154.54,-40 154.54,-40 154.54,-28 154.54,-28 154.54,-22 160.54,-16 166.54,-16 166.54,-16 207.46,-16 207.46,-16 213.46,-16 219.46,-22 219.46,-28 219.46,-28 219.46,-40 219.46,-40 219.46,-46 213.46,-52 207.46,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="187" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">ParentMap</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L42" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:42" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L42" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:42" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M84.45,-124C84.45,-124 53.55,-124 53.55,-124 47.55,-124 41.55,-118 41.55,-112 41.55,-112 41.55,-100 41.55,-100 41.55,-94 47.55,-88 53.55,-88 53.55,-88 84.45,-88 84.45,-88 90.45,-88 96.45,-94 96.45,-100 96.45,-100 96.45,-112 96.45,-112 96.45,-118 90.45,-124 84.45,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="69" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">IsAcyclic</text>
 </a>
@@ -42,7 +42,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L76" xlink:title="structure · Statlib/Causal/SCM/Vocabulary.lean:76" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L76" xlink:title="structure · Statlib/Causal/SCM/Vocabulary.lean:76" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M78.18,-268C78.18,-268 27.82,-268 27.82,-268 21.82,-268 15.82,-262 15.82,-256 15.82,-256 15.82,-244 15.82,-244 15.82,-238 21.82,-232 27.82,-232 27.82,-232 78.18,-232 78.18,-232 84.18,-232 90.18,-238 90.18,-244 90.18,-244 90.18,-256 90.18,-256 90.18,-262 84.18,-268 78.18,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="53" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">CausalModel</text>
 </a>
@@ -63,7 +63,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalSoundness.lean#L73" xlink:title="noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:73" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalSoundness.lean#L73" xlink:title="noncomputable def · Statlib/Causal/SCM/ObservationalSoundness.lean:73" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M78.46,-340C78.46,-340 27.54,-340 27.54,-340 21.54,-340 15.54,-334 15.54,-328 15.54,-328 15.54,-316 15.54,-316 15.54,-310 21.54,-304 27.54,-304 27.54,-304 78.46,-304 78.46,-304 84.46,-304 90.46,-310 90.46,-316 90.46,-316 90.46,-328 90.46,-328 90.46,-334 84.46,-340 78.46,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="53" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">obsDAGJoint</text>
 </a>
@@ -78,7 +78,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/DoConditionalLaws.lean#L48" xlink:title="def · Statlib/Causal/SCM/DoConditionalLaws.lean:48" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/DoConditionalLaws.lean#L48" xlink:title="def · Statlib/Causal/SCM/DoConditionalLaws.lean:48" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M292,-196C292,-196 262,-196 262,-196 256,-196 250,-190 250,-184 250,-184 250,-172 250,-172 250,-166 256,-160 262,-160 262,-160 292,-160 292,-160 298,-160 304,-166 304,-172 304,-172 304,-184 304,-184 304,-190 298,-196 292,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="277" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">chainPA</text>
 </a>
@@ -93,7 +93,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L47" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:47" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L47" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:47" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M294.24,-124C294.24,-124 217.76,-124 217.76,-124 211.76,-124 205.76,-118 205.76,-112 205.76,-112 205.76,-100 205.76,-100 205.76,-94 211.76,-88 217.76,-88 217.76,-88 294.24,-88 294.24,-88 300.24,-88 306.24,-94 306.24,-100 306.24,-100 306.24,-112 306.24,-112 306.24,-118 300.24,-124 294.24,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="256" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">IsTopologicalOrder</text>
 </a>
@@ -108,7 +108,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Vocabulary.lean#L39" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:39" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Vocabulary.lean#L39" xlink:title="def · Statlib/Causal/SCM/Vocabulary.lean:39" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M156,-124C156,-124 126,-124 126,-124 120,-124 114,-118 114,-112 114,-112 114,-100 114,-100 114,-94 120,-88 126,-88 126,-88 156,-88 156,-88 162,-88 168,-94 168,-100 168,-100 168,-112 168,-112 168,-118 162,-124 156,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="141" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">pathEnd</text>
 </a>
@@ -117,7 +117,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/Theorems.lean#L47" xlink:title="theorem · Statlib/Causal/SCM/Theorems.lean:47" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/Theorems.lean#L47" xlink:title="theorem · Statlib/Causal/SCM/Theorems.lean:47" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M220.09,-196C220.09,-196 101.91,-196 101.91,-196 95.91,-196 89.91,-190 89.91,-184 89.91,-184 89.91,-172 89.91,-172 89.91,-166 95.91,-160 101.91,-160 101.91,-160 220.09,-160 220.09,-160 226.09,-160 232.09,-166 232.09,-172 232.09,-172 232.09,-184 232.09,-184 232.09,-190 226.09,-196 220.09,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="161" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">acyclic_of_topological_order</text>
 </a>
@@ -150,7 +150,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/DoConditionalLaws.lean#L53" xlink:title="theorem · Statlib/Causal/SCM/DoConditionalLaws.lean:53" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/DoConditionalLaws.lean#L53" xlink:title="theorem · Statlib/Causal/SCM/DoConditionalLaws.lean:53" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M191.41,-268C191.41,-268 126.59,-268 126.59,-268 120.59,-268 114.59,-262 114.59,-256 114.59,-256 114.59,-244 114.59,-244 114.59,-238 120.59,-232 126.59,-232 126.59,-232 191.41,-232 191.41,-232 197.41,-232 203.41,-238 203.41,-244 203.41,-244 203.41,-256 203.41,-256 203.41,-262 197.41,-268 191.41,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="159" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">acyclic_chainPA</text>
 </a>
@@ -177,7 +177,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalChain.lean#L149" xlink:title="noncomputable def · Statlib/Causal/SCM/ObservationalChain.lean:149" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalChain.lean#L149" xlink:title="noncomputable def · Statlib/Causal/SCM/ObservationalChain.lean:149" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M195.14,-340C195.14,-340 120.86,-340 120.86,-340 114.86,-340 108.86,-334 108.86,-328 108.86,-328 108.86,-316 108.86,-316 108.86,-310 114.86,-304 120.86,-304 120.86,-304 195.14,-304 195.14,-304 201.14,-304 207.14,-310 207.14,-316 207.14,-316 207.14,-328 207.14,-328 207.14,-334 201.14,-340 195.14,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="158" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">chainCausalModel</text>
 </a>
@@ -204,7 +204,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalChain.lean#L119" xlink:title="noncomputable def · Statlib/Causal/SCM/ObservationalChain.lean:119" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalChain.lean#L119" xlink:title="noncomputable def · Statlib/Causal/SCM/ObservationalChain.lean:119" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M292.69,-340C292.69,-340 237.31,-340 237.31,-340 231.31,-340 225.31,-334 225.31,-328 225.31,-328 225.31,-316 225.31,-316 225.31,-310 231.31,-304 237.31,-304 237.31,-304 292.69,-304 292.69,-304 298.69,-304 304.69,-310 304.69,-316 304.69,-316 304.69,-328 304.69,-328 304.69,-334 298.69,-340 292.69,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="265" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">obsChainJoint</text>
 </a>
@@ -213,7 +213,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalChain.lean#L132" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalChain.lean:132" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalChain.lean#L132" xlink:title="private lemma · Statlib/Causal/SCM/ObservationalChain.lean:132" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M399.69,-340C399.69,-340 334.31,-340 334.31,-340 328.31,-340 322.31,-334 322.31,-328 322.31,-328 322.31,-316 322.31,-316 322.31,-310 328.31,-304 334.31,-304 334.31,-304 399.69,-304 399.69,-304 405.69,-304 411.69,-310 411.69,-316 411.69,-316 411.69,-328 411.69,-328 411.69,-334 405.69,-340 399.69,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="367" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">sum_congr_univ</text>
 </a>
@@ -222,7 +222,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Causal/SCM/ObservationalChain.lean#L160" xlink:title="theorem · Statlib/Causal/SCM/ObservationalChain.lean:160" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Causal/SCM/ObservationalChain.lean#L160" xlink:title="theorem · Statlib/Causal/SCM/ObservationalChain.lean:160" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M279.27,-412C279.27,-412 142.73,-412 142.73,-412 136.73,-412 130.73,-406 130.73,-400 130.73,-400 130.73,-388 130.73,-388 130.73,-382 136.73,-376 142.73,-376 142.73,-376 279.27,-376 279.27,-376 285.27,-376 291.27,-382 291.27,-388 291.27,-388 291.27,-400 291.27,-400 291.27,-406 285.27,-412 279.27,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="211" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">obsDAGJoint_eq_obsChainJoint</text>
 </a>

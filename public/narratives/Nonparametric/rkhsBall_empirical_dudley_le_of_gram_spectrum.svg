@@ -28,7 +28,7 @@
 <!-- n9 -->
 <g id="node1" class="node">
 <title>n9</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L13" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:13" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/Norms.lean#L13" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:13" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M108.23,-52C108.23,-52 71.77,-52 71.77,-52 65.77,-52 59.77,-46 59.77,-40 59.77,-40 59.77,-28 59.77,-28 59.77,-22 65.77,-16 71.77,-16 71.77,-16 108.23,-16 108.23,-16 114.23,-16 120.23,-22 120.23,-28 120.23,-28 120.23,-40 120.23,-40 120.23,-46 114.23,-52 108.23,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="90" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">l2NormSq</text>
 </a>
@@ -37,7 +37,7 @@
 <!-- n10 -->
 <g id="node2" class="node">
 <title>n10</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L89" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:89" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/Norms.lean#L89" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:89" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M165.64,-124C165.64,-124 86.36,-124 86.36,-124 80.36,-124 74.36,-118 74.36,-112 74.36,-112 74.36,-100 74.36,-100 74.36,-94 80.36,-88 86.36,-88 86.36,-88 165.64,-88 165.64,-88 171.64,-88 177.64,-94 177.64,-100 177.64,-100 177.64,-112 177.64,-112 177.64,-118 171.64,-124 165.64,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="126" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">euclidean_norm_sq</text>
 </a>
@@ -52,7 +52,7 @@
 <!-- n11 -->
 <g id="node3" class="node">
 <title>n11</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L95" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:95" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/Norms.lean#L95" xlink:title="lemma · Statlib/HighDim/Vocabulary/Norms.lean:95" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M119.92,-196C119.92,-196 40.08,-196 40.08,-196 34.08,-196 28.08,-190 28.08,-184 28.08,-184 28.08,-172 28.08,-172 28.08,-166 34.08,-160 40.08,-160 40.08,-160 119.92,-160 119.92,-160 125.92,-160 131.92,-166 131.92,-172 131.92,-172 131.92,-184 131.92,-184 131.92,-190 125.92,-196 119.92,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="80" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">euclidean_norm_eq</text>
 </a>
@@ -73,7 +73,7 @@
 <!-- n17 -->
 <g id="node4" class="node">
 <title>n17</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HighDim/Vocabulary/Norms.lean#L109" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:109" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HighDim/Vocabulary/Norms.lean#L109" xlink:title="noncomputable def · Statlib/HighDim/Vocabulary/Norms.lean:109" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M206.13,-196C206.13,-196 161.87,-196 161.87,-196 155.87,-196 149.87,-190 149.87,-184 149.87,-184 149.87,-172 149.87,-172 149.87,-166 155.87,-160 161.87,-160 161.87,-160 206.13,-160 206.13,-160 212.13,-160 218.13,-166 218.13,-172 218.13,-172 218.13,-184 218.13,-184 218.13,-190 212.13,-196 206.13,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="184" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">toEuclidean</text>
 </a>
@@ -82,7 +82,7 @@
 <!-- n0 -->
 <g id="node5" class="node">
 <title>n0</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/RKHS.lean#L16" xlink:title="structure · Statlib/Nonparametric/Vocabulary/RKHS.lean:16" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/RKHS.lean#L16" xlink:title="structure · Statlib/Nonparametric/Vocabulary/RKHS.lean:16" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M1032.51,-52C1032.51,-52 985.49,-52 985.49,-52 979.49,-52 973.49,-46 973.49,-40 973.49,-40 973.49,-28 973.49,-28 973.49,-22 979.49,-16 985.49,-16 985.49,-16 1032.51,-16 1032.51,-16 1038.51,-16 1044.51,-22 1044.51,-28 1044.51,-28 1044.51,-40 1044.51,-40 1044.51,-46 1038.51,-52 1032.51,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="1009" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">RKHSModel</text>
 </a>
@@ -91,7 +91,7 @@
 <!-- n1 -->
 <g id="node6" class="node">
 <title>n1</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Spectral/Embedding.lean#L370" xlink:title="noncomputable def · Statlib/Nonparametric/Spectral/Embedding.lean:370" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Spectral/Embedding.lean#L370" xlink:title="noncomputable def · Statlib/Nonparametric/Spectral/Embedding.lean:370" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1082.85,-124C1082.85,-124 1019.15,-124 1019.15,-124 1013.15,-124 1007.15,-118 1007.15,-112 1007.15,-112 1007.15,-100 1007.15,-100 1007.15,-94 1013.15,-88 1019.15,-88 1019.15,-88 1082.85,-88 1082.85,-88 1088.85,-88 1094.85,-94 1094.85,-100 1094.85,-100 1094.85,-112 1094.85,-112 1094.85,-118 1088.85,-124 1082.85,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1051" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">sampleOperator</text>
 </a>
@@ -106,7 +106,7 @@
 <!-- n2 -->
 <g id="node7" class="node">
 <title>n2</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Spectral/Embedding.lean#L379" xlink:title="noncomputable def · Statlib/Nonparametric/Spectral/Embedding.lean:379" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Spectral/Embedding.lean#L379" xlink:title="noncomputable def · Statlib/Nonparametric/Spectral/Embedding.lean:379" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1182.35,-196C1182.35,-196 1093.65,-196 1093.65,-196 1087.65,-196 1081.65,-190 1081.65,-184 1081.65,-184 1081.65,-172 1081.65,-172 1081.65,-166 1087.65,-160 1093.65,-160 1093.65,-160 1182.35,-160 1182.35,-160 1188.35,-160 1194.35,-166 1194.35,-172 1194.35,-172 1194.35,-184 1194.35,-184 1194.35,-190 1188.35,-196 1182.35,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1138" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">sampleGramOperator</text>
 </a>
@@ -127,7 +127,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L16" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L16" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:16" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M309.68,-269.2C309.68,-269.2 254.32,-269.2 254.32,-269.2 248.32,-269.2 242.32,-263.2 242.32,-257.2 242.32,-257.2 242.32,-245.2 242.32,-245.2 242.32,-239.2 248.32,-233.2 254.32,-233.2 254.32,-233.2 309.68,-233.2 309.68,-233.2 315.68,-233.2 321.68,-239.2 321.68,-245.2 321.68,-245.2 321.68,-257.2 321.68,-257.2 321.68,-263.2 315.68,-269.2 309.68,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="282" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">FunctionClass</text>
 </a>
@@ -136,7 +136,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/RKHS.lean#L24" xlink:title="def · Statlib/Nonparametric/Vocabulary/RKHS.lean:24" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/RKHS.lean#L24" xlink:title="def · Statlib/Nonparametric/Vocabulary/RKHS.lean:24" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M617,-341.2C617,-341.2 587,-341.2 587,-341.2 581,-341.2 575,-335.2 575,-329.2 575,-329.2 575,-317.2 575,-317.2 575,-311.2 581,-305.2 587,-305.2 587,-305.2 617,-305.2 617,-305.2 623,-305.2 629,-311.2 629,-317.2 629,-317.2 629,-329.2 629,-329.2 629,-335.2 623,-341.2 617,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="602" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">rkhsBall</text>
 </a>
@@ -157,7 +157,7 @@
 <!-- n12 -->
 <g id="node10" class="node">
 <title>n12</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Estimator.lean#L28" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Estimator.lean:28" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Estimator.lean#L28" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Estimator.lean:28" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M715,-124C715,-124 685,-124 685,-124 679,-124 673,-118 673,-112 673,-112 673,-100 673,-100 673,-94 679,-88 685,-88 685,-88 715,-88 715,-88 721,-88 727,-94 727,-100 727,-100 727,-112 727,-112 727,-118 721,-124 715,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="700" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">bias</text>
 </a>
@@ -166,7 +166,7 @@
 <!-- n13 -->
 <g id="node11" class="node">
 <title>n13</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L23" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L23" xlink:title="structure · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:23" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M749.96,-196C749.96,-196 704.04,-196 704.04,-196 698.04,-196 692.04,-190 692.04,-184 692.04,-184 692.04,-172 692.04,-172 692.04,-166 698.04,-160 704.04,-160 704.04,-160 749.96,-160 749.96,-160 755.96,-160 761.96,-166 761.96,-172 761.96,-172 761.96,-184 761.96,-184 761.96,-190 755.96,-196 749.96,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="727" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">DenseLayer</text>
 </a>
@@ -181,7 +181,7 @@
 <!-- n14 -->
 <g id="node12" class="node">
 <title>n14</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L30" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean#L30" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/NeuralNetwork.lean:30" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M750,-269.2C750,-269.2 720,-269.2 720,-269.2 714,-269.2 708,-263.2 708,-257.2 708,-257.2 708,-245.2 708,-245.2 708,-239.2 714,-233.2 720,-233.2 720,-233.2 750,-233.2 750,-233.2 756,-233.2 762,-239.2 762,-245.2 762,-245.2 762,-257.2 762,-257.2 762,-263.2 756,-269.2 750,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="735" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">apply</text>
 </a>
@@ -202,7 +202,7 @@
 <!-- n15 -->
 <g id="node13" class="node">
 <title>n15</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Spectral/Embedding.lean#L850" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:850" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Spectral/Embedding.lean#L850" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:850" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1101.98,-269.2C1101.98,-269.2 1006.02,-269.2 1006.02,-269.2 1000.02,-269.2 994.02,-263.2 994.02,-257.2 994.02,-257.2 994.02,-245.2 994.02,-245.2 994.02,-239.2 1000.02,-233.2 1006.02,-233.2 1006.02,-233.2 1101.98,-233.2 1101.98,-233.2 1107.98,-233.2 1113.98,-239.2 1113.98,-245.2 1113.98,-245.2 1113.98,-257.2 1113.98,-257.2 1113.98,-263.2 1107.98,-269.2 1101.98,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1054" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">adjoint_eigen_norm_sq</text>
 </a>
@@ -229,7 +229,7 @@
 <!-- n16 -->
 <g id="node14" class="node">
 <title>n16</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Spectral/Embedding.lean#L881" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:881" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Spectral/Embedding.lean#L881" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:881" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1155.16,-341.2C1155.16,-341.2 1060.84,-341.2 1060.84,-341.2 1054.84,-341.2 1048.84,-335.2 1048.84,-329.2 1048.84,-329.2 1048.84,-317.2 1048.84,-317.2 1048.84,-311.2 1054.84,-305.2 1060.84,-305.2 1060.84,-305.2 1155.16,-305.2 1155.16,-305.2 1161.16,-305.2 1167.16,-311.2 1167.16,-317.2 1167.16,-317.2 1167.16,-329.2 1167.16,-329.2 1167.16,-335.2 1161.16,-341.2 1155.16,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1108" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">coord_bound_of_eigen</text>
 </a>
@@ -262,7 +262,7 @@
 <!-- n18 -->
 <g id="node15" class="node">
 <title>n18</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Spectral/Embedding.lean#L975" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:975" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Spectral/Embedding.lean#L975" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:975" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M924.32,-269.2C924.32,-269.2 811.68,-269.2 811.68,-269.2 805.68,-269.2 799.68,-263.2 799.68,-257.2 799.68,-257.2 799.68,-245.2 799.68,-245.2 799.68,-239.2 805.68,-233.2 811.68,-233.2 811.68,-233.2 924.32,-233.2 924.32,-233.2 930.32,-233.2 936.32,-239.2 936.32,-245.2 936.32,-245.2 936.32,-257.2 936.32,-257.2 936.32,-263.2 930.32,-269.2 924.32,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="868" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">exists_grid_close_endpoint</text>
 </a>
@@ -271,7 +271,7 @@
 <!-- n19 -->
 <g id="node16" class="node">
 <title>n19</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Spectral/Embedding.lean#L1045" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:1045" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Spectral/Embedding.lean#L1045" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:1045" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M472.21,-269.2C472.21,-269.2 351.79,-269.2 351.79,-269.2 345.79,-269.2 339.79,-263.2 339.79,-257.2 339.79,-257.2 339.79,-245.2 339.79,-245.2 339.79,-239.2 345.79,-233.2 351.79,-233.2 351.79,-233.2 472.21,-233.2 472.21,-233.2 478.21,-233.2 484.21,-239.2 484.21,-245.2 484.21,-245.2 484.21,-257.2 484.21,-257.2 484.21,-263.2 478.21,-269.2 472.21,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="412" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">norm_le_of_axis_abs_bound</text>
 </a>
@@ -292,7 +292,7 @@
 <!-- n20 -->
 <g id="node17" class="node">
 <title>n20</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Spectral/Embedding.lean#L960" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:960" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Spectral/Embedding.lean#L960" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:960" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M677.59,-269.2C677.59,-269.2 534.41,-269.2 534.41,-269.2 528.41,-269.2 522.41,-263.2 522.41,-257.2 522.41,-257.2 522.41,-245.2 522.41,-245.2 522.41,-239.2 528.41,-233.2 534.41,-233.2 534.41,-233.2 677.59,-233.2 677.59,-233.2 683.59,-233.2 689.59,-239.2 689.59,-245.2 689.59,-245.2 689.59,-257.2 689.59,-257.2 689.59,-263.2 683.59,-269.2 677.59,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="606" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">orthonormalBasis_repr_norm_sub</text>
 </a>
@@ -307,7 +307,7 @@
 <!-- n21 -->
 <g id="node18" class="node">
 <title>n21</title>
-<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Spectral/Embedding.lean#L1090" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:1090" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Spectral/Embedding.lean#L1090" xlink:title="private lemma · Statlib/Nonparametric/Spectral/Embedding.lean:1090" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M911.21,-341.2C911.21,-341.2 800.79,-341.2 800.79,-341.2 794.79,-341.2 788.79,-335.2 788.79,-329.2 788.79,-329.2 788.79,-317.2 788.79,-317.2 788.79,-311.2 794.79,-305.2 800.79,-305.2 800.79,-305.2 911.21,-305.2 911.21,-305.2 917.21,-305.2 923.21,-311.2 923.21,-317.2 923.21,-317.2 923.21,-329.2 923.21,-329.2 923.21,-335.2 917.21,-341.2 911.21,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="856" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">grid_cover_of_tight_bound</text>
 </a>
@@ -370,7 +370,7 @@
 <!-- n22 -->
 <g id="node19" class="node">
 <title>n22</title>
-<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Spectral/Embedding.lean#L1343" xlink:title="theorem · Statlib/Nonparametric/Spectral/Embedding.lean:1343" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Spectral/Embedding.lean#L1343" xlink:title="theorem · Statlib/Nonparametric/Spectral/Embedding.lean:1343" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1222.39,-413.2C1222.39,-413.2 993.61,-413.2 993.61,-413.2 987.61,-413.2 981.61,-407.2 981.61,-401.2 981.61,-401.2 981.61,-389.2 981.61,-389.2 981.61,-383.2 987.61,-377.2 993.61,-377.2 993.61,-377.2 1222.39,-377.2 1222.39,-377.2 1228.39,-377.2 1234.39,-383.2 1234.39,-389.2 1234.39,-389.2 1234.39,-401.2 1234.39,-401.2 1234.39,-407.2 1228.39,-413.2 1222.39,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1108" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">rkhsBall_empirical_logEntropy_le_of_gram_spectrum</text>
 </a>
@@ -433,7 +433,7 @@
 <!-- n3 -->
 <g id="node21" class="node">
 <title>n3</title>
-<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean#L75" xlink:title="def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:75" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean#L75" xlink:title="def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:75" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1375,-196C1375,-196 1345,-196 1345,-196 1339,-196 1333,-190 1333,-184 1333,-184 1333,-172 1333,-172 1333,-166 1339,-160 1345,-160 1345,-160 1375,-160 1375,-160 1381,-160 1387,-166 1387,-172 1387,-172 1387,-184 1387,-184 1387,-190 1381,-196 1375,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1360" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">IsCover</text>
 </a>
@@ -448,7 +448,7 @@
 <!-- n4 -->
 <g id="node22" class="node">
 <title>n4</title>
-<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean#L81" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:81" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean#L81" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:81" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1407.68,-269.2C1407.68,-269.2 1342.32,-269.2 1342.32,-269.2 1336.32,-269.2 1330.32,-263.2 1330.32,-257.2 1330.32,-257.2 1330.32,-245.2 1330.32,-245.2 1330.32,-239.2 1336.32,-233.2 1342.32,-233.2 1342.32,-233.2 1407.68,-233.2 1407.68,-233.2 1413.68,-233.2 1419.68,-239.2 1419.68,-245.2 1419.68,-245.2 1419.68,-257.2 1419.68,-257.2 1419.68,-263.2 1413.68,-269.2 1407.68,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1375" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">coveringNumber</text>
 </a>
@@ -463,7 +463,7 @@
 <!-- n5 -->
 <g id="node23" class="node">
 <title>n5</title>
-<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean#L85" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:85" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean#L85" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:85" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1419.9,-341.2C1419.9,-341.2 1380.1,-341.2 1380.1,-341.2 1374.1,-341.2 1368.1,-335.2 1368.1,-329.2 1368.1,-329.2 1368.1,-317.2 1368.1,-317.2 1368.1,-311.2 1374.1,-305.2 1380.1,-305.2 1380.1,-305.2 1419.9,-305.2 1419.9,-305.2 1425.9,-305.2 1431.9,-311.2 1431.9,-317.2 1431.9,-317.2 1431.9,-329.2 1431.9,-329.2 1431.9,-335.2 1425.9,-341.2 1419.9,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1400" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">logEntropy</text>
 </a>
@@ -478,7 +478,7 @@
 <!-- n23 -->
 <g id="node20" class="node">
 <title>n23</title>
-<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Spectral/Embedding.lean#L1615" xlink:title="theorem · Statlib/Nonparametric/Spectral/Embedding.lean:1615" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Spectral/Embedding.lean#L1615" xlink:title="theorem · Statlib/Nonparametric/Spectral/Embedding.lean:1615" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M1262.22,-486.4C1262.22,-486.4 1051.78,-486.4 1051.78,-486.4 1045.78,-486.4 1039.78,-480.4 1039.78,-474.4 1039.78,-474.4 1039.78,-462.4 1039.78,-462.4 1039.78,-456.4 1045.78,-450.4 1051.78,-450.4 1051.78,-450.4 1262.22,-450.4 1262.22,-450.4 1268.22,-450.4 1274.22,-456.4 1274.22,-462.4 1274.22,-462.4 1274.22,-474.4 1274.22,-474.4 1274.22,-480.4 1268.22,-486.4 1262.22,-486.4"/>
 <text xml:space="preserve" text-anchor="middle" x="1157" y="-465.4" font-family="Helvetica,sans-Serif" font-size="10.00">rkhsBall_empirical_dudley_le_of_gram_spectrum</text>
 </a>
@@ -517,7 +517,7 @@
 <!-- n6 -->
 <g id="node24" class="node">
 <title>n6</title>
-<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean#L101" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:101" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean#L101" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/CoveringNumbers.lean:101" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1419.64,-413.2C1419.64,-413.2 1330.36,-413.2 1330.36,-413.2 1324.36,-413.2 1318.36,-407.2 1318.36,-401.2 1318.36,-401.2 1318.36,-389.2 1318.36,-389.2 1318.36,-383.2 1324.36,-377.2 1330.36,-377.2 1330.36,-377.2 1419.64,-377.2 1419.64,-377.2 1425.64,-377.2 1431.64,-383.2 1431.64,-389.2 1431.64,-389.2 1431.64,-401.2 1431.64,-401.2 1431.64,-407.2 1425.64,-413.2 1419.64,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="1375" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">dudleyEntropyIntegral</text>
 </a>

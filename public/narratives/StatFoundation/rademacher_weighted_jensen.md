@@ -5,11 +5,11 @@ Closure: 7 declarations across 2 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  ◆ `rademacherSign` — def · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:50`  _(also used by 32: l1_linear_rademacher_complexity_bound, finite_l1_quadratic_rademacher_coord_bound, finite_l1_quadratic_rademacher_coord_energy_bound, …)_
+  ◆ `rademacherSign` — def · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:50`  _(also used by 36: l1_linear_rademacher_complexity_bound, finite_l1_quadratic_rademacher_coord_bound, finite_l1_quadratic_rademacher_coord_energy_bound, …)_
   · `sqrt_weighted_mean_le` — lemma · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:133`
         · `sum_prod_bool` — private lemma · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:50`
       · `rademacher_sign_sum_mul` — lemma · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:55`
-    · `rademacher_sum_sq_mean` — lemma · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:96`  _(also used by 1: tsum_rademacher_weighted_second_moment)_
+    · `rademacher_sum_sq_mean` — lemma · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:96`  _(also used by 2: empirical_localized_rademacher_le_gram_spectrum, tsum_rademacher_weighted_second_moment)_
   · `rademacher_weighted_second_moment_eq` — lemma · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:148`
 ★ `rademacher_weighted_jensen` — theorem · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:195` **← headline**
 

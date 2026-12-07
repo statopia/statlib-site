@@ -21,12 +21,15 @@ const libraryLeanByTopic: Record<string, string[]> = {
   "empirical-processes": ["rademacher_generalization_bound"],
   "matrix-analysis": ["trace_exp_add_log_concave"],
   "hd-concentration": ["matrix_bernstein", "gaussianMax_kolmogorov_comparison"],
-  covariance: ["marchenko_pastur_convergence"],
+  covariance: ["marchenko_pastur_convergence", "empirical_covariance_operator_bernstein"],
   "hd-regression": [
     "tendsto_measure_debiasedLasso_standardWaldCI_coverage_iidScoreSum_real",
     "lasso_infinity_norm_error_bound",
   ],
-  spectral: ["gue_largest_eigenvalue_tracy_widom_limit"],
+  spectral: [
+    "gue_largest_eigenvalue_tracy_widom_limit",
+    "gue_spectral_norm_tracy_widom_calibration",
+  ],
   "nonparametric-approximation": [
     "unit_cube_bspline_high_order_holder_smooth_uniform_sieve_approximation_rate",
   ],
@@ -34,6 +37,16 @@ const libraryLeanByTopic: Record<string, string[]> = {
     "kernel_density_l1_error_concentration",
     "exists_nonexpansive_density_projection",
   ],
+  "nonparametric-minimax": [
+    "unit_cube_holder_density_minimax_rate",
+    "unit_cube_holder_regression_minimax_rate",
+  ],
+  "kernel-learning": [
+    "gaussian_krr_source_capacity_risk_rate",
+    "bounded_random_design_ridge_population_risk",
+  ],
+  "functional-data": ["hilbert_mean_empirical_bernstein_confidence_ball"],
+  "kernel-testing": ["universal_kernel_mmd_strong_consistency"],
 };
 
 const catalog = new Map<string, SelectedResult>();

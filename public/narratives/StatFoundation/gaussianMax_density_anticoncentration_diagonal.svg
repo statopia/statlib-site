@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/MaxType.lean#L34" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/MaxType.lean:34" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/MaxType.lean#L34" xlink:title="noncomputable def · Statlib/StatFoundation/Vocabulary/MaxType.lean:34" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M66.06,-196C66.06,-196 27.94,-196 27.94,-196 21.94,-196 15.94,-190 15.94,-184 15.94,-184 15.94,-172 15.94,-172 15.94,-166 21.94,-160 27.94,-160 27.94,-160 66.06,-160 66.06,-160 72.06,-160 78.06,-166 78.06,-172 78.06,-172 78.06,-184 78.06,-184 78.06,-190 72.06,-196 66.06,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="47" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">maxCoord</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean#L25" xlink:title="noncomputable abbrev · Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:25" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean#L25" xlink:title="noncomputable abbrev · Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:25" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M199.47,-196C199.47,-196 108.53,-196 108.53,-196 102.53,-196 96.53,-190 96.53,-184 96.53,-184 96.53,-172 96.53,-172 96.53,-166 102.53,-160 108.53,-160 108.53,-160 199.47,-160 199.47,-160 205.47,-160 211.47,-166 211.47,-172 211.47,-172 211.47,-184 211.47,-184 211.47,-190 205.47,-196 199.47,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="154" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">finiteCoordinateVector</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Vocabulary/Resampling.lean#L36" xlink:title="def · Statlib/StatFoundation/Vocabulary/Resampling.lean:36" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Vocabulary/Resampling.lean#L36" xlink:title="def · Statlib/StatFoundation/Vocabulary/Resampling.lean:36" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M150.03,-124C150.03,-124 27.97,-124 27.97,-124 21.97,-124 15.97,-118 15.97,-112 15.97,-112 15.97,-100 15.97,-100 15.97,-94 21.97,-88 27.97,-88 27.97,-88 150.03,-88 150.03,-88 156.03,-88 162.03,-94 162.03,-100 162.03,-100 162.03,-112 162.03,-112 162.03,-118 156.03,-124 150.03,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="89" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">HasIntervalAntiConcentration</text>
 </a>
@@ -45,7 +45,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/Resampling/AntiConcentration.lean#L22" xlink:title="theorem · Statlib/StatFoundation/Convergence/Resampling/AntiConcentration.lean:22" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/Resampling/AntiConcentration.lean#L22" xlink:title="theorem · Statlib/StatFoundation/Convergence/Resampling/AntiConcentration.lean:22" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M435.17,-196C435.17,-196 260.83,-196 260.83,-196 254.83,-196 248.83,-190 248.83,-184 248.83,-184 248.83,-172 248.83,-172 248.83,-166 254.83,-160 260.83,-160 260.83,-160 435.17,-160 435.17,-160 441.17,-160 447.17,-166 447.17,-172 447.17,-172 447.17,-184 447.17,-184 447.17,-190 441.17,-196 435.17,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="348" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">gaussianReal_interval_antiConcentration</text>
 </a>
@@ -60,7 +60,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L33" xlink:title="abbrev · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L33" xlink:title="abbrev · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M595.74,-52C595.74,-52 544.26,-52 544.26,-52 538.26,-52 532.26,-46 532.26,-40 532.26,-40 532.26,-28 532.26,-28 532.26,-22 538.26,-16 544.26,-16 544.26,-16 595.74,-16 595.74,-16 601.74,-16 607.74,-22 607.74,-28 607.74,-28 607.74,-40 607.74,-40 607.74,-46 601.74,-52 595.74,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="570" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">standardReal</text>
 </a>
@@ -69,7 +69,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L389" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:389" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L389" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:389" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M360.11,-124C360.11,-124 211.89,-124 211.89,-124 205.89,-124 199.89,-118 199.89,-112 199.89,-112 199.89,-100 199.89,-100 199.89,-94 205.89,-88 211.89,-88 211.89,-88 360.11,-88 360.11,-88 366.11,-88 372.11,-94 372.11,-100 372.11,-100 372.11,-112 372.11,-112 372.11,-118 366.11,-124 360.11,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="286" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">standardReal_const_mul_gaussian</text>
 </a>
@@ -84,7 +84,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean#L47" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:47" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean#L47" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:47" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M516.15,-124C516.15,-124 401.85,-124 401.85,-124 395.85,-124 389.85,-118 389.85,-112 389.85,-112 389.85,-100 389.85,-100 389.85,-94 395.85,-88 401.85,-88 401.85,-88 516.15,-88 516.15,-88 522.15,-88 528.15,-94 528.15,-100 528.15,-100 528.15,-112 528.15,-112 528.15,-118 522.15,-124 516.15,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="459" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">max_cdf_product_gaussian</text>
 </a>
@@ -93,7 +93,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L180" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:180" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L180" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:180" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M726.1,-124C726.1,-124 557.9,-124 557.9,-124 551.9,-124 545.9,-118 545.9,-112 545.9,-112 545.9,-100 545.9,-100 545.9,-94 551.9,-88 557.9,-88 557.9,-88 726.1,-88 726.1,-88 732.1,-88 738.1,-94 738.1,-100 738.1,-100 738.1,-112 738.1,-112 738.1,-118 732.1,-124 726.1,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="642" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">hasDerivAt_standardGaussianPDFReal</text>
 </a>
@@ -102,7 +102,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean#L103" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:103" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean#L103" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:103" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M671.17,-196C671.17,-196 516.83,-196 516.83,-196 510.83,-196 504.83,-190 504.83,-184 504.83,-184 504.83,-172 504.83,-172 504.83,-166 510.83,-160 516.83,-160 516.83,-160 671.17,-160 671.17,-160 677.17,-160 683.17,-166 683.17,-172 683.17,-172 683.17,-184 683.17,-184 683.17,-190 677.17,-196 671.17,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="594" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">max_density_independent_gaussian</text>
 </a>
@@ -123,7 +123,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean#L406" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:406" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean#L406" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:406" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M948.48,-196C948.48,-196 713.52,-196 713.52,-196 707.52,-196 701.52,-190 701.52,-184 701.52,-184 701.52,-172 701.52,-172 701.52,-166 707.52,-160 713.52,-160 713.52,-160 948.48,-160 948.48,-160 954.48,-160 960.48,-166 960.48,-172 960.48,-172 960.48,-184 960.48,-184 960.48,-190 954.48,-196 948.48,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="831" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">max_density_factor_monotone_independent_gaussian</text>
 </a>
@@ -132,7 +132,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L116" xlink:title="private lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:116" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L116" xlink:title="private lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:116" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1132.22,-52C1132.22,-52 981.78,-52 981.78,-52 975.78,-52 969.78,-46 969.78,-40 969.78,-40 969.78,-28 969.78,-28 969.78,-22 975.78,-16 981.78,-16 981.78,-16 1132.22,-16 1132.22,-16 1138.22,-16 1144.22,-22 1144.22,-28 1144.22,-28 1144.22,-40 1144.22,-40 1144.22,-46 1138.22,-52 1132.22,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="1057" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">memLp_pow_id_gaussianReal_aux</text>
 </a>
@@ -141,7 +141,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L141" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L141" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:141" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1132.38,-124C1132.38,-124 1003.62,-124 1003.62,-124 997.62,-124 991.62,-118 991.62,-112 991.62,-112 991.62,-100 991.62,-100 991.62,-94 997.62,-88 1003.62,-88 1003.62,-88 1132.38,-88 1132.38,-88 1138.38,-88 1144.38,-94 1144.38,-100 1144.38,-100 1144.38,-112 1144.38,-112 1144.38,-118 1138.38,-124 1132.38,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1068" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">memLp_pow_id_gaussianReal</text>
 </a>
@@ -156,7 +156,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L86" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:86" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L86" xlink:title="lemma · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:86" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M942.17,-124C942.17,-124 767.83,-124 767.83,-124 761.83,-124 755.83,-118 755.83,-112 755.83,-112 755.83,-100 755.83,-100 755.83,-94 761.83,-88 767.83,-88 767.83,-88 942.17,-88 942.17,-88 948.17,-88 954.17,-94 954.17,-100 954.17,-100 954.17,-112 954.17,-112 954.17,-118 948.17,-124 942.17,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="855" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">integrable_mul_pdf_of_memLp_standard</text>
 </a>
@@ -171,7 +171,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean#L471" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:471" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean#L471" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:471" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1073.3,-196C1073.3,-196 990.7,-196 990.7,-196 984.7,-196 978.7,-190 978.7,-184 978.7,-184 978.7,-172 978.7,-172 978.7,-166 984.7,-160 990.7,-160 990.7,-160 1073.3,-160 1073.3,-160 1079.3,-160 1085.3,-166 1085.3,-172 1085.3,-172 1085.3,-184 1085.3,-184 1085.3,-190 1079.3,-196 1073.3,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1032" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">mills_ratio_gaussian</text>
 </a>
@@ -204,7 +204,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean#L2236" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:2236" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean#L2236" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/GaussianMaxAnticoncentration.lean:2236" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M572.63,-268C572.63,-268 359.37,-268 359.37,-268 353.37,-268 347.37,-262 347.37,-256 347.37,-256 347.37,-244 347.37,-244 347.37,-238 353.37,-232 359.37,-232 359.37,-232 572.63,-232 572.63,-232 578.63,-232 584.63,-238 584.63,-244 584.63,-244 584.63,-256 584.63,-256 584.63,-262 578.63,-268 572.63,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="466" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">gaussianMax_density_anticoncentration_diagonal</text>
 </a>

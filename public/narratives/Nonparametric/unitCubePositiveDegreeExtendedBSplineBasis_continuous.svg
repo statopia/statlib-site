@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L52" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:52" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L52" xlink:title="def · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:52" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M75.52,-124C75.52,-124 28.48,-124 28.48,-124 22.48,-124 16.48,-118 16.48,-112 16.48,-112 16.48,-100 16.48,-100 16.48,-94 22.48,-88 28.48,-88 28.48,-88 75.52,-88 75.52,-88 81.52,-88 87.52,-94 87.52,-100 87.52,-100 87.52,-112 87.52,-112 87.52,-118 81.52,-124 75.52,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="52" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">unitCubeSet</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L56" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:56" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/FunctionClasses.lean#L56" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/FunctionClasses.lean:56" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M101.24,-196C101.24,-196 34.76,-196 34.76,-196 28.76,-196 22.76,-190 22.76,-184 22.76,-184 22.76,-172 22.76,-172 22.76,-166 28.76,-160 34.76,-160 34.76,-160 101.24,-160 101.24,-160 107.24,-160 113.24,-166 113.24,-172 113.24,-172 113.24,-184 113.24,-184 113.24,-190 107.24,-196 101.24,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="68" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">unitCubeDomain</text>
 </a>
@@ -42,7 +42,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L170" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/Spline.lean:170" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Spline.lean#L170" xlink:title="abbrev · Statlib/Nonparametric/Vocabulary/Spline.lean:170" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M122.14,-268C122.14,-268 27.86,-268 27.86,-268 21.86,-268 15.86,-262 15.86,-256 15.86,-256 15.86,-244 15.86,-244 15.86,-238 21.86,-232 27.86,-232 27.86,-232 122.14,-232 122.14,-232 128.14,-232 134.14,-238 134.14,-244 134.14,-244 134.14,-256 134.14,-256 134.14,-262 128.14,-268 122.14,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="75" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">splineUnitCubeDomain</text>
 </a>
@@ -57,7 +57,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L82" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:82" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Spline.lean#L82" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:82" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M522.21,-52C522.21,-52 391.79,-52 391.79,-52 385.79,-52 379.79,-46 379.79,-40 379.79,-40 379.79,-28 379.79,-28 379.79,-22 385.79,-16 391.79,-16 391.79,-16 522.21,-16 522.21,-16 528.21,-16 534.21,-22 534.21,-28 534.21,-28 534.21,-40 534.21,-40 534.21,-46 528.21,-52 522.21,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="457" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">positiveDegreeCardinalBSpline</text>
 </a>
@@ -66,7 +66,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L113" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:113" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Spline.lean#L113" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:113" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M643.65,-124C643.65,-124 484.35,-124 484.35,-124 478.35,-124 472.35,-118 472.35,-112 472.35,-112 472.35,-100 472.35,-100 472.35,-94 478.35,-88 484.35,-88 484.35,-88 643.65,-88 643.65,-88 649.65,-88 655.65,-94 655.65,-100 655.65,-100 655.65,-112 655.65,-112 655.65,-118 649.65,-124 643.65,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="564" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">positiveDegreeUniformBSplineIntShift</text>
 </a>
@@ -81,7 +81,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L120" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:120" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Spline.lean#L120" xlink:title="def · Statlib/Nonparametric/Vocabulary/Spline.lean:120" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M840.72,-124C840.72,-124 685.28,-124 685.28,-124 679.28,-124 673.28,-118 673.28,-112 673.28,-112 673.28,-100 673.28,-100 673.28,-94 679.28,-88 685.28,-88 685.28,-88 840.72,-88 840.72,-88 846.72,-88 852.72,-94 852.72,-100 852.72,-100 852.72,-112 852.72,-112 852.72,-118 846.72,-124 840.72,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="763" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">positiveDegreeExtendedBSplineShift</text>
 </a>
@@ -90,7 +90,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L126" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:126" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Spline.lean#L126" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:126" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M720.22,-196C720.22,-196 549.78,-196 549.78,-196 543.78,-196 537.78,-190 537.78,-184 537.78,-184 537.78,-172 537.78,-172 537.78,-166 543.78,-160 549.78,-160 549.78,-160 720.22,-160 720.22,-160 726.22,-160 732.22,-166 732.22,-172 732.22,-172 732.22,-184 732.22,-184 732.22,-190 726.22,-196 720.22,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="635" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">positiveDegreeExtendedUniformBSpline</text>
 </a>
@@ -111,7 +111,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L46" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:46" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Spline.lean#L46" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:46" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M216.08,-124C216.08,-124 117.92,-124 117.92,-124 111.92,-124 105.92,-118 105.92,-112 105.92,-112 105.92,-100 105.92,-100 105.92,-94 111.92,-88 117.92,-88 117.92,-88 216.08,-88 216.08,-88 222.08,-88 228.08,-94 228.08,-100 228.08,-100 228.08,-112 228.08,-112 228.08,-118 222.08,-124 216.08,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="167" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductGridEquiv</text>
 </a>
@@ -120,7 +120,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L52" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:52" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Spline.lean#L52" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:52" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M252.81,-196C252.81,-196 155.19,-196 155.19,-196 149.19,-196 143.19,-190 143.19,-184 143.19,-184 143.19,-172 143.19,-172 143.19,-166 149.19,-160 155.19,-160 155.19,-160 252.81,-160 252.81,-160 258.81,-160 264.81,-166 264.81,-172 264.81,-172 264.81,-184 264.81,-184 264.81,-190 258.81,-196 252.81,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="204" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductGridIndex</text>
 </a>
@@ -135,7 +135,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L133" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:133" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Spline.lean#L133" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:133" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M387.62,-268C387.62,-268 164.38,-268 164.38,-268 158.38,-268 152.38,-262 152.38,-256 152.38,-256 152.38,-244 152.38,-244 152.38,-238 158.38,-232 164.38,-232 164.38,-232 387.62,-232 387.62,-232 393.62,-232 399.62,-238 399.62,-244 399.62,-244 399.62,-256 399.62,-256 399.62,-262 393.62,-268 387.62,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="276" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductPositiveDegreeExtendedBSplineBasis</text>
 </a>
@@ -156,7 +156,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Vocabulary/Spline.lean#L187" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:187" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Vocabulary/Spline.lean#L187" xlink:title="noncomputable def · Statlib/Nonparametric/Vocabulary/Spline.lean:187" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M238.51,-340C238.51,-340 37.49,-340 37.49,-340 31.49,-340 25.49,-334 25.49,-328 25.49,-328 25.49,-316 25.49,-316 25.49,-310 31.49,-304 37.49,-304 37.49,-304 238.51,-304 238.51,-304 244.51,-304 250.51,-310 250.51,-316 250.51,-316 250.51,-328 250.51,-328 250.51,-334 244.51,-340 238.51,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="138" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">unitCubePositiveDegreeExtendedBSplineBasis</text>
 </a>
@@ -177,7 +177,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/SplineFacts.lean#L27" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:27" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/SplineFacts.lean#L27" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:27" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M442.17,-124C442.17,-124 257.83,-124 257.83,-124 251.83,-124 245.83,-118 245.83,-112 245.83,-112 245.83,-100 245.83,-100 245.83,-94 251.83,-88 257.83,-88 257.83,-88 442.17,-88 442.17,-88 448.17,-88 454.17,-94 454.17,-100 454.17,-100 454.17,-112 454.17,-112 454.17,-118 448.17,-124 442.17,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="350" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">positiveDegreeCardinalBSpline_continuous</text>
 </a>
@@ -192,7 +192,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/SplineFacts.lean#L310" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:310" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/SplineFacts.lean#L310" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:310" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M507.62,-196C507.62,-196 294.38,-196 294.38,-196 288.38,-196 282.38,-190 282.38,-184 282.38,-184 282.38,-172 282.38,-172 282.38,-166 288.38,-160 294.38,-160 294.38,-160 507.62,-160 507.62,-160 513.62,-160 519.62,-166 519.62,-172 519.62,-172 519.62,-184 519.62,-184 519.62,-190 513.62,-196 507.62,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="401" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">positiveDegreeUniformBSplineIntShift_continuous</text>
 </a>
@@ -213,7 +213,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/SplineFacts.lean#L336" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:336" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/SplineFacts.lean#L336" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:336" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M701.18,-268C701.18,-268 476.82,-268 476.82,-268 470.82,-268 464.82,-262 464.82,-256 464.82,-256 464.82,-244 464.82,-244 464.82,-238 470.82,-232 476.82,-232 476.82,-232 701.18,-232 701.18,-232 707.18,-232 713.18,-238 713.18,-244 713.18,-244 713.18,-256 713.18,-256 713.18,-262 707.18,-268 701.18,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="589" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">positiveDegreeExtendedUniformBSpline_continuous</text>
 </a>
@@ -240,7 +240,7 @@
 <!-- n14 -->
 <g id="node15" class="node">
 <title>n14</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/SplineFacts.lean#L1153" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:1153" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/SplineFacts.lean#L1153" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:1153" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M557.59,-340C557.59,-340 280.41,-340 280.41,-340 274.41,-340 268.41,-334 268.41,-328 268.41,-328 268.41,-316 268.41,-316 268.41,-310 274.41,-304 280.41,-304 280.41,-304 557.59,-304 557.59,-304 563.59,-304 569.59,-310 569.59,-316 569.59,-316 569.59,-328 569.59,-328 569.59,-334 563.59,-340 557.59,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="419" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">tensorProductPositiveDegreeExtendedBSplineBasis_continuous</text>
 </a>
@@ -267,7 +267,7 @@
 <!-- n15 -->
 <g id="node16" class="node">
 <title>n15</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/Nonparametric/Approximation/SplineFacts.lean#L2139" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:2139" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/Nonparametric/Approximation/SplineFacts.lean#L2139" xlink:title="theorem · Statlib/Nonparametric/Approximation/SplineFacts.lean:2139" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M414.47,-412C414.47,-412 159.53,-412 159.53,-412 153.53,-412 147.53,-406 147.53,-400 147.53,-400 147.53,-388 147.53,-388 147.53,-382 153.53,-376 159.53,-376 159.53,-376 414.47,-376 414.47,-376 420.47,-376 426.47,-382 426.47,-388 426.47,-388 426.47,-400 426.47,-400 426.47,-406 420.47,-412 414.47,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="287" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">unitCubePositiveDegreeExtendedBSplineBasis_continuous</text>
 </a>

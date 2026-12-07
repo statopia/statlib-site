@@ -5,7 +5,7 @@ Closure: 2 declarations across 1 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  ◆ `empiricalAverage` — noncomputable def · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:35`  _(also used by 10: empirical_process_bounded_difference, rademacher_generalization_bound, finite_class_one_sided_deviation_tail_from_rademacher_complexity, …)_
+  ◆ `empiricalAverage` — noncomputable def · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:35`  _(also used by 11: empirical_process_bounded_difference, weighted_empirical_sup_symmetrization, rademacher_generalization_bound, …)_
 ◆ `signedEmpiricalProcessSup` — noncomputable def · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:84` **← headline**
 
 ## Dependency diagram

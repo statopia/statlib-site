@@ -6,10 +6,10 @@ Closure: 20 declarations across 5 files. Generated from `proof_graph.json` — n
 Reading order (foundations first, headline last):
 
   ◆ `l1Norm` — noncomputable def · `Statlib/HighDim/Vocabulary/Norms.lean:17`  _(also used by 223: l1_linear_rademacher_complexity_bound, finite_l1_quadratic_rademacher_coord_bound, finite_l1_quadratic_rademacher_coord_energy_bound, …)_
-    ◆ `rademacherSign` — def · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:50`  _(also used by 32: l1_linear_rademacher_complexity_bound, finite_l1_quadratic_rademacher_coord_bound, finite_l1_quadratic_rademacher_coord_energy_bound, …)_
-  ◆ `empiricalRademacherComplexity` — noncomputable def · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:56`  _(also used by 19: finite_l1_quadratic_rademacher_coord_energy_bound, deterministic_l1_square_residual_decomposition_sample_channel_bound, deterministic_l1_sample_bounded_square_rademacher_complexity_bound, …)_
+    ◆ `rademacherSign` — def · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:50`  _(also used by 36: l1_linear_rademacher_complexity_bound, finite_l1_quadratic_rademacher_coord_bound, finite_l1_quadratic_rademacher_coord_energy_bound, …)_
+  ◆ `empiricalRademacherComplexity` — noncomputable def · `Statlib/StatFoundation/Vocabulary/EmpiricalProcess.lean:56`  _(also used by 24: finite_l1_quadratic_rademacher_coord_energy_bound, deterministic_l1_square_residual_decomposition_sample_channel_bound, deterministic_l1_sample_bounded_square_rademacher_complexity_bound, …)_
     · `quadratic_residual_clipped_lipschitz` — lemma · `Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:8029`
-        · `rademacher_contraction_with_offset` — lemma · `Statlib/StatFoundation/EmpiricalProcess/RademacherContraction.lean:19`
+        · `rademacher_contraction_with_offset` — lemma · `Statlib/StatFoundation/EmpiricalProcess/RademacherContraction.lean:19`  _(also used by 1: empirical_rademacher_contraction_coordinatewise_countable)_
       ★ `rademacher_contraction` — theorem · `Statlib/StatFoundation/EmpiricalProcess/RademacherContraction.lean:772`  _(also used by 1: localized_square_rademacher_contraction_div)_
       · `finset_range_bddAbove` — private lemma · `Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7375`
         · `abs_sup_mul_eq_sup_abs_mul` — private lemma · `Statlib/HighDim/CovarianceMatrix/L1QuadraticProcess.lean:7382`

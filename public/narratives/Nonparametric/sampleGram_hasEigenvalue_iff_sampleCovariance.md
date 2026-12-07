@@ -5,9 +5,9 @@ Closure: 5 declarations across 2 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  ▣ `RKHSModel` — structure · `Statlib/Nonparametric/Vocabulary/RKHS.lean:16`  _(also used by 111: rkhs_eval_bound, rkhsBall_uniform_bound, rkhsBall_lipschitz, …)_
-  ◆ `sampleOperator` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:370`  _(also used by 8: sampleGramOperator_apply, sampleOperator_adjoint_apply, sampleCovarianceOperator_apply, …)_
-  ◆ `sampleGramOperator` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:379`  _(also used by 7: sampleGramOperator_apply, rkhsBall_sample_image_eq_ellipsoid, adjoint_eigen_norm_sq, …)_
+  ▣ `RKHSModel` — structure · `Statlib/Nonparametric/Vocabulary/RKHS.lean:16`  _(also used by 130: rkhs_eval_bound, rkhsBall_uniform_bound, rkhsBall_lipschitz, …)_
+  ◆ `sampleOperator` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:370`  _(also used by 11: gaussian_krr_empirical_prediction_risk, gaussian_krr_source_capacity_risk_rate, sampleGramOperator_apply, …)_
+  ◆ `sampleGramOperator` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:379`  _(also used by 10: gaussian_krr_empirical_prediction_risk, gaussian_krr_source_capacity_risk_rate, sampleGramOperator_apply, …)_
   ◆ `sampleCovarianceOperator` — noncomputable def · `Statlib/Nonparametric/Spectral/Embedding.lean:386`  _(also used by 1: sampleCovarianceOperator_apply)_
 ★ `sampleGram_hasEigenvalue_iff_sampleCovariance` — theorem · `Statlib/Nonparametric/Spectral/Embedding.lean:699` **← headline**
 

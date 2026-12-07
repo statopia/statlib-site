@@ -1,12 +1,12 @@
 # Proof narrative — airy_positive_tail_asymptotics
 
-Root: **airy_positive_tail_asymptotics** (theorem) `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2343` · topic `RandomMatrix`
+Root: **airy_positive_tail_asymptotics** (theorem) `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2348` · topic `RandomMatrix`
 Closure: 2 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-  ◆ `airy` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:22`  _(also used by 30: airy_parameter_integral, deriv_airy_parameter_integral, deriv_deriv_airy_aux, …)_
-★ `airy_positive_tail_asymptotics` — theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2343` **← headline**
+  ◆ `airy` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:24`  _(also used by 30: airy_parameter_integral, deriv_airy_parameter_integral, deriv_deriv_airy_aux, …)_
+★ `airy_positive_tail_asymptotics` — theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2348` **← headline**
 
 ## Dependency diagram
 

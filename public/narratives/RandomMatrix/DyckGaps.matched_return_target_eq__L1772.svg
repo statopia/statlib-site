@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L26" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:26" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L26" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:26" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M100.29,-124C100.29,-124 27.71,-124 27.71,-124 21.71,-124 15.71,-118 15.71,-112 15.71,-112 15.71,-100 15.71,-100 15.71,-94 21.71,-88 27.71,-88 27.71,-88 100.29,-88 100.29,-88 106.29,-88 112.29,-94 112.29,-100 112.29,-100 112.29,-112 112.29,-112 112.29,-118 106.29,-124 100.29,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="64" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">IsCyclicallyClosed</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L34" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:34" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L34" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:34" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M234.03,-124C234.03,-124 141.97,-124 141.97,-124 135.97,-124 129.97,-118 129.97,-112 129.97,-112 129.97,-100 129.97,-100 129.97,-94 135.97,-88 141.97,-88 141.97,-88 234.03,-88 234.03,-88 240.03,-88 246.03,-94 246.03,-100 246.03,-100 246.03,-112 246.03,-112 246.03,-118 240.03,-124 234.03,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="188" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">HasCanonicalLabeling</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L20" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:20" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L20" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:20" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M355.17,-52C355.17,-52 274.83,-52 274.83,-52 268.83,-52 262.83,-46 262.83,-40 262.83,-40 262.83,-28 262.83,-28 262.83,-22 268.83,-16 274.83,-16 274.83,-16 355.17,-16 355.17,-16 361.17,-16 367.17,-22 367.17,-28 367.17,-28 367.17,-40 367.17,-40 367.17,-46 361.17,-52 355.17,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="315" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">cyclicPairMultiplicity</text>
 </a>
@@ -45,7 +45,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L42" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:42" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L42" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:42" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M363.81,-124C363.81,-124 276.19,-124 276.19,-124 270.19,-124 264.19,-118 264.19,-112 264.19,-112 264.19,-100 264.19,-100 264.19,-94 270.19,-88 276.19,-88 276.19,-88 363.81,-88 363.81,-88 369.81,-88 375.81,-94 375.81,-100 375.81,-100 375.81,-112 375.81,-112 375.81,-118 369.81,-124 363.81,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="320" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">HasNoSingletonEdge</text>
 </a>
@@ -60,7 +60,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L48" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:48" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L48" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:48" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M290.12,-196C290.12,-196 235.88,-196 235.88,-196 229.88,-196 223.88,-190 223.88,-184 223.88,-184 223.88,-172 223.88,-172 223.88,-166 229.88,-160 235.88,-160 235.88,-160 290.12,-160 290.12,-160 296.12,-160 302.12,-166 302.12,-172 302.12,-172 302.12,-184 302.12,-184 302.12,-190 296.12,-196 290.12,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="263" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">IsWalkPattern</text>
 </a>
@@ -87,7 +87,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L838" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:838" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L838" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:838" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M440.84,-52C440.84,-52 397.16,-52 397.16,-52 391.16,-52 385.16,-46 385.16,-40 385.16,-40 385.16,-28 385.16,-28 385.16,-22 391.16,-16 397.16,-16 397.16,-16 440.84,-16 440.84,-16 446.84,-16 452.84,-22 452.84,-28 452.84,-28 452.84,-40 452.84,-40 452.84,-46 446.84,-52 440.84,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="419" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">IsDiscovery</text>
 </a>
@@ -96,7 +96,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L1192" xlink:title="private noncomputable def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:1192" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L1192" xlink:title="private noncomputable def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:1192" target="_blank">
 <path fill="#f1f5f9" stroke="#94a3b8" d="M464.06,-196C464.06,-196 405.94,-196 405.94,-196 399.94,-196 393.94,-190 393.94,-184 393.94,-184 393.94,-172 393.94,-172 393.94,-166 399.94,-160 405.94,-160 405.94,-160 464.06,-160 464.06,-160 470.06,-160 476.06,-166 476.06,-172 476.06,-172 476.06,-184 476.06,-184 476.06,-190 470.06,-196 464.06,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="435" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">discoveryWord</text>
 </a>
@@ -111,7 +111,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L1094" xlink:title="private inductive · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:1094" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L1094" xlink:title="private inductive · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:1094" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M493.51,-124C493.51,-124 446.49,-124 446.49,-124 440.49,-124 434.49,-118 434.49,-112 434.49,-112 434.49,-100 434.49,-100 434.49,-94 440.49,-88 446.49,-88 446.49,-88 493.51,-88 493.51,-88 499.51,-88 505.51,-94 505.51,-100 505.51,-100 505.51,-112 505.51,-112 505.51,-118 499.51,-124 493.51,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="470" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">DyckInterval</text>
 </a>
@@ -126,7 +126,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L1210" xlink:title="private inductive · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:1210" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L1210" xlink:title="private inductive · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:1210" target="_blank">
 <path fill="#e8dcff" stroke="#8b5cf6" d="M544.06,-196C544.06,-196 505.94,-196 505.94,-196 499.94,-196 493.94,-190 493.94,-184 493.94,-184 493.94,-172 493.94,-172 493.94,-166 499.94,-160 505.94,-160 505.94,-160 544.06,-160 544.06,-160 550.06,-160 556.06,-166 556.06,-172 556.06,-172 556.06,-184 556.06,-184 556.06,-190 550.06,-196 544.06,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="525" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">DyckGaps</text>
 </a>
@@ -141,7 +141,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L58" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:58" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L58" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:58" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M587,-52C587,-52 557,-52 557,-52 551,-52 545,-46 545,-40 545,-40 545,-28 545,-28 545,-22 551,-16 557,-16 557,-16 587,-16 587,-16 593,-16 599,-22 599,-28 599,-28 599,-40 599,-40 599,-46 593,-52 587,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="572" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">walkPair</text>
 </a>
@@ -150,7 +150,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L67" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:67" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L67" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:67" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M588.28,-124C588.28,-124 555.72,-124 555.72,-124 549.72,-124 543.72,-118 543.72,-112 543.72,-112 543.72,-100 543.72,-100 543.72,-94 549.72,-88 555.72,-88 555.72,-88 588.28,-88 588.28,-88 594.28,-88 600.28,-94 600.28,-100 600.28,-100 600.28,-112 600.28,-112 600.28,-118 594.28,-124 588.28,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="572" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">walkTree</text>
 </a>
@@ -165,7 +165,7 @@
 <!-- n11 -->
 <g id="node12" class="node">
 <title>n11</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L79" xlink:title="private abbrev · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:79" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L79" xlink:title="private abbrev · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:79" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M665.39,-124C665.39,-124 630.61,-124 630.61,-124 624.61,-124 618.61,-118 618.61,-112 618.61,-112 618.61,-100 618.61,-100 618.61,-94 624.61,-88 630.61,-88 630.61,-88 665.39,-88 665.39,-88 671.39,-88 677.39,-94 677.39,-100 677.39,-100 677.39,-112 677.39,-112 677.39,-118 671.39,-124 665.39,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="648" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">walkThird</text>
 </a>
@@ -180,7 +180,7 @@
 <!-- n12 -->
 <g id="node13" class="node">
 <title>n12</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L85" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:85" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L85" xlink:title="private def · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:85" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M616,-196C616,-196 586,-196 586,-196 580,-196 574,-190 574,-184 574,-184 574,-172 574,-172 574,-166 580,-160 586,-160 586,-160 616,-160 616,-160 622,-160 628,-166 628,-172 628,-172 628,-184 628,-184 628,-190 622,-196 616,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="601" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">walkExc</text>
 </a>
@@ -207,7 +207,7 @@
 <!-- n13 -->
 <g id="node14" class="node">
 <title>n13</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L1772" xlink:title="private theorem · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:1772" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/RandomMatrix/Wigner/FurediKomlos.lean#L1772" xlink:title="private theorem · Statlib/RandomMatrix/Wigner/FurediKomlos.lean:1772" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M514.38,-268C514.38,-268 355.62,-268 355.62,-268 349.62,-268 343.62,-262 343.62,-256 343.62,-256 343.62,-244 343.62,-244 343.62,-238 349.62,-232 355.62,-232 355.62,-232 514.38,-232 514.38,-232 520.38,-232 526.38,-238 526.38,-244 526.38,-244 526.38,-256 526.38,-256 526.38,-262 520.38,-268 514.38,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="435" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">DyckGaps.matched_return_target_eq</text>
 </a>

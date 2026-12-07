@@ -23,7 +23,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L14" xlink:title="def · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:14" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L14" xlink:title="def · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:14" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M248.73,-340C248.73,-340 217.27,-340 217.27,-340 211.27,-340 205.27,-334 205.27,-328 205.27,-328 205.27,-316 205.27,-316 205.27,-310 211.27,-304 217.27,-304 217.27,-304 248.73,-304 248.73,-304 254.73,-304 260.73,-310 260.73,-316 260.73,-316 260.73,-328 260.73,-328 260.73,-334 254.73,-340 248.73,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="233" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">absRank</text>
 </a>
@@ -32,7 +32,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L19" xlink:title="def · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:19" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L19" xlink:title="def · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:19" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M306.91,-412C306.91,-412 227.09,-412 227.09,-412 221.09,-412 215.09,-406 215.09,-400 215.09,-400 215.09,-388 215.09,-388 215.09,-382 221.09,-376 227.09,-376 227.09,-376 306.91,-376 306.91,-376 312.91,-376 318.91,-382 318.91,-388 318.91,-388 318.91,-400 318.91,-400 318.91,-406 312.91,-412 306.91,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="267" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">signedRankStatistic</text>
 </a>
@@ -47,7 +47,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L1770" xlink:title="private lemma · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1770" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L1770" xlink:title="private lemma · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1770" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M140.03,-340C140.03,-340 27.97,-340 27.97,-340 21.97,-340 15.97,-334 15.97,-328 15.97,-328 15.97,-316 15.97,-316 15.97,-310 21.97,-304 27.97,-304 27.97,-304 140.03,-304 140.03,-304 146.03,-304 152.03,-310 152.03,-316 152.03,-316 152.03,-328 152.03,-328 152.03,-334 146.03,-340 140.03,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="84" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">measurable_finset_sum_rv</text>
 </a>
@@ -56,7 +56,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L1781" xlink:title="private lemma · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1781" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L1781" xlink:title="private lemma · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1781" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M164.64,-412C164.64,-412 75.36,-412 75.36,-412 69.36,-412 63.36,-406 63.36,-400 63.36,-400 63.36,-388 63.36,-388 63.36,-382 69.36,-376 75.36,-376 75.36,-376 164.64,-376 164.64,-376 170.64,-376 176.64,-382 176.64,-388 176.64,-388 176.64,-400 176.64,-400 176.64,-406 170.64,-412 164.64,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="120" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">absRank_measurable</text>
 </a>
@@ -77,7 +77,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L1804" xlink:title="private lemma · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1804" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L1804" xlink:title="private lemma · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1804" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M191.6,-484C191.6,-484 48.4,-484 48.4,-484 42.4,-484 36.4,-478 36.4,-472 36.4,-472 36.4,-460 36.4,-460 36.4,-454 42.4,-448 48.4,-448 48.4,-448 191.6,-448 191.6,-448 197.6,-448 203.6,-454 203.6,-460 203.6,-460 203.6,-472 203.6,-472 203.6,-478 197.6,-484 191.6,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="120" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">signed_rank_statistic_measurable</text>
 </a>
@@ -110,7 +110,7 @@
 <!-- n27 -->
 <g id="node6" class="node">
 <title>n27</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L1119" xlink:title="theorem · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1119" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L1119" xlink:title="theorem · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1119" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M422.39,-484C422.39,-484 253.61,-484 253.61,-484 247.61,-484 241.61,-478 241.61,-472 241.61,-472 241.61,-460 241.61,-460 241.61,-454 247.61,-448 253.61,-448 253.61,-448 422.39,-448 422.39,-448 428.39,-448 434.39,-454 434.39,-460 434.39,-460 434.39,-472 434.39,-472 434.39,-478 428.39,-484 422.39,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="338" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">signed_rank_statistic_dist_eq_weighted</text>
 </a>
@@ -131,7 +131,7 @@
 <!-- n28 -->
 <g id="node7" class="node">
 <title>n28</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L1819" xlink:title="theorem · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1819" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Nonparametric/SignedRank.lean#L1819" xlink:title="theorem · Statlib/HypothesisTesting/Nonparametric/SignedRank.lean:1819" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M422.43,-557.2C422.43,-557.2 247.57,-557.2 247.57,-557.2 241.57,-557.2 235.57,-551.2 235.57,-545.2 235.57,-545.2 235.57,-533.2 235.57,-533.2 235.57,-527.2 241.57,-521.2 247.57,-521.2 247.57,-521.2 422.43,-521.2 422.43,-521.2 428.43,-521.2 434.43,-527.2 434.43,-533.2 434.43,-533.2 434.43,-545.2 434.43,-545.2 434.43,-551.2 428.43,-557.2 422.43,-557.2"/>
 <text xml:space="preserve" text-anchor="middle" x="335" y="-536.2" font-family="Helvetica,sans-Serif" font-size="10.00">signed_rank_statistic_asymptotic_normal</text>
 </a>
@@ -164,7 +164,7 @@
 <!-- n5 -->
 <g id="node8" class="node">
 <title>n5</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L25" xlink:title="def · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:25" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L25" xlink:title="def · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:25" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M591.52,-196C591.52,-196 534.48,-196 534.48,-196 528.48,-196 522.48,-190 522.48,-184 522.48,-184 522.48,-172 522.48,-172 522.48,-166 528.48,-160 534.48,-160 534.48,-160 591.52,-160 591.52,-160 597.52,-160 603.52,-166 603.52,-172 603.52,-172 603.52,-184 603.52,-184 603.52,-190 597.52,-196 591.52,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="563" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">LindebergSum</text>
 </a>
@@ -179,7 +179,7 @@
 <!-- n24 -->
 <g id="node27" class="node">
 <title>n24</title>
-<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L180" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:180" target="_blank">
+<g id="a_node27"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L180" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:180" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1675.22,-340C1675.22,-340 1534.78,-340 1534.78,-340 1528.78,-340 1522.78,-334 1522.78,-328 1522.78,-328 1522.78,-316 1522.78,-316 1522.78,-310 1528.78,-304 1534.78,-304 1534.78,-304 1675.22,-304 1675.22,-304 1681.22,-304 1687.22,-310 1687.22,-316 1687.22,-316 1687.22,-328 1687.22,-328 1687.22,-334 1681.22,-340 1675.22,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1605" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">probMeasure_eq_of_charFun_eq</text>
 </a>
@@ -194,7 +194,7 @@
 <!-- n26 -->
 <g id="node29" class="node">
 <title>n26</title>
-<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L675" xlink:title="theorem · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:675" target="_blank">
+<g id="a_node29"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L675" xlink:title="theorem · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:675" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M682.77,-484C682.77,-484 521.23,-484 521.23,-484 515.23,-484 509.23,-478 509.23,-472 509.23,-472 509.23,-460 509.23,-460 509.23,-454 515.23,-448 521.23,-448 521.23,-448 682.77,-448 682.77,-448 688.77,-448 694.77,-454 694.77,-460 694.77,-460 694.77,-472 694.77,-472 694.77,-478 688.77,-484 682.77,-484"/>
 <text xml:space="preserve" text-anchor="middle" x="602" y="-463" font-family="Helvetica,sans-Serif" font-size="10.00">lindeberg_feller_central_limit_theorem</text>
 </a>
@@ -209,7 +209,7 @@
 <!-- n6 -->
 <g id="node9" class="node">
 <title>n6</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L272" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:272" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L272" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:272" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M671.66,-412C671.66,-412 532.34,-412 532.34,-412 526.34,-412 520.34,-406 520.34,-400 520.34,-400 520.34,-388 520.34,-388 520.34,-382 526.34,-376 532.34,-376 532.34,-376 671.66,-376 671.66,-376 677.66,-376 683.66,-382 683.66,-388 683.66,-388 683.66,-400 683.66,-400 683.66,-406 677.66,-412 671.66,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="602" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">charFun_gaussianReal_standard</text>
 </a>
@@ -218,7 +218,7 @@
 <!-- n7 -->
 <g id="node10" class="node">
 <title>n7</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L34" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:34" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L34" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:34" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M664.05,-340C664.05,-340 541.95,-340 541.95,-340 535.95,-340 529.95,-334 529.95,-328 529.95,-328 529.95,-316 529.95,-316 529.95,-310 535.95,-304 541.95,-304 541.95,-304 664.05,-304 664.05,-304 670.05,-304 676.05,-310 676.05,-316 676.05,-316 676.05,-328 676.05,-328 676.05,-334 670.05,-340 664.05,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="603" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">charfun_indep_sum_eq_prod</text>
 </a>
@@ -227,7 +227,7 @@
 <!-- n8 -->
 <g id="node11" class="node">
 <title>n8</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L274" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:274" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L274" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:274" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M752.48,-268C752.48,-268 661.52,-268 661.52,-268 655.52,-268 649.52,-262 649.52,-256 649.52,-256 649.52,-244 649.52,-244 649.52,-238 655.52,-232 661.52,-232 661.52,-232 752.48,-232 752.48,-232 758.48,-232 764.48,-238 764.48,-244 764.48,-244 764.48,-256 764.48,-256 764.48,-262 758.48,-268 752.48,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="707" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">var_ratio_le_lindeberg</text>
 </a>
@@ -242,7 +242,7 @@
 <!-- n9 -->
 <g id="node12" class="node">
 <title>n9</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L327" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:327" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L327" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:327" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M858.05,-340C858.05,-340 705.95,-340 705.95,-340 699.95,-340 693.95,-334 693.95,-328 693.95,-328 693.95,-316 693.95,-316 693.95,-310 699.95,-304 705.95,-304 705.95,-304 858.05,-304 858.05,-304 864.05,-304 870.05,-310 870.05,-316 870.05,-316 870.05,-328 870.05,-328 870.05,-334 864.05,-340 858.05,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="782" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">lindeberg_implies_max_var_tendsto</text>
 </a>
@@ -263,7 +263,7 @@
 <!-- n10 -->
 <g id="node13" class="node">
 <title>n10</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L227" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:227" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L227" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:227" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M992.5,-268C992.5,-268 821.5,-268 821.5,-268 815.5,-268 809.5,-262 809.5,-256 809.5,-256 809.5,-244 809.5,-244 809.5,-238 815.5,-232 821.5,-232 821.5,-232 992.5,-232 992.5,-232 998.5,-232 1004.5,-238 1004.5,-244 1004.5,-244 1004.5,-256 1004.5,-256 1004.5,-262 998.5,-268 992.5,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="907" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">norm_prod_sub_prod_le_sum_mul_pow</text>
 </a>
@@ -272,7 +272,7 @@
 <!-- n11 -->
 <g id="node14" class="node">
 <title>n11</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L379" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:379" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L379" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:379" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1058.12,-340C1058.12,-340 919.88,-340 919.88,-340 913.88,-340 907.88,-334 907.88,-328 907.88,-328 907.88,-316 907.88,-316 907.88,-310 913.88,-304 919.88,-304 919.88,-304 1058.12,-304 1058.12,-304 1064.12,-304 1070.12,-310 1070.12,-316 1070.12,-316 1070.12,-328 1070.12,-328 1070.12,-334 1064.12,-340 1058.12,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="989" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">prod_one_sub_tendsto_exp_neg</text>
 </a>
@@ -287,7 +287,7 @@
 <!-- n12 -->
 <g id="node15" class="node">
 <title>n12</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L16" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:16" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L16" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:16" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1145.63,-52C1145.63,-52 1066.37,-52 1066.37,-52 1060.37,-52 1054.37,-46 1054.37,-40 1054.37,-40 1054.37,-28 1054.37,-28 1054.37,-22 1060.37,-16 1066.37,-16 1066.37,-16 1145.63,-16 1145.63,-16 1151.63,-16 1157.63,-22 1157.63,-28 1157.63,-28 1157.63,-40 1157.63,-40 1157.63,-46 1151.63,-52 1145.63,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="1106" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">norm_ofReal_mul_I</text>
 </a>
@@ -296,7 +296,7 @@
 <!-- n13 -->
 <g id="node16" class="node">
 <title>n13</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L22" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:22" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean#L22" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/CharacteristicFunction.lean:22" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1167.6,-124C1167.6,-124 1044.4,-124 1044.4,-124 1038.4,-124 1032.4,-118 1032.4,-112 1032.4,-112 1032.4,-100 1032.4,-100 1032.4,-94 1038.4,-88 1044.4,-88 1044.4,-88 1167.6,-88 1167.6,-88 1173.6,-88 1179.6,-94 1179.6,-100 1179.6,-100 1179.6,-112 1179.6,-112 1179.6,-118 1173.6,-124 1167.6,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="1106" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">norm_cexp_sub_quadratic_le</text>
 </a>
@@ -311,7 +311,7 @@
 <!-- n14 -->
 <g id="node17" class="node">
 <title>n14</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L79" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:79" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L79" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:79" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1226.66,-196C1226.66,-196 1087.34,-196 1087.34,-196 1081.34,-196 1075.34,-190 1075.34,-184 1075.34,-184 1075.34,-172 1075.34,-172 1075.34,-166 1081.34,-160 1087.34,-160 1087.34,-160 1226.66,-160 1226.66,-160 1232.66,-160 1238.66,-166 1238.66,-172 1238.66,-172 1238.66,-184 1238.66,-184 1238.66,-190 1232.66,-196 1226.66,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1157" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">norm_cexp_sub_quadratic_le_sq</text>
 </a>
@@ -326,7 +326,7 @@
 <!-- n15 -->
 <g id="node18" class="node">
 <title>n15</title>
-<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L110" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:110" target="_blank">
+<g id="a_node18"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L110" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:110" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1155.58,-268C1155.58,-268 1082.42,-268 1082.42,-268 1076.42,-268 1070.42,-262 1070.42,-256 1070.42,-256 1070.42,-244 1070.42,-244 1070.42,-238 1076.42,-232 1082.42,-232 1082.42,-232 1155.58,-232 1155.58,-232 1161.58,-232 1167.58,-238 1167.58,-244 1167.58,-244 1167.58,-256 1167.58,-256 1167.58,-262 1161.58,-268 1155.58,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1119" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">charfun_error_le_j</text>
 </a>
@@ -347,7 +347,7 @@
 <!-- n16 -->
 <g id="node19" class="node">
 <title>n16</title>
-<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L243" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:243" target="_blank">
+<g id="a_node19"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L243" xlink:title="lemma · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:243" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1195.41,-340C1195.41,-340 1100.59,-340 1100.59,-340 1094.59,-340 1088.59,-334 1088.59,-328 1088.59,-328 1088.59,-316 1088.59,-316 1088.59,-310 1094.59,-304 1100.59,-304 1100.59,-304 1195.41,-304 1195.41,-304 1201.41,-304 1207.41,-310 1207.41,-316 1207.41,-316 1207.41,-328 1207.41,-328 1207.41,-334 1201.41,-340 1195.41,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1148" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">sum_charfun_errors_le</text>
 </a>
@@ -368,7 +368,7 @@
 <!-- n17 -->
 <g id="node20" class="node">
 <title>n17</title>
-<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L475" xlink:title="theorem · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:475" target="_blank">
+<g id="a_node20"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean#L475" xlink:title="theorem · Statlib/StatFoundation/Convergence/CentralLimitTheorem/LindebergFeller.lean:475" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M841.65,-412C841.65,-412 722.35,-412 722.35,-412 716.35,-412 710.35,-406 710.35,-400 710.35,-400 710.35,-388 710.35,-388 710.35,-382 716.35,-376 722.35,-376 722.35,-376 841.65,-376 841.65,-376 847.65,-376 853.65,-382 853.65,-388 853.65,-388 853.65,-400 853.65,-400 853.65,-406 847.65,-412 841.65,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="782" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">charfun_lindeberg_pointwise</text>
 </a>
@@ -413,7 +413,7 @@
 <!-- n18 -->
 <g id="node21" class="node">
 <title>n18</title>
-<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L15" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:15" target="_blank">
+<g id="a_node21"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L15" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:15" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1286.64,-268C1286.64,-268 1197.36,-268 1197.36,-268 1191.36,-268 1185.36,-262 1185.36,-256 1185.36,-256 1185.36,-244 1185.36,-244 1185.36,-238 1191.36,-232 1197.36,-232 1197.36,-232 1286.64,-232 1286.64,-232 1292.64,-232 1298.64,-238 1298.64,-244 1298.64,-244 1298.64,-256 1298.64,-256 1298.64,-262 1292.64,-268 1286.64,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1242" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">compl_Icc_eq_abs_gt</text>
 </a>
@@ -422,7 +422,7 @@
 <!-- n19 -->
 <g id="node22" class="node">
 <title>n19</title>
-<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean#L113" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:113" target="_blank">
+<g id="a_node22"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean#L113" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:113" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1427.48,-196C1427.48,-196 1306.52,-196 1306.52,-196 1300.52,-196 1294.52,-190 1294.52,-184 1294.52,-184 1294.52,-172 1294.52,-172 1294.52,-166 1300.52,-160 1306.52,-160 1306.52,-160 1427.48,-160 1427.48,-160 1433.48,-160 1439.48,-166 1439.48,-172 1439.48,-172 1439.48,-184 1439.48,-184 1439.48,-190 1433.48,-196 1427.48,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="1367" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">isTightMeasureSet_singleton</text>
 </a>
@@ -431,7 +431,7 @@
 <!-- n20 -->
 <g id="node23" class="node">
 <title>n20</title>
-<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean#L18" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:18" target="_blank">
+<g id="a_node23"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean#L18" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/Tightness.lean:18" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1405.8,-268C1405.8,-268 1328.2,-268 1328.2,-268 1322.2,-268 1316.2,-262 1316.2,-256 1316.2,-256 1316.2,-244 1316.2,-244 1316.2,-238 1322.2,-232 1328.2,-232 1328.2,-232 1405.8,-232 1405.8,-232 1411.8,-232 1417.8,-238 1417.8,-244 1417.8,-244 1417.8,-256 1417.8,-256 1417.8,-262 1411.8,-268 1405.8,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1367" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">isTight_finiteRange</text>
 </a>
@@ -446,7 +446,7 @@
 <!-- n21 -->
 <g id="node24" class="node">
 <title>n21</title>
-<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L44" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:44" target="_blank">
+<g id="a_node24"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L44" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:44" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1352.98,-340C1352.98,-340 1237.02,-340 1237.02,-340 1231.02,-340 1225.02,-334 1225.02,-328 1225.02,-328 1225.02,-316 1225.02,-316 1225.02,-310 1231.02,-304 1237.02,-304 1237.02,-304 1352.98,-304 1352.98,-304 1358.98,-304 1364.98,-310 1364.98,-316 1364.98,-316 1364.98,-328 1364.98,-328 1364.98,-334 1358.98,-340 1352.98,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1295" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">isTight_of_charFun_tendsto</text>
 </a>
@@ -467,7 +467,7 @@
 <!-- n22 -->
 <g id="node25" class="node">
 <title>n22</title>
-<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L31" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:31" target="_blank">
+<g id="a_node25"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L31" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:31" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1496.34,-268C1496.34,-268 1447.66,-268 1447.66,-268 1441.66,-268 1435.66,-262 1435.66,-256 1435.66,-256 1435.66,-244 1435.66,-244 1435.66,-238 1441.66,-232 1447.66,-232 1447.66,-232 1496.34,-232 1496.34,-232 1502.34,-232 1508.34,-238 1508.34,-244 1508.34,-244 1508.34,-256 1508.34,-256 1508.34,-262 1502.34,-268 1496.34,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="1472" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">levy_forward</text>
 </a>
@@ -476,7 +476,7 @@
 <!-- n23 -->
 <g id="node26" class="node">
 <title>n23</title>
-<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L168" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:168" target="_blank">
+<g id="a_node26"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L168" xlink:title="lemma · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:168" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M1492.54,-340C1492.54,-340 1395.46,-340 1395.46,-340 1389.46,-340 1383.46,-334 1383.46,-328 1383.46,-328 1383.46,-316 1383.46,-316 1383.46,-310 1389.46,-304 1395.46,-304 1395.46,-304 1492.54,-304 1492.54,-304 1498.54,-304 1504.54,-310 1504.54,-316 1504.54,-316 1504.54,-328 1504.54,-328 1504.54,-334 1498.54,-340 1492.54,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="1444" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">charFun_eq_of_subseq</text>
 </a>
@@ -491,7 +491,7 @@
 <!-- n25 -->
 <g id="node28" class="node">
 <title>n25</title>
-<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L223" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:223" target="_blank">
+<g id="a_node28"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean#L223" xlink:title="theorem · Statlib/StatFoundation/Convergence/AnalysisTools/LevyContinuity.lean:223" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1383.8,-412C1383.8,-412 1326.2,-412 1326.2,-412 1320.2,-412 1314.2,-406 1314.2,-400 1314.2,-400 1314.2,-388 1314.2,-388 1314.2,-382 1320.2,-376 1326.2,-376 1326.2,-376 1383.8,-376 1383.8,-376 1389.8,-376 1395.8,-382 1395.8,-388 1395.8,-388 1395.8,-400 1395.8,-400 1395.8,-406 1389.8,-412 1383.8,-412"/>
 <text xml:space="preserve" text-anchor="middle" x="1355" y="-391" font-family="Helvetica,sans-Serif" font-size="10.00">levy_continuity</text>
 </a>

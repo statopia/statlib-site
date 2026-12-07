@@ -1,24 +1,24 @@
 # Proof narrative — airy_integral_representation_smoothness_and_asymptotics
 
-Root: **airy_integral_representation_smoothness_and_asymptotics** (private theorem) `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2020` · topic `RandomMatrix`
+Root: **airy_integral_representation_smoothness_and_asymptotics** (private theorem) `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2025` · topic `RandomMatrix`
 Closure: 14 declarations across 2 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
-  ◆ `airy` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:22`  _(also used by 23: contDiff_airy, deriv_deriv_airy, airy_positive_tail_asymptotics, …)_
-    ★ `polynomial_gaussian_integrable_and_tendsto_zero` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:26`
-  ★ `contDiff_airy_aux` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:1834`
-      ★ `airy_integrand_derivative_bound` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:110`
-    ★ `airy_integrand_derivatives_and_domination` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:333`
-      ★ `integral_eq_zero_of_primitive_tendsto_zero` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:476`
-    ★ `airy_parameter_derivative_integral_eq_zero` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:537`
-  ★ `airy_parameter_integral` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:725`
-  ★ `deriv_airy_parameter_integral` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:857`
-  ★ `deriv_deriv_airy_aux` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:1039`
-    ★ `airy_scaled_gaussian_integrals` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:1230`
-  ★ `airy_positive_tail_limits` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:1400`
-  ★ `airy_positive_tail_envelope` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:1564`
-★ `airy_integral_representation_smoothness_and_asymptotics` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2020` **← headline**
+  ◆ `airy` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:24`  _(also used by 23: contDiff_airy, deriv_deriv_airy, airy_positive_tail_asymptotics, …)_
+    ★ `polynomial_gaussian_integrable_and_tendsto_zero` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:31`
+  ★ `contDiff_airy_aux` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:1839`
+      ★ `airy_integrand_derivative_bound` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:115`
+    ★ `airy_integrand_derivatives_and_domination` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:338`
+      ★ `integral_eq_zero_of_primitive_tendsto_zero` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:481`
+    ★ `airy_parameter_derivative_integral_eq_zero` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:542`
+  ★ `airy_parameter_integral` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:730`
+  ★ `deriv_airy_parameter_integral` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:862`
+  ★ `deriv_deriv_airy_aux` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:1044`
+    ★ `airy_scaled_gaussian_integrals` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:1235`
+  ★ `airy_positive_tail_limits` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:1405`
+  ★ `airy_positive_tail_envelope` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:1569`
+★ `airy_integral_representation_smoothness_and_asymptotics` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:2025` **← headline**
 
 ## Dependency diagram
 

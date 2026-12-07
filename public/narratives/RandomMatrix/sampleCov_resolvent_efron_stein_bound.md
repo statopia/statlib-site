@@ -12,9 +12,9 @@ Reading order (foundations first, headline last):
   ◆ `leaveOneOutQuadraticForm` — def · `Statlib/RandomMatrix/SampleCovariance/ResolventEfronSteinBound.lean:35`  _(also used by 10: normalizedLOO, sampleCovRowsRegularity, sampleCovariance_support_40, …)_
   ★ `sampleCovComplexNormSqIntegralDecompBridge` — theorem · `Statlib/RandomMatrix/SampleCovariance/ComplexNormSqIntegralDecomp.lean:11`  _(also used by 2: sampleCovariance_support_27, _root_.MeasureTheory.integral_norm_sq_sub_integral_eq_add_condExp)_
         ◆ `upperCoordinates` — private def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:17`  _(also used by 3: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, block_diagonalized_charpoly)_
-      ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:24`  _(also used by 8: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
-    ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/GUE.lean:28`  _(also used by 5: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
-  ◆ `eigenvalues` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:32`  _(also used by 105: trace_pow_eq_sum_of_charpoly_factorization, realification_charpoly, realification_eigenvalues_double, …)_
+      ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:24`  _(also used by 15: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
+    ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/GUE.lean:28`  _(also used by 7: eigenvalues_measurable_and_antitone, exists_discriminant_polynomial, exists_unitary_diagonalization, …)_
+  ◆ `eigenvalues` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:32`  _(also used by 118: trace_pow_eq_sum_of_charpoly_factorization, realification_charpoly, realification_eigenvalues_double, …)_
       · `variance_condExp_telescope` — lemma · `Statlib/StatFoundation/Concentration/MomentType/efron_stein_inequality.lean:232`
           · `setIntegral_indep_const` — private lemma · `Statlib/StatFoundation/Concentration/MomentType/efron_stein_inequality.lean:39`
         · `setIntegral_inter_indep` — private lemma · `Statlib/StatFoundation/Concentration/MomentType/efron_stein_inequality.lean:54`

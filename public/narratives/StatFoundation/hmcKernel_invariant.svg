@@ -18,7 +18,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L9" xlink:title="private def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:9" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L9" xlink:title="private def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:9" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M390.02,-196C390.02,-196 307.98,-196 307.98,-196 301.98,-196 295.98,-190 295.98,-184 295.98,-184 295.98,-172 295.98,-172 295.98,-166 301.98,-160 307.98,-160 307.98,-160 390.02,-160 390.02,-160 396.02,-160 402.02,-166 402.02,-172 402.02,-172 402.02,-184 402.02,-184 402.02,-190 396.02,-196 390.02,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="349" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">gaussianMomentum</text>
 </a>
@@ -27,7 +27,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L17" xlink:title="private def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:17" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L17" xlink:title="private def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:17" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M109.35,-52C109.35,-52 60.65,-52 60.65,-52 54.65,-52 48.65,-46 48.65,-40 48.65,-40 48.65,-28 48.65,-28 48.65,-22 54.65,-16 60.65,-16 60.65,-16 109.35,-16 109.35,-16 115.35,-16 121.35,-22 121.35,-28 121.35,-28 121.35,-40 121.35,-40 121.35,-46 115.35,-52 109.35,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="85" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">leapfrogStep</text>
 </a>
@@ -36,7 +36,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L30" xlink:title="private def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:30" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L30" xlink:title="private def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:30" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M258.63,-124C258.63,-124 209.37,-124 209.37,-124 203.37,-124 197.37,-118 197.37,-112 197.37,-112 197.37,-100 197.37,-100 197.37,-94 203.37,-88 209.37,-88 209.37,-88 258.63,-88 258.63,-88 264.63,-88 270.63,-94 270.63,-100 270.63,-100 270.63,-112 270.63,-112 270.63,-118 264.63,-124 258.63,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="234" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">leapfrogFlow</text>
 </a>
@@ -51,7 +51,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L38" xlink:title="private def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:38" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L38" xlink:title="private def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:38" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M159.57,-124C159.57,-124 116.43,-124 116.43,-124 110.43,-124 104.43,-118 104.43,-112 104.43,-112 104.43,-100 104.43,-100 104.43,-94 110.43,-88 116.43,-88 116.43,-88 159.57,-88 159.57,-88 165.57,-88 171.57,-94 171.57,-100 171.57,-100 171.57,-112 171.57,-112 171.57,-118 165.57,-124 159.57,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="138" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">hamiltonian</text>
 </a>
@@ -60,7 +60,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L46" xlink:title="private def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:46" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L46" xlink:title="private def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:46" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M265.73,-196C265.73,-196 234.27,-196 234.27,-196 228.27,-196 222.27,-190 222.27,-184 222.27,-184 222.27,-172 222.27,-172 222.27,-166 228.27,-160 234.27,-160 234.27,-160 265.73,-160 265.73,-160 271.73,-160 277.73,-166 277.73,-172 277.73,-172 277.73,-184 277.73,-184 277.73,-190 271.73,-196 265.73,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="250" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">hmcStep</text>
 </a>
@@ -81,7 +81,7 @@
 <!-- n5 -->
 <g id="node6" class="node">
 <title>n5</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L55" xlink:title="def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:55" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L55" xlink:title="def · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:55" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M317.9,-268C317.9,-268 278.1,-268 278.1,-268 272.1,-268 266.1,-262 266.1,-256 266.1,-256 266.1,-244 266.1,-244 266.1,-238 272.1,-232 278.1,-232 278.1,-232 317.9,-232 317.9,-232 323.9,-232 329.9,-238 329.9,-244 329.9,-244 329.9,-256 329.9,-256 329.9,-262 323.9,-268 317.9,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="298" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">hmcKernel</text>
 </a>
@@ -102,7 +102,7 @@
 <!-- n6 -->
 <g id="node7" class="node">
 <title>n6</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L64" xlink:title="private theorem · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:64" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L64" xlink:title="private theorem · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:64" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M570.37,-124C570.37,-124 451.63,-124 451.63,-124 445.63,-124 439.63,-118 439.63,-112 439.63,-112 439.63,-100 439.63,-100 439.63,-94 445.63,-88 451.63,-88 451.63,-88 570.37,-88 570.37,-88 576.37,-88 582.37,-94 582.37,-100 582.37,-100 582.37,-112 582.37,-112 582.37,-118 576.37,-124 570.37,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="511" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">hmcKernel_invariant_step_7</text>
 </a>
@@ -111,7 +111,7 @@
 <!-- n7 -->
 <g id="node8" class="node">
 <title>n7</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L154" xlink:title="private theorem · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:154" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L154" xlink:title="private theorem · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:154" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M570.37,-196C570.37,-196 451.63,-196 451.63,-196 445.63,-196 439.63,-190 439.63,-184 439.63,-184 439.63,-172 439.63,-172 439.63,-166 445.63,-160 451.63,-160 451.63,-160 570.37,-160 570.37,-160 576.37,-160 582.37,-166 582.37,-172 582.37,-172 582.37,-184 582.37,-184 582.37,-190 576.37,-196 570.37,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="511" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">hmcKernel_invariant_step_8</text>
 </a>
@@ -126,7 +126,7 @@
 <!-- n8 -->
 <g id="node9" class="node">
 <title>n8</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L216" xlink:title="private theorem · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:216" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L216" xlink:title="private theorem · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:216" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M570.37,-268C570.37,-268 451.63,-268 451.63,-268 445.63,-268 439.63,-262 439.63,-256 439.63,-256 439.63,-244 439.63,-244 439.63,-238 445.63,-232 451.63,-232 451.63,-232 570.37,-232 570.37,-232 576.37,-232 582.37,-238 582.37,-244 582.37,-244 582.37,-256 582.37,-256 582.37,-262 576.37,-268 570.37,-268"/>
 <text xml:space="preserve" text-anchor="middle" x="511" y="-247" font-family="Helvetica,sans-Serif" font-size="10.00">hmcKernel_invariant_step_9</text>
 </a>
@@ -147,7 +147,7 @@
 <!-- n9 -->
 <g id="node10" class="node">
 <title>n9</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L314" xlink:title="private theorem · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:314" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L314" xlink:title="private theorem · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:314" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M192.15,-196C192.15,-196 67.85,-196 67.85,-196 61.85,-196 55.85,-190 55.85,-184 55.85,-184 55.85,-172 55.85,-172 55.85,-166 61.85,-160 67.85,-160 67.85,-160 192.15,-160 192.15,-160 198.15,-160 204.15,-166 204.15,-172 204.15,-172 204.15,-184 204.15,-184 204.15,-190 198.15,-196 192.15,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="130" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">hmcKernel_invariant_step_10</text>
 </a>
@@ -174,7 +174,7 @@
 <!-- n10 -->
 <g id="node11" class="node">
 <title>n10</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L815" xlink:title="theorem · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:815" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean#L815" xlink:title="theorem · Statlib/StatFoundation/MarkovChain/HamiltonianMonteCarlo.lean:815" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M313.58,-340C313.58,-340 230.42,-340 230.42,-340 224.42,-340 218.42,-334 218.42,-328 218.42,-328 218.42,-316 218.42,-316 218.42,-310 224.42,-304 230.42,-304 230.42,-304 313.58,-304 313.58,-304 319.58,-304 325.58,-310 325.58,-316 325.58,-316 325.58,-328 325.58,-328 325.58,-334 319.58,-340 313.58,-340"/>
 <text xml:space="preserve" text-anchor="middle" x="272" y="-319" font-family="Helvetica,sans-Serif" font-size="10.00">hmcKernel_invariant</text>
 </a>

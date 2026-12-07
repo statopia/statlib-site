@@ -1,29 +1,29 @@
 # Proof narrative — gue_largest_eigenvalue_tracy_widom_limit_full
 
-Root: **gue_largest_eigenvalue_tracy_widom_limit_full** (private theorem) `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15306` · topic `RandomMatrix`
+Root: **gue_largest_eigenvalue_tracy_widom_limit_full** (private theorem) `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15311` · topic `RandomMatrix`
 Closure: 145 declarations across 15 files. Generated from `proof_graph.json` — no files were moved.
 
 Reading order (foundations first, headline last):
 
         ◆ `upperCoordinates` — private def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:17`
-  ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:24`
-  ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/GUE.lean:28`
-  ◆ `eigenvalues` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:32`  _(also used by 78: gapSeries_probability_and_bounds, eigenvalue_density_correlation_and_gap, map_eigenvalues_eq_withDensity, …)_
-  ◆ `largest_eigenvalue_fluctuation` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:53`
-    ◆ `coordinateLaw` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:14`  _(also used by 8: gapSeries_probability_and_bounds, eigenvalue_density_correlation_and_gap, map_eigenvalues_eq_withDensity, …)_
-  ★ `measurable_eigenvalues` — theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:14330`  _(also used by 2: gue_tailCount_first_and_second_factorial_moments, gapSeries_mul_tailTrace_le_one)_
-  ◆ `largest_eigenvalue_fluctuation_law` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:59`  _(also used by 1: gue_largest_eigenvalue_tracy_widom_limit)_
-        ◆ `hermiteFunction` — def · `Statlib/RandomMatrix/Vocabulary/HermiteKernel.lean:12`  _(also used by 28: hermiteFunction_eq_normalized_polynomial, det_hermiteFunction_matrix, kernelDet_mass_and_explicit_formula, …)_
-      ◆ `hermiteKernel` — def · `Statlib/RandomMatrix/Vocabulary/HermiteKernel.lean:16`  _(also used by 20: kernelDet_mass_and_explicit_formula, hermiteKernel_mul_sub_eq, hermiteKernel_diag_eq_wronskian, …)_
-    ◆ `kernelDet` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:35`  _(also used by 10: kernelDet_mass_and_explicit_formula, gapSeries_probability_and_bounds, eigenvalue_density_correlation_and_gap, …)_
+  ◆ `matrix` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:24`  _(also used by 7: gue_matrix_neg_coordinates, gue_spectral_extrema, gue_largest_eigenvalue_neg_coordinates, …)_
+  ★ `matrix_isHermitian` — theorem · `Statlib/RandomMatrix/Vocabulary/GUE.lean:28`  _(also used by 2: gue_spectral_extrema, gue_spectral_norm_tracy_widom_calibration)_
+  ◆ `eigenvalues` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:32`  _(also used by 91: gapSeries_probability_and_bounds, eigenvalue_density_correlation_and_gap, map_eigenvalues_eq_withDensity, …)_
+  ◆ `largest_eigenvalue_fluctuation` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:55`  _(also used by 8: reflected_smallest_eigenvalue_fluctuation_eq_largest_neg, reflected_smallest_eigenvalue_fluctuation_law_eq_largest, gue_two_edge_tracy_widom_uniform_limit_full, …)_
+    ◆ `coordinateLaw` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:14`  _(also used by 17: gapSeries_probability_and_bounds, eigenvalue_density_correlation_and_gap, map_eigenvalues_eq_withDensity, …)_
+  ★ `measurable_eigenvalues` — theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:14330`  _(also used by 9: gue_tailCount_first_and_second_factorial_moments, gapSeries_mul_tailTrace_le_one, reflected_smallest_eigenvalue_fluctuation_law_eq_largest, …)_
+  ◆ `largest_eigenvalue_fluctuation_law` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:61`  _(also used by 7: gue_largest_eigenvalue_tracy_widom_limit, reflected_smallest_eigenvalue_fluctuation_law_eq_largest, tendsto_uniformly_largest_eigenvalue_fluctuation_cdf, …)_
+        ◆ `hermiteFunction` — def · `Statlib/RandomMatrix/Vocabulary/HermiteKernel.lean:12`  _(also used by 36: hermiteFunction_eq_normalized_polynomial, det_hermiteFunction_matrix, kernelDet_mass_and_explicit_formula, …)_
+      ◆ `hermiteKernel` — def · `Statlib/RandomMatrix/Vocabulary/HermiteKernel.lean:16`  _(also used by 34: kernelDet_mass_and_explicit_formula, hermiteKernel_mul_sub_eq, hermiteKernel_diag_eq_wronskian, …)_
+    ◆ `kernelDet` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:35`  _(also used by 18: kernelDet_mass_and_explicit_formula, gapSeries_probability_and_bounds, eigenvalue_density_correlation_and_gap, …)_
   ◆ `gapSeries` — def · `Statlib/RandomMatrix/Vocabulary/GUE.lean:52`  _(also used by 9: gapSeries_probability_and_bounds, eigenvalue_density_correlation_and_gap, gapSeries_mem_Icc, …)_
-  ◆ `hermiteEdgePoint` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:31`  _(also used by 34: turningPoint_parameter_identities, scaledHermite_derivative_change_variables, scaledHermite_displaced_derivative_integral, …)_
-    ◆ `fredholmCoefficient` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:41`  _(also used by 13: fredholmCoefficient_scaledHermiteKernel_tendsto_aux, fredholmCoefficient_exp_bound_aux, gapSeries_airyFredholmDeterminant_tendsto_aux, …)_
-      ◆ `airy` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:22`  _(also used by 30: airy_parameter_integral, deriv_airy_parameter_integral, deriv_deriv_airy_aux, …)_
-    ◆ `airyKernel` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:28`  _(also used by 28: airyKernel_off_diagonal, airyKernel_diagonal, airyKernel_gram_integral_and_nonneg, …)_
-  ◆ `airyFredholmDeterminant` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:46`  _(also used by 10: gapSeries_airyFredholmDeterminant_tendsto_aux, airy_fredholm_series_and_gue_gap_limit, airyFredholmDeterminant_monotone_aux, …)_
-      ★ `gue_eigenvalues_le_and_normalized_spectral_max` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15015`
-    ★ `largest_eigenvalue_fluctuation_edge_event` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15121`
+  ◆ `hermiteEdgePoint` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:33`  _(also used by 51: turningPoint_parameter_identities, scaledHermite_derivative_change_variables, scaledHermite_displaced_derivative_integral, …)_
+    ◆ `fredholmCoefficient` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:43`  _(also used by 15: fredholmCoefficient_scaledHermiteKernel_tendsto_aux, fredholmCoefficient_exp_bound_aux, gapSeries_airyFredholmDeterminant_tendsto_aux, …)_
+      ◆ `airy` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:24`  _(also used by 30: airy_parameter_integral, deriv_airy_parameter_integral, deriv_deriv_airy_aux, …)_
+    ◆ `airyKernel` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:30`  _(also used by 31: airyKernel_off_diagonal, airyKernel_diagonal, airyKernel_gram_integral_and_nonneg, …)_
+  ◆ `airyFredholmDeterminant` — def · `Statlib/RandomMatrix/Vocabulary/TracyWidom.lean:48`  _(also used by 19: gapSeries_airyFredholmDeterminant_tendsto_aux, airy_fredholm_series_and_gue_gap_limit, airyFredholmDeterminant_monotone_aux, …)_
+      ★ `gue_eigenvalues_le_and_normalized_spectral_max` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15020`
+    ★ `largest_eigenvalue_fluctuation_edge_event` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15126`
             ★ `charpoly_complex_realification_blocks` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:472`
             ★ `realification_has_eigenbasis` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:545`
             ★ `realification_charpoly` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:645`
@@ -48,7 +48,7 @@ Reading order (foundations first, headline last):
             · `toEuclideanLin_eigenvectorBasis` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:201`  _(also used by 3: eigenvalues_lt_neg_singularValue_card_le, wedin_sin_theta, norm_weighted_resolvent_le)_
             · `toEuclideanLin_sum_repr` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:208`  _(also used by 2: eigenvector_mem_eigenSubspaceLe, toEuclideanLin_sub_smul_eq_sum_eigen_sub)_
             · `hermitian_rayleigh_eq_sum_eigen` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:226`  _(also used by 1: topEigenvalue_nonneg_and_rayleigh_bound)_
-            · `orthonormalBasis_norm_sq_eq_sum_repr_sq` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:259`  _(also used by 3: col_energy_eq_off_energy, off_target_energy_eq_one_sub_single_coeff_sq, topEigenvalue_nonneg_and_rayleigh_bound)_
+            · `orthonormalBasis_norm_sq_eq_sum_repr_sq` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:259`  _(also used by 5: col_energy_eq_off_energy, off_target_energy_eq_one_sub_single_coeff_sq, gaussian_krr_empirical_prediction_risk, …)_
             · `hermitian_rayleigh_le_of_support_eigen_le` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:415`
             · `eigenSubspaceLe_coeff_zero_of_lt` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:448`  _(also used by 1: proj_coeff_zero_of_mem)_
             · `eigenSubspaceLe_rayleigh_le` — lemma · `Statlib/HighDim/SpectralPerturbation/Eigenvalues.lean:470`  _(also used by 2: sortedEigenvalues_le_of_add_posSemidef, von_neumann_trace_inequality)_
@@ -104,13 +104,13 @@ Reading order (foundations first, headline last):
             ★ `block_eigenvalues_satisfy_arrowhead_polynomial` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:8033`
             ★ `map_gaussian_pair_normSq_exponential` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:3305`
             ◆ `standardReal` — abbrev · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33`  _(also used by 114: single_square_law, wald_statistic_asymptotic_chisq1, score_statistic_asymptotic_chisq1, …)_
-            ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 125: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, sum_sq_standardPi_chisq_d, …)_
+            ◆ `standardPi` — def · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:36`  _(also used by 126: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, sum_sq_standardPi_chisq_d, …)_
             ◆ `finiteCoordinateVector` — noncomputable abbrev · `Statlib/StatFoundation/Vocabulary/FiniteCoordinate.lean:25`  _(also used by 45: tendstoInDistribution_debiasedLasso_scaledCenteredFiniteCoordinate_of_linearScore_and_l1_rowApprox_real, tendstoInDistribution_debiasedLasso_scaledCenteredFiniteCoordinate_of_scoreVector_and_l1_rowApprox_real, tendstoInDistribution_studentizedDebiasedLasso_coordinate_of_scoreVector_l1_rowApprox_and_se_real, …)_
             · `standardPi_piFinSuccAbove` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:379`  _(also used by 9: sum_sq_standardPi_chisq_one, sum_sq_standardPi_chisq_step, stein_product_coordinate_mul_integrable, …)_
             · `standardReal_const_mul_gaussian` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:389`  _(also used by 7: gaussianMax_deviation_diagonal, gaussianMax_density_anticoncentration_diagonal, steinIdentity_1D_gaussianReal, …)_
             · `standardPi_projection_gaussian_one` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:397`
             · `standardPi_projection_gaussian_step` — lemma · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:438`
-            ★ `standardPi_projection_gaussian` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513`  _(also used by 9: gaussianVector_max_deviation_le_exp, stein_standardPi_moments, statopia_math_node_1856637669_501c2fcb, …)_
+            ★ `standardPi_projection_gaussian` — theorem · `Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:513`  _(also used by 10: gaussian_krr_empirical_prediction_risk, gaussianVector_max_deviation_le_exp, stein_standardPi_moments, …)_
             · `probMeasure_eq_of_charFun_eq_inner` — lemma · `Statlib/StatFoundation/Convergence/AnalysisTools/CramerWold.lean:114`  _(also used by 2: cramer_wold_charFun, cramer_wold_reverse)_
             · `charFun_map_innerSL` — lemma · `Statlib/StatFoundation/Convergence/AnalysisTools/CramerWold.lean:22`  _(also used by 4: gaussian_whitening_from_projection_laws, isTight_of_charFun_tendsto_inner, cramer_wold_reverse, …)_
             · `standardPi_map_mulVec_of_orthogonal` — lemma · `Statlib/StatFoundation/Convergence/AnalysisTools/Nazarov.lean:1541`  _(also used by 2: resolvent_trace_eq_integral_empirical, statopia_math_node_3204550981_ea69a423)_
@@ -131,24 +131,24 @@ Reading order (foundations first, headline last):
             ★ `lintegral_orderedDensity_succ` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:11786`
           ★ `map_eigenvalues_eq_orderedDensity` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:12437`  _(also used by 1: eigenvalue_density_correlation_and_gap)_
           ★ `integral_kernelDet_marginal_test` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:12595`
-            ★ `contDiff_hermiteFunction` — theorem · `Statlib/RandomMatrix/GaussianEdge/HermiteKernel.lean:1364`  _(also used by 6: scaledHermite_derivative_change_variables, scaledHermiteFunction_smoothness_and_ode_aux, scaledHermiteKernel_diag_identity, …)_
+            ★ `contDiff_hermiteFunction` — theorem · `Statlib/RandomMatrix/GaussianEdge/HermiteKernel.lean:1364`  _(also used by 9: scaledHermite_derivative_change_variables, scaledHermiteFunction_smoothness_and_ode_aux, scaledHermiteKernel_diag_identity, …)_
             ★ `integrable_kernelDet_last_coordinate` — theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:9536`
             ★ `integral_hermiteKernel_mul` — theorem · `Statlib/RandomMatrix/GaussianEdge/HermiteKernel.lean:1381`
             ★ `integral_hermiteKernel_diag` — theorem · `Statlib/RandomMatrix/GaussianEdge/HermiteKernel.lean:1390`
             ★ `real_arrowhead_charpoly` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:9194`
-            ★ `integrable_hermiteKernel_diag` — theorem · `Statlib/RandomMatrix/GaussianEdge/HermiteKernel.lean:1386`  _(also used by 2: scaledHermiteKernel_diag_integrable_and_L1, gue_tailCount_first_and_second_factorial_moments)_
+            ★ `integrable_hermiteKernel_diag` — theorem · `Statlib/RandomMatrix/GaussianEdge/HermiteKernel.lean:1386`  _(also used by 3: scaledHermiteKernel_diag_integrable_and_L1, gue_tailCount_first_and_second_factorial_moments, gue_tracy_widom_right_tail_and_positive_moments)_
             ★ `integrable_hermiteKernel_mul` — theorem · `Statlib/RandomMatrix/GaussianEdge/HermiteKernel.lean:1377`
             ★ `integral_kernelDet_last_coordinate` — theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:9411`
             ★ `kernelDet_marginal_and_mass` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:9675`
           ★ `integral_ordered_embeddings_eq_kernelDet` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:10005`
-        ★ `integral_sum_embeddings_eq_integral_kernelDet` — theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:12985`  _(also used by 3: eigenvalue_density_correlation_and_gap, gue_tailCount_first_and_second_factorial_moments, gue_tailCount_variance_bound)_
+        ★ `integral_sum_embeddings_eq_integral_kernelDet` — theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:12985`  _(also used by 5: eigenvalue_density_correlation_and_gap, gue_tailCount_first_and_second_factorial_moments, gue_tailCount_variance_bound, …)_
       ★ `integral_factorial_tail_count_eq` — private theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:13394`  _(also used by 1: gapSeries_probability_and_bounds)_
     ★ `measure_eigenvalues_le_eq_gapSeries` — theorem · `Statlib/RandomMatrix/GaussianEdge/GUE.lean:13640`  _(also used by 4: gapSeries_probability_and_bounds, airyFredholmDeterminant_monotone_aux, gapSeries_mul_tailTrace_le_one, …)_
-  ★ `cdf_largest_eigenvalue_fluctuation_law_eq_gap_series` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15222`
-  ★ `exists_unique_probabilityMeasure_airyFredholmDeterminant` — theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15003`
-  ★ `continuous_airyFredholmDeterminant` — theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15000`
-  ★ `tendsto_gapSeries_airyFredholmDeterminant` — theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:13419`  _(also used by 3: airyFredholmDeterminant_monotone_aux, airyFredholmDeterminant_mul_firstCoefficient_le_one, airyFredholmDeterminant_tendsto_atBot_aux)_
-  ★ `tendsto_probability_measure_of_cdf_tendsto_aux` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15259`
-★ `gue_largest_eigenvalue_tracy_widom_limit_full` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15306` **← headline**
+  ★ `cdf_largest_eigenvalue_fluctuation_law_eq_gap_series` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15227`
+  ★ `exists_unique_probabilityMeasure_airyFredholmDeterminant` — theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15008`  _(also used by 1: gue_two_edge_tracy_widom_uniform_limit_full)_
+  ★ `continuous_airyFredholmDeterminant` — theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15005`  _(also used by 2: tendsto_uniformly_largest_eigenvalue_fluctuation_cdf, gue_tracy_widom_critical_value_calibration)_
+  ★ `tendsto_gapSeries_airyFredholmDeterminant` — theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:13424`  _(also used by 3: airyFredholmDeterminant_monotone_aux, airyFredholmDeterminant_mul_firstCoefficient_le_one, airyFredholmDeterminant_tendsto_atBot_aux)_
+  ★ `tendsto_probability_measure_of_cdf_tendsto_aux` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15264`
+★ `gue_largest_eigenvalue_tracy_widom_limit_full` — private theorem · `Statlib/RandomMatrix/GaussianEdge/TracyWidom.lean:15311` **← headline**
 
 > Closure has 145 declarations — diagram omitted (cap 60).

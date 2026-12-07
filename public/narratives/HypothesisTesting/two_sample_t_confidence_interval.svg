@@ -23,7 +23,7 @@
 <!-- n0 -->
 <g id="node1" class="node">
 <title>n0</title>
-<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean#L33" xlink:title="def · Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean:33" target="_blank">
+<g id="a_node1"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean#L33" xlink:title="def · Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean:33" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M123.58,-413.2C123.58,-413.2 40.42,-413.2 40.42,-413.2 34.42,-413.2 28.42,-407.2 28.42,-401.2 28.42,-401.2 28.42,-389.2 28.42,-389.2 28.42,-383.2 34.42,-377.2 40.42,-377.2 40.42,-377.2 123.58,-377.2 123.58,-377.2 129.58,-377.2 135.58,-383.2 135.58,-389.2 135.58,-389.2 135.58,-401.2 135.58,-401.2 135.58,-407.2 129.58,-413.2 123.58,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="82" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">IsConfidenceInterval</text>
 </a>
@@ -32,7 +32,7 @@
 <!-- n1 -->
 <g id="node2" class="node">
 <title>n1</title>
-<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean#L27" xlink:title="def · Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean:27" target="_blank">
+<g id="a_node2"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean#L27" xlink:title="def · Statlib/HypothesisTesting/Inference/ConfidenceInterval.lean:27" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M196,-413.2C196,-413.2 166,-413.2 166,-413.2 160,-413.2 154,-407.2 154,-401.2 154,-401.2 154,-389.2 154,-389.2 154,-383.2 160,-377.2 166,-377.2 166,-377.2 196,-377.2 196,-377.2 202,-377.2 208,-383.2 208,-389.2 208,-389.2 208,-401.2 208,-401.2 208,-407.2 202,-413.2 196,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="181" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">meanCI</text>
 </a>
@@ -41,7 +41,7 @@
 <!-- n2 -->
 <g id="node3" class="node">
 <title>n2</title>
-<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L15" xlink:title="def · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:15" target="_blank">
+<g id="a_node3"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L15" xlink:title="def · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:15" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M289.63,-124C289.63,-124 240.37,-124 240.37,-124 234.37,-124 228.37,-118 228.37,-112 228.37,-112 228.37,-100 228.37,-100 228.37,-94 234.37,-88 240.37,-88 240.37,-88 289.63,-88 289.63,-88 295.63,-88 301.63,-94 301.63,-100 301.63,-100 301.63,-112 301.63,-112 301.63,-118 295.63,-124 289.63,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="265" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">sampleMean</text>
 </a>
@@ -50,7 +50,7 @@
 <!-- n3 -->
 <g id="node4" class="node">
 <title>n3</title>
-<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L19" xlink:title="def · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:19" target="_blank">
+<g id="a_node4"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L19" xlink:title="def · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:19" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M328.85,-196C328.85,-196 265.15,-196 265.15,-196 259.15,-196 253.15,-190 253.15,-184 253.15,-184 253.15,-172 253.15,-172 253.15,-166 259.15,-160 265.15,-160 265.15,-160 328.85,-160 328.85,-160 334.85,-160 340.85,-166 340.85,-172 340.85,-172 340.85,-184 340.85,-184 340.85,-190 334.85,-196 328.85,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="297" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">sampleVariance</text>
 </a>
@@ -65,7 +65,7 @@
 <!-- n4 -->
 <g id="node5" class="node">
 <title>n4</title>
-<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L2285" xlink:title="def · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:2285" target="_blank">
+<g id="a_node5"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L2285" xlink:title="def · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:2285" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M389.75,-269.2C389.75,-269.2 328.25,-269.2 328.25,-269.2 322.25,-269.2 316.25,-263.2 316.25,-257.2 316.25,-257.2 316.25,-245.2 316.25,-245.2 316.25,-239.2 322.25,-233.2 328.25,-233.2 328.25,-233.2 389.75,-233.2 389.75,-233.2 395.75,-233.2 401.75,-239.2 401.75,-245.2 401.75,-245.2 401.75,-257.2 401.75,-257.2 401.75,-263.2 395.75,-269.2 389.75,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="359" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">pooledVariance</text>
 </a>
@@ -80,7 +80,7 @@
 <!-- n10 -->
 <g id="node6" class="node">
 <title>n10</title>
-<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L29" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:29" target="_blank">
+<g id="a_node6"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L29" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:29" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M579.81,-269.2C579.81,-269.2 472.19,-269.2 472.19,-269.2 466.19,-269.2 460.19,-263.2 460.19,-257.2 460.19,-257.2 460.19,-245.2 460.19,-245.2 460.19,-239.2 466.19,-233.2 472.19,-233.2 472.19,-233.2 579.81,-233.2 579.81,-233.2 585.81,-233.2 591.81,-239.2 591.81,-245.2 591.81,-245.2 591.81,-257.2 591.81,-257.2 591.81,-263.2 585.81,-269.2 579.81,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="526" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">chiSquared_variance_test</text>
 </a>
@@ -101,7 +101,7 @@
 <!-- n7 -->
 <g id="node13" class="node">
 <title>n7</title>
-<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/ChiSquared.lean#L22" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/ChiSquared.lean:22" target="_blank">
+<g id="a_node13"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Probability/ChiSquared.lean#L22" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/ChiSquared.lean:22" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M829.75,-124C829.75,-124 748.25,-124 748.25,-124 742.25,-124 736.25,-118 736.25,-112 736.25,-112 736.25,-100 736.25,-100 736.25,-94 742.25,-88 748.25,-88 748.25,-88 829.75,-88 829.75,-88 835.75,-88 841.75,-94 841.75,-100 841.75,-100 841.75,-112 841.75,-112 841.75,-118 835.75,-124 829.75,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="789" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">chiSquaredMeasure</text>
 </a>
@@ -116,7 +116,7 @@
 <!-- n8 -->
 <g id="node14" class="node">
 <title>n8</title>
-<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/ChiSquared.lean#L39" xlink:title="lemma · Statlib/StatFoundation/Probability/ChiSquared.lean:39" target="_blank">
+<g id="a_node14"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Probability/ChiSquared.lean#L39" xlink:title="lemma · Statlib/StatFoundation/Probability/ChiSquared.lean:39" target="_blank">
 <path fill="#eef2f6" stroke="#94a3b8" d="M768.48,-196C768.48,-196 627.52,-196 627.52,-196 621.52,-196 615.52,-190 615.52,-184 615.52,-184 615.52,-172 615.52,-172 615.52,-166 621.52,-160 627.52,-160 627.52,-160 768.48,-160 768.48,-160 774.48,-160 780.48,-166 780.48,-172 780.48,-172 780.48,-184 780.48,-184 780.48,-190 774.48,-196 768.48,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="698" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">chiSquared_isProbabilityMeasure</text>
 </a>
@@ -131,7 +131,7 @@
 <!-- n9 -->
 <g id="node15" class="node">
 <title>n9</title>
-<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/ChiSquared.lean#L392" xlink:title="theorem · Statlib/StatFoundation/Probability/ChiSquared.lean:392" target="_blank">
+<g id="a_node15"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Probability/ChiSquared.lean#L392" xlink:title="theorem · Statlib/StatFoundation/Probability/ChiSquared.lean:392" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M897.53,-196C897.53,-196 810.47,-196 810.47,-196 804.47,-196 798.47,-190 798.47,-184 798.47,-184 798.47,-172 798.47,-172 798.47,-166 804.47,-160 810.47,-160 810.47,-160 897.53,-160 897.53,-160 903.53,-160 909.53,-166 909.53,-172 909.53,-172 909.53,-184 909.53,-184 909.53,-190 903.53,-196 897.53,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="854" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">chiSquared_additivity</text>
 </a>
@@ -146,7 +146,7 @@
 <!-- n11 -->
 <g id="node7" class="node">
 <title>n11</title>
-<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L2293" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:2293" target="_blank">
+<g id="a_node7"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean#L2293" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/VarianceTest.lean:2293" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M539.23,-341.2C539.23,-341.2 358.77,-341.2 358.77,-341.2 352.77,-341.2 346.77,-335.2 346.77,-329.2 346.77,-329.2 346.77,-317.2 346.77,-317.2 346.77,-311.2 352.77,-305.2 358.77,-305.2 358.77,-305.2 539.23,-305.2 539.23,-305.2 545.23,-305.2 551.23,-311.2 551.23,-317.2 551.23,-317.2 551.23,-329.2 551.23,-329.2 551.23,-335.2 545.23,-341.2 539.23,-341.2"/>
 <text xml:space="preserve" text-anchor="middle" x="449" y="-320.2" font-family="Helvetica,sans-Serif" font-size="10.00">two_sample_pooled_variance_chiSquared</text>
 </a>
@@ -191,7 +191,7 @@
 <!-- n12 -->
 <g id="node8" class="node">
 <title>n12</title>
-<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/TTest.lean#L32" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/TTest.lean:32" target="_blank">
+<g id="a_node8"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/NormalTheory/TTest.lean#L32" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/TTest.lean:32" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M266,-269.2C266,-269.2 100,-269.2 100,-269.2 94,-269.2 88,-263.2 88,-257.2 88,-257.2 88,-245.2 88,-245.2 88,-239.2 94,-233.2 100,-233.2 100,-233.2 266,-233.2 266,-233.2 272,-233.2 278,-239.2 278,-245.2 278,-245.2 278,-257.2 278,-257.2 278,-263.2 272,-269.2 266,-269.2"/>
 <text xml:space="preserve" text-anchor="middle" x="183" y="-248.2" font-family="Helvetica,sans-Serif" font-size="10.00">sample_mean_indep_sample_variance</text>
 </a>
@@ -212,7 +212,7 @@
 <!-- n15 -->
 <g id="node9" class="node">
 <title>n15</title>
-<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/NormalTheory/TTest.lean#L2742" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/TTest.lean:2742" target="_blank">
+<g id="a_node9"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/NormalTheory/TTest.lean#L2742" xlink:title="theorem · Statlib/HypothesisTesting/NormalTheory/TTest.lean:2742" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M373.69,-413.2C373.69,-413.2 298.31,-413.2 298.31,-413.2 292.31,-413.2 286.31,-407.2 286.31,-401.2 286.31,-401.2 286.31,-389.2 286.31,-389.2 286.31,-383.2 292.31,-377.2 298.31,-377.2 298.31,-377.2 373.69,-377.2 373.69,-377.2 379.69,-377.2 385.69,-383.2 385.69,-389.2 385.69,-389.2 385.69,-401.2 385.69,-401.2 385.69,-407.2 379.69,-413.2 373.69,-413.2"/>
 <text xml:space="preserve" text-anchor="middle" x="336" y="-392.2" font-family="Helvetica,sans-Serif" font-size="10.00">two_sample_t_test</text>
 </a>
@@ -251,7 +251,7 @@
 <!-- n5 -->
 <g id="node11" class="node">
 <title>n5</title>
-<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/TDistribution.lean#L25" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/TDistribution.lean:25" target="_blank">
+<g id="a_node11"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Probability/TDistribution.lean#L25" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/TDistribution.lean:25" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M876.18,-52C876.18,-52 845.82,-52 845.82,-52 839.82,-52 833.82,-46 833.82,-40 833.82,-40 833.82,-28 833.82,-28 833.82,-22 839.82,-16 845.82,-16 845.82,-16 876.18,-16 876.18,-16 882.18,-16 888.18,-22 888.18,-28 888.18,-28 888.18,-40 888.18,-40 888.18,-46 882.18,-52 876.18,-52"/>
 <text xml:space="preserve" text-anchor="middle" x="861" y="-31" font-family="Helvetica,sans-Serif" font-size="10.00">tPdfReal</text>
 </a>
@@ -266,7 +266,7 @@
 <!-- n6 -->
 <g id="node12" class="node">
 <title>n6</title>
-<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/TDistribution.lean#L31" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/TDistribution.lean:31" target="_blank">
+<g id="a_node12"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Probability/TDistribution.lean#L31" xlink:title="noncomputable def · Statlib/StatFoundation/Probability/TDistribution.lean:31" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M925.84,-124C925.84,-124 892.16,-124 892.16,-124 886.16,-124 880.16,-118 880.16,-112 880.16,-112 880.16,-100 880.16,-100 880.16,-94 886.16,-88 892.16,-88 892.16,-88 925.84,-88 925.84,-88 931.84,-88 937.84,-94 937.84,-100 937.84,-100 937.84,-112 937.84,-112 937.84,-118 931.84,-124 925.84,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="909" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">tMeasure</text>
 </a>
@@ -281,7 +281,7 @@
 <!-- n13 -->
 <g id="node16" class="node">
 <title>n13</title>
-<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L33" xlink:title="abbrev · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33" target="_blank">
+<g id="a_node16"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean#L33" xlink:title="abbrev · Statlib/StatFoundation/RandomVariable/Gaussian/Standard.lean:33" target="_blank">
 <path fill="#d6e9ff" stroke="#3b82f6" d="M1019.74,-124C1019.74,-124 968.26,-124 968.26,-124 962.26,-124 956.26,-118 956.26,-112 956.26,-112 956.26,-100 956.26,-100 956.26,-94 962.26,-88 968.26,-88 968.26,-88 1019.74,-88 1019.74,-88 1025.74,-88 1031.74,-94 1031.74,-100 1031.74,-100 1031.74,-112 1031.74,-112 1031.74,-118 1025.74,-124 1019.74,-124"/>
 <text xml:space="preserve" text-anchor="middle" x="994" y="-103" font-family="Helvetica,sans-Serif" font-size="10.00">standardReal</text>
 </a>
@@ -296,7 +296,7 @@
 <!-- n14 -->
 <g id="node17" class="node">
 <title>n14</title>
-<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/StatFoundation/Probability/TDistribution.lean#L573" xlink:title="theorem · Statlib/StatFoundation/Probability/TDistribution.lean:573" target="_blank">
+<g id="a_node17"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/StatFoundation/Probability/TDistribution.lean#L573" xlink:title="theorem · Statlib/StatFoundation/Probability/TDistribution.lean:573" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" d="M1020.47,-196C1020.47,-196 939.53,-196 939.53,-196 933.53,-196 927.53,-190 927.53,-184 927.53,-184 927.53,-172 927.53,-172 927.53,-166 933.53,-160 939.53,-160 939.53,-160 1020.47,-160 1020.47,-160 1026.47,-160 1032.47,-166 1032.47,-172 1032.47,-172 1032.47,-184 1032.47,-184 1032.47,-190 1026.47,-196 1020.47,-196"/>
 <text xml:space="preserve" text-anchor="middle" x="980" y="-175" font-family="Helvetica,sans-Serif" font-size="10.00">t_measure_eq_ratio</text>
 </a>
@@ -311,7 +311,7 @@
 <!-- n16 -->
 <g id="node10" class="node">
 <title>n16</title>
-<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/cc4b30c5d188334fe759f085c2b6e36b7c3d383e/Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean#L262" xlink:title="theorem · Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean:262" target="_blank">
+<g id="a_node10"><a xlink:href="https://github.com/statopia/statlib/blob/11a65d56b94c614ba8c21a7e3dd31e68de4f5ab9/Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean#L262" xlink:title="theorem · Statlib/HypothesisTesting/Inference/NormalTheoryConfidence.lean:262" target="_blank">
 <path fill="#ffe6a3" stroke="#d4a017" stroke-width="3" d="M319.71,-485.2C319.71,-485.2 174.29,-485.2 174.29,-485.2 168.29,-485.2 162.29,-479.2 162.29,-473.2 162.29,-473.2 162.29,-461.2 162.29,-461.2 162.29,-455.2 168.29,-449.2 174.29,-449.2 174.29,-449.2 319.71,-449.2 319.71,-449.2 325.71,-449.2 331.71,-455.2 331.71,-461.2 331.71,-461.2 331.71,-473.2 331.71,-473.2 331.71,-479.2 325.71,-485.2 319.71,-485.2"/>
 <text xml:space="preserve" text-anchor="middle" x="247" y="-464.2" font-family="Helvetica,sans-Serif" font-size="10.00">two_sample_t_confidence_interval</text>
 </a>

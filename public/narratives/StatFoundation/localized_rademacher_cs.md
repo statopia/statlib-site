@@ -5,7 +5,7 @@ Closure: 2 declarations across 1 files. Generated from `proof_graph.json` — no
 
 Reading order (foundations first, headline last):
 
-  · `localized_cs_finset` — lemma · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:221`  _(also used by 1: tsum_mul_sq_le)_
+  · `localized_cs_finset` — lemma · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:221`  _(also used by 2: empirical_localized_rademacher_le_gram_spectrum, tsum_mul_sq_le)_
 · `localized_rademacher_cs` — lemma · `Statlib/StatFoundation/EmpiricalProcess/RademacherSecondMoment.lean:253` **← headline**
 
 ## Dependency diagram
